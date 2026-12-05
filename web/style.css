@@ -30,7 +30,7 @@ header.top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px
 .brand .sub { margin: 0; color: var(--muted); font-size: .85rem; }
 body.home #views { display: none; }
 #v-home { max-width: 1100px; margin: 0 auto; padding: clamp(16px, 5vh, 64px) 0 24px; }
-#v-home h1 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); margin: 0 0 14px; line-height: 1.12; letter-spacing: -0.01em; }
+#v-home h1 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); margin: 0 0 28px; line-height: 1.12; letter-spacing: -0.01em; }
 #v-home .lede { font-size: 1.12rem; line-height: 1.55; color: var(--muted); max-width: 38em; margin: 0 0 28px; text-wrap: pretty; }
 .homegrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .hcard { display: grid; grid-template-columns: 52px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 18px; row-gap: 6px; align-content: start; text-align: left; padding: 26px 28px; border-radius: 20px; min-height: 150px; animation: rise .4s both; }
