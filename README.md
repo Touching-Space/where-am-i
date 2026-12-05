@@ -20,7 +20,7 @@ The attendee speaks in terms of what they are doing: a photo of what is in front
 
 ## Why this is possible now
 
-Vision-language models can describe a hallway photo or a spoken description in the same terms a floor plan uses: a window over the river, a ballroom entrance, a terrace one floor below. A venue's published floor plans and its programme supply the rest. With both, a route can start from a description and end at a session name.
+Current vision-language models can describe a photo of a hallway in plain words: a window over the river, a ballroom entrance, a terrace one floor below. A venue's floor plans and programme name the same places, so a route can start from a description and end at a session name.
 
 ## Inputs and outputs
 
