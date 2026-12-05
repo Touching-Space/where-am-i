@@ -35,11 +35,16 @@
   document.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => {
     const go = b.dataset.go;
     if (typeof initAudio === "function") initAudio();
+    // every card on the home page starts clean: no old route, no old starting place
+    if ((go === "explore" || go === "touch") && window.Assistant) Assistant.reset();
+    if (go === "explore" && window.Route) Route.clearHere();
+    document.getElementById("now").textContent = "";
     document.body.classList.toggle("explore", go === "explore");
     show(go === "explore" ? "touch" : go);
     if (go === "explore") { document.getElementById("surface").focus();  }
   }));
   document.getElementById("homeBtn").addEventListener("click", () => show("home"));
+  document.getElementById("backBtn").addEventListener("click", () => show("home"));
   document.getElementById("toFind").addEventListener("click", () => { document.body.classList.remove("explore"); });
   ["stl", "legend"].forEach((id) => document.getElementById(id).addEventListener("click", (e) => {
     if (!state.map._edited && STEM[state.map.id]) return;

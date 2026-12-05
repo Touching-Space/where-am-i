@@ -225,7 +225,7 @@
   function reset() {
     run++; phase = "where"; title.textContent = "Where are you?"; resetBtn.hidden = true;
     if (typeof stopGuide === "function") stopGuide(true);
-    if (Route.here) Route.clearHere();
+    if (Route.here) Route.clearHere(); else Route.clear(true);
     assistant.insertBefore(stepsEl, choices);
     chat.textContent = "";
     bubble("sys", "Tell me where you are in any way you can. A photo of what is around you works too, even with no sign in it.");
@@ -246,4 +246,5 @@
   document.getElementById("hereClear").addEventListener("click", () => setTimeout(reset));
   document.addEventListener("pointerdown", () => { if (typeof initAudio === "function") initAudio(); }, { once: true, capture: true });
   Twin.ready.then(reset);
+  window.Assistant = { reset };
 }

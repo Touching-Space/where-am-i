@@ -365,7 +365,7 @@ function answer(q) {
       return guideTo(f, state.map, "");
     }
     const where = from ? `${relDir(from, centre(f))}, about ${roundDist(d)} ${unitWord()} from your finger` : "";
-    return guideTo(f, state.map, `Nearest ${f.name.toLowerCase()}: ${where}. Guide on, the tone rises as you get closer.`);
+    return guideTo(f, state.map, `Nearest ${f.name.toLowerCase()}: ${where}.`);
   }
   if (/around|nearby|next to|close to/.test(ql) && here && !/\d{3}/.test(ql)) {
     return say("Near " + here.name + ": " + neighbours(here, 4).map(([g, d]) => `${g.name}, ${relDir(centre(here), centre(g))}, ${roundDist(d)} ${unitWord()}`).join("; ") + ".");
@@ -381,10 +381,10 @@ function answer(q) {
   if (/seat|capacity|how big|size/.test(ql)) return say(detail(f));
   if (m !== state.map) {
     const whereMap = m.id === "OUT" ? "outside the convention center. I switched to the map around the venue" : `on ${m.name}. I switched to ${m.name}`;
-    return guideTo(f, m, `${f.name} is ${whereMap}. ${f.desc ? cap(f.desc) + "." : ""} Guide on: touch the map, the tone rises as you get closer.`);
+    return guideTo(f, m, `${f.name} is ${whereMap}. ${f.desc ? cap(f.desc) + "." : ""}`);
   }
   const where = from ? `${relDir(from, centre(f))}, about ${roundDist(dist(from, centre(f)))} ${unitWord()} from your finger` : (f.desc ? "the " + f.desc.replace(/^the /, "") : "on this map");
-  guideTo(f, m, `${f.name} is ${where}. Guide on: the tone rises as you get closer.`);
+  guideTo(f, m, `${f.name} is ${where}.`);
 }
 
 /* ------------------------------------------------------------ setup */

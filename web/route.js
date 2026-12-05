@@ -2,7 +2,7 @@
    You say where you are ("I'm at room 301") or put a finger on the map and press "I'm here".
    The route runs on a grid over the walkable parts of the map: corridors, lobbies, terraces
    and halls indoors; everything outside buildings and water on the map around the venue.
-   It is drawn on the map, read as turn-by-turn steps, and the guide tone follows it. */
+   It is drawn on the map and listed as turn-by-turn steps. */
 "use strict";
 const Route = (() => {
   const WALK_IN = new Set(["public", "terrace", "hall"]);
@@ -287,7 +287,7 @@ const Route = (() => {
     const n = route.legs.reduce((s, l) => s + l.steps.length, 0);
     const fromName = here.f ? here.f.name : "your point";
     const first = route.legs[0].steps[0].text;
-    return `From ${fromName} to ${target.name}: ${n} steps, about ${round(route.total)} ${units(route.legs[0].map)}. Step 1: ${first} Trace the blue line with your finger; the tone leads you to each turn.`;
+    return `From ${fromName} to ${target.name}: ${n} steps, about ${round(route.total)} ${units(route.legs[0].map)}. Step 1: ${first} Follow the blue line.`;
   }
   // the point the guide tone aims for: the next turn on the current floor
   function goal() {
