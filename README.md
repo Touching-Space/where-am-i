@@ -54,8 +54,6 @@ Current vision-language models can describe a photo of a hallway in plain words:
 
 Sample data: every session title, time and room. Scripted: the replies to photos and descriptions, the colleague's shared place, the quiet place outside and "my next session". These are examples of what a vision-language model and a shared program would return. Computed from the floor plans and the program: matching a topic to sessions, locations, routes, distances, the 3D walk, the printable maps and the braille editor. The planned version sends the photo or the description to a vision-language model together with the floor plan and asks which place matches.
 
-The touch map adapts a talking touch map that our team built and tested with blind and low-vision participants planning trips.
-
 ## Run
 
 Serve the repository folder with any static server and open `web/`:
