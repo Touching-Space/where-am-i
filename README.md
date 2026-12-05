@@ -12,11 +12,11 @@ Live demo: https://touching-space.github.io/where-am-i/
 - An attendee has just left one talk, and the next one is "somewhere upstairs".
 - A blind attendee wants to learn the layout of the building before the trip.
 
-Signs and floor plans help only once you know your own position. Indoor positioning needs beacons or Wi-Fi maps that most venues do not have.
+The building is large, the floors look alike, and it is easy to get lost between sessions.
 
 ## The idea: from words to places
 
-Where Am I turns what the attendee says into two points on the floor plan. The first point comes from clues about where they are: a photo, what they see, the talk they just left, the room they stand next to. The second comes from the name of what they want to reach: a room, a session, a colleague, a kind of place. A route connects the two. The position comes from the person's own words and needs no sensors in the building.
+Where Am I turns what the attendee says into two points on the floor plan. The first point comes from clues about where they are: a photo, what they see, the talk they just left, the room they stand next to. The second comes from the name of what they want to reach: a room, a session, a colleague, a kind of place. A route connects the two.
 
 ## Why this is possible now
 
