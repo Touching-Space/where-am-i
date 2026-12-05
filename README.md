@@ -45,7 +45,7 @@ Current vision-language models can describe a photo of a hallway in plain words:
 | View | Use |
 |---|---|
 | Find my way | The assistant finds where you are and where you want to go, then draws the route with turn-by-turn steps. |
-| Learn the building | Move a finger or the mouse over a floor. Each place says its name. |
+| Learn the building | Move a finger or the mouse over a floor, on the flat map or the 3D model. Each place says its name. |
 | Walk through | A 3D model of each floor. The camera walks the current route at eye level, across floors. |
 | Braille map | A 3D-printable tactile map of each floor and the streets around the venue, with braille labels and a legend. |
 | Edit map | Drag, rewrite and check braille labels on the plan or the 3D model, then download the edited STL. |
