@@ -2,7 +2,7 @@
 
 You focus on the conference. Where Am I finds the way.
 
-At CHI, finding the next room is work that attendees do themselves: searching the program, looking up the room, finding it on the floor plan and matching the plan to the hallway in front of them, in a building where the floors look alike. Where Am I lets attendees state the outcome they want and does those steps for them. Jakob Nielsen calls this intent-based outcome specification. The attendee says where they are and where they want to go, in their own words or with a photo. The app turns the two into points on the floor plan and shows the route on the map and as a walk in 3D. The prototype covers CHI 2027 at the David L. Lawrence Convention Center, Pittsburgh, with sample sessions because the CHI 2027 program is not yet published.
+Attendees at a conference are busy, and they want to spend their time on talks and people. Where Am I follows what Jakob Nielsen calls intent-based outcome specification: the attendee states the result they want, in words or with a photo, and the app links it to a place on the floor plan and a route. Without this, attendees spend much of the day working out where they are, which room the next talk is in and how to get there, in a building where the floors look alike. The prototype covers CHI 2027 at the David L. Lawrence Convention Center, Pittsburgh, with sample sessions because the CHI 2027 program is not yet published.
 
 The idea on one page, with use cases and the established names for it: [docs/IDEA.md](docs/IDEA.md).
 

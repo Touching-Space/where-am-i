@@ -2,9 +2,7 @@
 
 ## You focus on the conference. Where Am I finds the way.
 
-A conference hands each attendee a program, a room list and a floor plan. Today the attendee does the work of using them: searching the program for the next talk, looking up its room, finding the room on the floor plan, comparing the plan with the hallway in front of them, and remembering all of it until the next break.
-
-With Where Am I, the attendee says what they want and the app does that work. A request can name two talks ("I just left Student Design Competition Session 1; take me to Malleable and Adaptive Interface Papers"), name only a topic ("a talk on haptics"), or be a photo of a hallway with no sign. The app finds the sessions in the program, places them on the floor plan and shows the route.
+Attendees at a conference are busy, and they want to spend their time on talks and people. Where Am I follows what Jakob Nielsen calls intent-based outcome specification: the attendee states the result they want, in words or with a photo, and the app links it to a place on the floor plan and a route. Without this, attendees spend much of the day working out where they are, which room the next talk is in and how to get there, in a building where the floors look alike.
 
 ## Use cases
 
