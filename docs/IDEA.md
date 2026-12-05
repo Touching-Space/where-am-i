@@ -2,7 +2,7 @@
 
 ## You focus on the conference. Where Am I finds the way.
 
-Attendees at a conference are busy, yet they spend much of the day working out where they are, which room the next talk is in and how to get there, in a building where the floors look alike. With Where Am I, an attendee says or shows the result directly: the talk they just left, the next session, a photo of the hallway. The app links it to the program and the floor plans, and shows where the attendee is and the route to the room.
+Attendees at a conference are busy, yet they spend much of the day working out where they are, which room the next talk is in and how to get there. With Where Am I, an attendee says or shows the result directly: the talk they just left, the next session, a photo of the hallway. The app links it to the program and the floor plans, and shows where the attendee is and the route to the room.
 
 ## Use cases
 
