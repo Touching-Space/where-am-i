@@ -185,7 +185,7 @@ def outdoor_to_json():
 # ---------------------------------------------------------------- programme
 def programme(room_codes):
     d = json.loads((ROOT / "sources" / "programme" / "sandbox.json").read_text())
-    tz = timezone(timedelta(minutes=d["conference"]["timeZoneOffset"]))
+    tz = timezone.utc  # sandbox startDate already holds local wall-clock time
     slots = {t["id"]: t for t in d["timeSlots"]}
     types = {t["id"]: t.get("displayName") or t["name"] for t in d["contentTypes"]}
     rooms = {}

@@ -149,7 +149,7 @@ function detail(f) {
   if (f.seats) bits.push(`${f.seats} seats theatre style`);
   else if (f.sqft) bits.push(`${f.sqft.toLocaleString()} square feet`);
   const s = sessionNow(f);
-  if (s) bits.push(`${s.start <= state.clock.time ? "Now" : "Next, at " + s.start}: ${s.title}. Sample programme`);
+  if (s) bits.push(`${s.start <= state.clock.time ? "Now" : "Next, at " + s.start}: ${s.title}. Sample program`);
   return bits.join(". ") + ".";
 }
 function neighbours(f, k = 3) {
@@ -376,7 +376,7 @@ function answer(q) {
   if (/what('?s| is)? on|session|talk|programme|program|schedule/.test(ql)) {
     const list = sessionsFor(f).filter((s) => !state.clock || s.date === state.clock.date);
     if (!list.length) return say(`No sample sessions listed for ${f.name} on ${state.clock ? state.clock.label : "this day"}.`);
-    return say(`${f.name}, sample programme for ${state.clock.label}: ` + list.slice(0, 4).map((s) => `${s.start} to ${s.end}, ${s.title}`).join("; ") + ".");
+    return say(`${f.name}, sample program for ${state.clock.label}: ` + list.slice(0, 4).map((s) => `${s.start} to ${s.end}, ${s.title}`).join("; ") + ".");
   }
   if (/seat|capacity|how big|size/.test(ql)) return say(detail(f));
   if (m !== state.map) {

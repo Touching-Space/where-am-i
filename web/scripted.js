@@ -79,7 +79,7 @@
     offer([
       { icon: "photo", label: "Take a photo", sub: "of what is around you", run: WHERE.photo },
       { icon: "see", label: "Say what you see", sub: "a window, a door, a sound", run: WHERE.near },
-      { icon: "session", label: "The session I just left", sub: "from the programme", run: WHERE.session },
+      { icon: "session", label: "The session I just left", sub: "from the program", run: WHERE.session },
       { icon: "room", label: "A room number", sub: "on a sign or a door", run: WHERE.room },
     ], "tiles");
   }
@@ -111,7 +111,7 @@
     async session() {
       you("I just left a session.");
       if (!(await reply("Which one?", { ms: 450 }))) return;
-      offer(["312", "303", "402"].map(firstSession).filter(Boolean).map((s) => ({ icon: "session", label: s.title, sub: "Sample programme", run: () => leftSession(s) })), "list");
+      offer(["312", "303", "402"].map(firstSession).filter(Boolean).map((s) => ({ icon: "session", label: s.title, sub: "Sample program", run: () => leftSession(s) })), "list");
     },
     async room() {
       you("I am next to room 323.");
@@ -168,7 +168,7 @@
       { icon: "leaf", label: "Somewhere quiet outside", run: () => go("Find me somewhere quiet to sit outside.", "South Terrace", null, "The South Terrace on Level 3 is outdoors and has no session on it.") },
     ], "chips wrap");
   }
-  /* a talk by topic: match the topic words against session titles in the sample programme, take the soonest */
+  /* a talk by topic: match the topic words against session titles in the sample program, take the soonest */
   const STOP = new Set("a an the i me my we to on of about for in at and or any some something somewhere talk talks session sessions paper papers find show take want go get next near here nearby please recommend one like would".split(" "));
   function topicTalk(q) {
     const words = q.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 1 && !STOP.has(w)).map((w) => w.length > 3 ? w.replace(/s$/, "") : w);
@@ -182,7 +182,7 @@
   }
   function goTopic(q) {
     const t = topicTalk(q);
-    if (!t || !t.s) { you(q); reply(`I found no session on "${t ? t.words.join(" ") : q}" in the sample programme. Try haptics, AI, health or visualization.`).then((ok) => ok && offerTo()); return; }
+    if (!t || !t.s) { you(q); reply(`I found no session on "${t ? t.words.join(" ") : q}" in the sample program. Try haptics, AI, health or visualization.`).then((ok) => ok && offerTo()); return; }
     const s = t.s, more = t.n === 2 ? " One other session matches too; this one starts soonest." : t.n > 2 ? ` ${t.n - 1} other sessions match too; this one starts soonest.` : "";
     return go(q, "room " + s.room, null, `"${s.title}" is in room ${s.room}, ${s.day} at ${s.start}.${more}`);
   }
