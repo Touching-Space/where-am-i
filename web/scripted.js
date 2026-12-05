@@ -177,14 +177,15 @@
     const hits = all.filter((s) => words.some((w) => new RegExp("\\b" + w, "i").test(s.title)));
     if (!hits.length) return { words };
     const key = (s) => s.date + " " + s.start, now = c ? c.date + " " + c.time : "";
-    const later = hits.filter((s) => key(s) >= now).sort((x, y) => key(x).localeCompare(key(y)));
+    const later = hits.filter((s) => s.date + " " + s.end > now).sort((x, y) => key(x).localeCompare(key(y)));
     return { words, s: later[0] || hits.sort((x, y) => key(x).localeCompare(key(y)))[0], n: hits.length };
   }
   function goTopic(q) {
     const t = topicTalk(q);
     if (!t || !t.s) { you(q); reply(`I found no session on "${t ? t.words.join(" ") : q}" in the sample program. Try haptics, AI, health or visualization.`).then((ok) => ok && offerTo()); return; }
-    const s = t.s, more = t.n === 2 ? " One other session matches too; this one starts soonest." : t.n > 2 ? ` ${t.n - 1} other sessions match too; this one starts soonest.` : "";
-    return go(q, "room " + s.room, null, `"${s.title}" is in room ${s.room}, ${s.day} at ${s.start}.${more}`);
+    const s = t.s, more = t.n === 2 ? " One other session matches too; this one is the soonest." : t.n > 2 ? ` ${t.n - 1} other sessions match too; this one is the soonest.` : "";
+    const c = state.clock, on = c && s.date === c.date && s.start <= c.time;
+    return go(q, "room " + s.room, null, on ? `"${s.title}" is on now in room ${s.room}, until ${s.end}.${more}` : `"${s.title}" is in room ${s.room}, ${s.day} at ${s.start}.${more}`);
   }
   function offerTopics() {
     offer(["haptics", "AI", "health", "visualization"].map((w) => ({ icon: "session", label: w[0].toUpperCase() + w.slice(1), run: () => goTopic(`A talk on ${w}, please.`) })), "chips wrap");
