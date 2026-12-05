@@ -268,7 +268,7 @@ function setMap(id, announce = true) {
   $("#source").textContent = (state.map.attribution ? state.map.attribution + ". " : "") + state.data.source;
   render(); svg.classList.add("enter");
   document.dispatchEvent(new CustomEvent("mapchange", { detail: id }));
-  if (announce) say(`${state.map.name}. Stage ${state.stage}. ${countVisible()} places you can touch now.`);
+  if (announce) say(`${state.map.name}`);
 }
 function countVisible() { const s = new Set(); state.map.features.filter(visible).forEach((f) => s.add(f.name + (f.point ? centre(f).join() : ""))); return s.size; }
 function setStage(n, silent) {

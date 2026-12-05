@@ -7,7 +7,7 @@ const Walk = (() => {
   const COL = { room: 0xb9c8e8, lecture: 0xb9c8e8, restroom: 0x13a89e, elevator: 0xd6477d, service: 0xd0d2d6, ballroom: 0xedc9b0,
     hall: 0xd5cdec, public: 0xf4f2ec, terrace: 0xbfe0b5, park: 0xbfe0b5, below: 0xdadbd8, water: 0xb5d5ee, building: 0xd5d8dd, venue: 0xe2d3c2, street: 0xc9ccd1, poi: 0xf0b429 };
   const EYE = 5.5;
-  let T, renderer, scene, camera, controls, group, box, mapId = null, mode = "floor", walking = null, keys = {};
+  let T, renderer, scene, camera, controls, group, box, mapId = null, mode = "floor", walking = null, keys = {}, embedded = false, hoverMesh = null;
   const load = window.loadOnce;
 
   async function init() {
@@ -31,7 +31,8 @@ const Walk = (() => {
     (function loop(now) {
       requestAnimationFrame(loop);
       const dt = Math.min(0.05, (now - last) / 1000); last = now;
-      if (view() !== "walk") return;
+      if (view() !== "walk" && !embedded) return;
+      if (embedded && group && mapId && !mapId.startsWith(state.map.id)) build();
       if (walking) stepWalk(dt);
       else if (mode === "eye") stepKeys(dt);
       else controls.update();
@@ -84,9 +85,10 @@ const Walk = (() => {
       const col = COL[f.kind] ?? 0x6b7480;
       if (f.poly) {
         const h = H[f.kind];
-        if (f.kind === "below") slab(f.poly, -0.2, 0.2, col);
-        else if (h) slab(f.poly, 0, h, col, f.kind === "hall" || f.kind === "venue" ? 0.55 : 1);
-        else slab(f.poly, 0, f.kind === "street" || f.kind === "water" ? 0.1 : 0.6, col);
+        const mesh = f.kind === "below" ? slab(f.poly, -0.2, 0.2, col)
+          : h ? slab(f.poly, 0, h, col, f.kind === "hall" || f.kind === "venue" ? 0.55 : 1)
+          : slab(f.poly, 0, f.kind === "street" || f.kind === "water" ? 0.1 : 0.6, col);
+        if (f.name) mesh.userData.f = f;
         const [cx, cy] = P(centre(f));
         if (f.name && (f.stage <= 2 || m.units === "ft") && f.kind !== "restroom" && f.kind !== "elevator") {
           const lb = label(f.name.replace(/^Room /, ""), cx, cy, k > 1 ? (h || 1) + 20 : f.kind === "room" || f.kind === "lecture" ? (h || 1) + 3 : 24, k > 1 ? 18 : f.kind === "room" ? 4 : 6);
@@ -216,9 +218,39 @@ const Walk = (() => {
     if (!group || !mapId || !mapId.startsWith(key)) build(); else { drawRoute(); }
     document.getElementById("walkTitle").textContent = `${state.map.name} in 3D`;
   }
+  // Learn the building in 3D: the same model inside the touch map card; the name under the pointer goes to the top bar
+  const ray = { r: null, v: null };
+  function hover(e) {
+    if (!embedded || !group) return;
+    const rc = renderer.domElement.getBoundingClientRect();
+    ray.r = ray.r || new T.Raycaster(); ray.v = ray.v || new T.Vector2();
+    ray.v.set(((e.clientX - rc.left) / rc.width) * 2 - 1, -((e.clientY - rc.top) / rc.height) * 2 + 1);
+    ray.r.setFromCamera(ray.v, camera);
+    const hit = ray.r.intersectObjects(group.children.filter((o) => o.userData.f), false)[0];
+    const m = hit ? hit.object : null;
+    if (m === hoverMesh) return;
+    if (hoverMesh) hoverMesh.material.emissive.setHex(0x000000);
+    hoverMesh = m;
+    if (m) { m.material.emissive.setHex(0x334466); if (typeof say === "function") say(m.userData.f.name, { voice: "name" }); }
+    else document.getElementById("now").textContent = "";
+  }
+  async function embed(on) {
+    const el = document.getElementById("walk3d");
+    if (on) {
+      embedded = true;
+      document.getElementById("surfaceWrap").insertBefore(el, document.getElementById("now"));
+      el.classList.add("embedded");
+      await open(); setFloor(); status("");
+      if (!renderer.domElement._hover) { renderer.domElement._hover = true; renderer.domElement.addEventListener("pointermove", hover); renderer.domElement.addEventListener("pointerleave", () => { if (hoverMesh) hoverMesh.material.emissive.setHex(0); hoverMesh = null; if (embedded) document.getElementById("now").textContent = ""; }); }
+    } else if (embedded) {
+      embedded = false; el.classList.remove("embedded");
+      if (hoverMesh) { hoverMesh.material.emissive.setHex(0); hoverMesh = null; }
+      const sec = document.getElementById("v-walk"); sec.insertBefore(el, sec.querySelector(".row"));
+    }
+  }
   // open the tab and walk the current route
   async function walk() { await open(); setTimeout(walkRoute, 300); }
   window.__walkDbg = () => ({ mapId, walking: walking && { i: walking.i, t: walking.t, n: walking.pts.length, p0: walking.pts[0] }, mode, pos: camera && camera.position.toArray(), rot: camera && camera.rotation.toArray(), lost: renderer && renderer.getContext().isContextLost(), kids: group && group.children.length, sz: renderer && [renderer.domElement.width, renderer.domElement.height] });
-  return { open, walk };
+  return { open, walk, embed };
 })();
 window.Walk = Walk;

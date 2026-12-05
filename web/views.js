@@ -17,6 +17,7 @@
     view = panel;
     const editing = v === "edit";
     document.body.classList.toggle("explore", learn);
+    if (!learn && document.body.classList.contains("learn3d")) set3d(false);
     const slot = document.querySelector(`.floorslot[data-for="${panel}"]`); if (slot) slot.appendChild(document.getElementById("maps"));
     home.hidden = v !== "home"; document.body.classList.toggle("home", v === "home");
     document.querySelectorAll('main > section[role="tabpanel"]').forEach((p) => { p.hidden = p.id !== "v-" + panel; });
@@ -180,3 +181,14 @@
   document.getElementById("viewTop").addEventListener("click", () => setCamera("top"));
   document.getElementById("viewTilt").addEventListener("click", () => setCamera("tilt"));
 }
+
+// Learn the building: flat touch map or the 3D model
+function set3d(on) {
+  document.body.classList.toggle("learn3d", on);
+  document.getElementById("learn2d").setAttribute("aria-pressed", !on);
+  document.getElementById("learn3d").setAttribute("aria-pressed", on);
+  document.getElementById("now").textContent = "";
+  if (window.Walk) Walk.embed(on);
+}
+document.getElementById("learn2d").addEventListener("click", () => set3d(false));
+document.getElementById("learn3d").addEventListener("click", () => set3d(true));
