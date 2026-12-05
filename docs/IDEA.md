@@ -4,7 +4,7 @@
 
 A conference hands each attendee a programme, a room list and a floor plan. Today the attendee does the work of using them: searching the programme for the next talk, looking up its room, finding the room on the floor plan, comparing the plan with the hallway in front of them, and remembering all of it until the next break.
 
-With Where Am I, the attendee says what they want and the app does that work. A request can be point to point ("I just left Student Design Competition Session 1; take me to Malleable and Adaptive Interface Papers") or a photo of a hallway with no sign. In the full version it can also be loose, such as "a talk on accessibility, somewhere near here, next". The app finds the sessions in the programme, places them on the floor plan and shows the route.
+With Where Am I, the attendee says what they want and the app does that work. A request can be point to point ("I just left Student Design Competition Session 1; take me to Malleable and Adaptive Interface Papers") or a photo of a hallway with no sign. It can also be loose, such as "a talk on haptics". The app finds the sessions in the programme, places them on the floor plan and shows the route.
 
 ## Use cases
 
@@ -12,6 +12,7 @@ With Where Am I, the attendee says what they want and the app does that work. A 
 |---|---|---|
 | Between talks | The talk they just left and the one they want next | Both rooms on the map, the route, turn-by-turn steps, the elevator ride, a 3D walk |
 | In a hallway with no sign | A photo, or "a long window over the river, and a big hall one floor below me" | The matching place; one question when two places fit |
+| A topic, not a title | "A talk on haptics" | The soonest matching session in the programme, its room and the route |
 | Everyday needs | The nearest restroom, a colleague who shares their location, a quiet place outside | The place and the route |
 | Before the trip, by touch | A finger moved over a tablet or laptop | The name of each place under the finger, at fixed positions; 3D-printable braille maps |
 | Organisers and map makers | Braille labels placed and edited on the plan or the 3D model | An edited file ready to print |
@@ -33,4 +34,4 @@ Where Am I joins these pieces at one venue: the programme, the floor plan and th
 
 ## In this prototype
 
-The replies to photos and descriptions are scripted examples of what a vision-language model would return. Loose requests by topic are planned for the full version. Locations, routes, the 3D walk and the printable maps are computed from the floor plans of the David L. Lawrence Convention Center. The touch map comes from an audio-tactile map our team built and studied with blind and low-vision participants.
+The replies to photos and descriptions are scripted examples of what a vision-language model would return. Requests by topic are matched against session titles in the sample programme. Locations, routes, the 3D walk and the printable maps are computed from the floor plans of the David L. Lawrence Convention Center. The touch map comes from an audio-tactile map our team built and studied with blind and low-vision participants.

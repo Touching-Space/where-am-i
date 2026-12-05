@@ -163,9 +163,31 @@
       { icon: "room", label: "Room 405", run: () => go("Take me to room 405.", "room 405") },
       { icon: "restroom", label: "Nearest restroom", run: () => go("Where is the nearest restroom?", null, () => answer("nearest restroom")) },
       { icon: "next", label: "My next session", run: () => go("Take me to my next session.", "room 401", null, next && `Your next session is "${next.title}" in room 401 on Level 4.`) },
+      { icon: "session", label: "A talk on a topic", run: () => { you("I want a talk on a topic."); reply("Which topic? Say it, or pick one.", { ms: 500 }).then((ok) => ok && offerTopics()); } },
       { icon: "people", label: "My colleague", run: () => go("Take me to my colleague. We share the code 4F2.", "East Atrium", null, "Your colleague shared their place two minutes ago: the East Atrium on Level 3.") },
       { icon: "leaf", label: "Somewhere quiet outside", run: () => go("Find me somewhere quiet to sit outside.", "South Terrace", null, "The South Terrace on Level 3 is outdoors and has no session on it.") },
     ], "chips wrap");
+  }
+  /* a talk by topic: match the topic words against session titles in the sample programme, take the soonest */
+  const STOP = new Set("a an the i me my we to on of about for in at and or any some something somewhere talk talks session sessions paper papers find show take want go get next near here nearby please recommend one like would".split(" "));
+  function topicTalk(q) {
+    const words = q.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 1 && !STOP.has(w)).map((w) => w.length > 3 ? w.replace(/s$/, "") : w);
+    if (!words.length) return null;
+    const c = state.clock, all = Object.entries(state.data.programme.rooms).flatMap(([room, L]) => L.map((s) => ({ ...s, room })));
+    const hits = all.filter((s) => words.some((w) => new RegExp("\\b" + w, "i").test(s.title)));
+    if (!hits.length) return { words };
+    const key = (s) => s.date + " " + s.start, now = c ? c.date + " " + c.time : "";
+    const later = hits.filter((s) => key(s) >= now).sort((x, y) => key(x).localeCompare(key(y)));
+    return { words, s: later[0] || hits.sort((x, y) => key(x).localeCompare(key(y)))[0], n: hits.length };
+  }
+  function goTopic(q) {
+    const t = topicTalk(q);
+    if (!t || !t.s) { you(q); reply(`I found no session on "${t ? t.words.join(" ") : q}" in the sample programme. Try haptics, AI, health or visualization.`).then((ok) => ok && offerTo()); return; }
+    const s = t.s, more = t.n === 2 ? " One other session matches too; this one starts soonest." : t.n > 2 ? ` ${t.n - 1} other sessions match too; this one starts soonest.` : "";
+    return go(q, "room " + s.room, null, `"${s.title}" is in room ${s.room}, ${s.day} at ${s.start}.${more}`);
+  }
+  function offerTopics() {
+    offer(["haptics", "AI", "health", "visualization"].map((w) => ({ icon: "session", label: w[0].toUpperCase() + w.slice(1), run: () => goTopic(`A talk on ${w}, please.`) })), "chips wrap");
   }
   async function go(said, name, how, first) {
     if (said) you(said);
@@ -215,10 +237,11 @@
     if (/restroom|toilet|bathroom/.test(ql)) return go(q, null, () => answer("nearest restroom"));
     if (/colleague|friend/.test(ql)) return go(q, "East Atrium", null, "Your colleague shared their place two minutes ago: the East Atrium on Level 3.");
     if (/quiet|outside|fresh air/.test(ql)) return go(q, "South Terrace", null, "The South Terrace on Level 3 is outdoors and has no session on it.");
+    if (/\b(talk|session|paper)s?\b.*\b(on|about)\b|\btopic\b/.test(ql)) return goTopic(q);
     const hit = findByText(q);
     if (hit) return go(q, hit[1].name);
     you(q);
-    if (await reply('I could not find that place. Try a room number, "nearest restroom" or "my next session".')) offerTo();
+    if (await reply('I could not find that place. Try a room number, "nearest restroom", "my next session" or "a talk on haptics".')) offerTo();
   }
 
   /* ---------------- start and reset */
