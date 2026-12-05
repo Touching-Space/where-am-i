@@ -1,0 +1,21 @@
+Where Am I, printed map: Level Four (level 4)
+⠇⠑⠧⠑⠇ ⠼⠙
+
+Plate 235 x 196 mm. Raised triangle = top left corner. Top edge = Allegheny River.
+Tall blocks = meeting rooms. Lower blocks = ballroom or halls. Diagonal ridges = area you cannot enter (open to the floor below, or staff only).
+Small bumps = terrace or park. Horizontal ridges = river. Round posts = restrooms. Square posts = elevators.
+Raised line around the edge = outside wall of the building. Flat floor between shapes = public corridors.
+
+Keys (one braille letter on the map):
+⠁  a: rooms 413 to 415, left to right: 415, 414, 413  |  ⠗⠕⠕⠍⠎ ⠼⠙⠁⠉ ⠞⠕ ⠼⠙⠁⠑ ⠇⠑⠋⠞ ⠞⠕ ⠗⠊⠛⠓⠞ ⠼⠙⠁⠑ ⠼⠙⠁⠙ ⠼⠙⠁⠉
+⠃  b: rooms 408 to 412, left to right: 412, 411, 410, 409, 408  |  ⠗⠕⠕⠍⠎ ⠼⠙⠚⠓ ⠞⠕ ⠼⠙⠁⠃ ⠇⠑⠋⠞ ⠞⠕ ⠗⠊⠛⠓⠞ ⠼⠙⠁⠃ ⠼⠙⠁⠁ ⠼⠙⠁⠚ ⠼⠙⠚⠊ ⠼⠙⠚⠓
+⠉  c: rooms 401 to 405, left to right: 405, 404, 403, 402, 401  |  ⠗⠕⠕⠍⠎ ⠼⠙⠚⠁ ⠞⠕ ⠼⠙⠚⠑ ⠇⠑⠋⠞ ⠞⠕ ⠗⠊⠛⠓⠞ ⠼⠙⠚⠑ ⠼⠙⠚⠙ ⠼⠙⠚⠉ ⠼⠙⠚⠃ ⠼⠙⠚⠁
+⠙  d: Roof, west  |  ⠗⠕⠕⠋ ⠺⠑⠎⠞
+⠑  e: Roof, east  |  ⠗⠕⠕⠋ ⠑⠁⠎⠞
+⠋  f: Garrison Overlook  |  ⠛⠁⠗⠗⠊⠎⠕⠝ ⠕⠧⠑⠗⠇⠕⠕⠅
+⠛  g: West Atrium, open to below  |  ⠺⠑⠎⠞ ⠁⠞⠗⠊⠥⠍ ⠕⠏⠑⠝ ⠞⠕ ⠃⠑⠇⠕⠺
+⠓  h: East Atrium, open to below  |  ⠑⠁⠎⠞ ⠁⠞⠗⠊⠥⠍ ⠕⠏⠑⠝ ⠞⠕ ⠃⠑⠇⠕⠺
+⠊  i: Lecture Room 407  |  ⠇⠑⠉⠞⠥⠗⠑ ⠗⠕⠕⠍ ⠼⠙⠚⠛
+⠚  j: Lecture Room 406  |  ⠇⠑⠉⠞⠥⠗⠑ ⠗⠕⠕⠍ ⠼⠙⠚⠋
+
+Source: venue floor plan booklet 2023, simplified

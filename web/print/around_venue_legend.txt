@@ -1,0 +1,16 @@
+Where Am I, printed map: Around the venue (chi venue area)
+⠉⠓⠊ ⠧⠑⠝⠥⠑ ⠁⠗⠑⠁
+
+Plate 235 x 181 mm. Raised triangle = top left corner. Top edge = North.
+Tall blocks = meeting rooms. Lower blocks = ballroom or halls. Diagonal ridges = area you cannot enter (open to the floor below, or staff only).
+Small bumps = terrace or park. Horizontal ridges = river. Round posts = restrooms. Square posts = elevators.
+Raised line around the edge = outside wall of the building. Flat floor between shapes = public corridors.
+
+Keys (one braille letter on the map):
+⠁  a: Allegheny River  |  ⠁⠇⠇⠑⠛⠓⠑⠝⠽ ⠗⠊⠧⠑⠗
+⠃  b: David L. Lawrence Convention Center  |  ⠙⠁⠧⠊⠙ ⠇ ⠇⠁⠺⠗⠑⠝⠉⠑ ⠉⠕⠝⠧⠑⠝⠞⠊⠕⠝ ⠉⠑⠝⠞⠑⠗
+⠉  c: Drury Plaza Hotel Pittsburgh Downtown  |  ⠙⠗⠥⠗⠽ ⠏⠇⠁⠵⠁ ⠓⠕⠞⠑⠇ ⠏⠊⠞⠞⠎⠃⠥⠗⠛⠓ ⠙⠕⠺⠝⠞⠕⠺⠝
+⠙  d: The Westin Convention Center Pittsburgh  |  ⠞⠓⠑ ⠺⠑⠎⠞⠊⠝ ⠉⠕⠝⠧⠑⠝⠞⠊⠕⠝ ⠉⠑⠝⠞⠑⠗ ⠏⠊⠞⠞⠎⠃⠥⠗⠛⠓
+⠑  e: David L. Lawrence Convention Center Parking Garage  |  ⠙⠁⠧⠊⠙ ⠇ ⠇⠁⠺⠗⠑⠝⠉⠑ ⠉⠕⠝⠧⠑⠝⠞⠊⠕⠝ ⠉⠑⠝⠞⠑⠗ ⠏⠁⠗⠅⠊⠝⠛ ⠛⠁⠗⠁⠛⠑
+
+Source: Map data from OpenStreetMap contributors, ODbL

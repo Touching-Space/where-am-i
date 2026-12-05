@@ -1,0 +1,32 @@
+Where Am I, printed map: Level Three (level 3)
+⠇⠑⠧⠑⠇ ⠼⠉
+
+Plate 235 x 194 mm. Raised triangle = top left corner. Top edge = Allegheny River.
+Tall blocks = meeting rooms. Lower blocks = ballroom or halls. Diagonal ridges = area you cannot enter (open to the floor below, or staff only).
+Small bumps = terrace or park. Horizontal ridges = river. Round posts = restrooms. Square posts = elevators.
+Raised line around the edge = outside wall of the building. Flat floor between shapes = public corridors.
+
+Keys (one braille letter on the map):
+⠁  a: rooms 323 to 325, left to right: 323, 324, 325  |  ⠗⠕⠕⠍⠎ ⠼⠉⠃⠉ ⠞⠕ ⠼⠉⠃⠑ ⠇⠑⠋⠞ ⠞⠕ ⠗⠊⠛⠓⠞ ⠼⠉⠃⠉ ⠼⠉⠃⠙ ⠼⠉⠃⠑
+⠃  b: rooms 326 to 330, left to right: 326, 327, 328, 329, 330  |  ⠗⠕⠕⠍⠎ ⠼⠉⠃⠋ ⠞⠕ ⠼⠉⠉⠚ ⠇⠑⠋⠞ ⠞⠕ ⠗⠊⠛⠓⠞ ⠼⠉⠃⠋ ⠼⠉⠃⠛ ⠼⠉⠃⠓ ⠼⠉⠃⠊ ⠼⠉⠉⠚
+⠉  c: rooms 331 to 338, left to right: 331, 332, 333, 334, 335, 336, 337, 338  |  ⠗⠕⠕⠍⠎ ⠼⠉⠉⠁ ⠞⠕ ⠼⠉⠉⠓ ⠇⠑⠋⠞ ⠞⠕ ⠗⠊⠛⠓⠞ ⠼⠉⠉⠁ ⠼⠉⠉⠃ ⠼⠉⠉⠉ ⠼⠉⠉⠙ ⠼⠉⠉⠑ ⠼⠉⠉⠋ ⠼⠉⠉⠛ ⠼⠉⠉⠓
+⠙  d: rooms 319 to 322, left to right: 322, 321, 320, 319  |  ⠗⠕⠕⠍⠎ ⠼⠉⠁⠊ ⠞⠕ ⠼⠉⠃⠃ ⠇⠑⠋⠞ ⠞⠕ ⠗⠊⠛⠓⠞ ⠼⠉⠃⠃ ⠼⠉⠃⠁ ⠼⠉⠃⠚ ⠼⠉⠁⠊
+⠑  e: rooms 312 to 318, left to right: 318, 317, 316, 315, 312, 314, 313  |  ⠗⠕⠕⠍⠎ ⠼⠉⠁⠃ ⠞⠕ ⠼⠉⠁⠓ ⠇⠑⠋⠞ ⠞⠕ ⠗⠊⠛⠓⠞ ⠼⠉⠁⠓ ⠼⠉⠁⠛ ⠼⠉⠁⠋ ⠼⠉⠁⠑ ⠼⠉⠁⠃ ⠼⠉⠁⠙ ⠼⠉⠁⠉
+⠋  f: rooms 309 to 311, left to right: 309, 311, 310  |  ⠗⠕⠕⠍⠎ ⠼⠉⠚⠊ ⠞⠕ ⠼⠉⠁⠁ ⠇⠑⠋⠞ ⠞⠕ ⠗⠊⠛⠓⠞ ⠼⠉⠚⠊ ⠼⠉⠁⠁ ⠼⠉⠁⠚
+⠛  g: rooms 306 to 308, left to right: 308, 307, 306  |  ⠗⠕⠕⠍⠎ ⠼⠉⠚⠋ ⠞⠕ ⠼⠉⠚⠓ ⠇⠑⠋⠞ ⠞⠕ ⠗⠊⠛⠓⠞ ⠼⠉⠚⠓ ⠼⠉⠚⠛ ⠼⠉⠚⠋
+⠓  h: rooms 301 to 305, left to right: 305, 304, 303, 302, 301  |  ⠗⠕⠕⠍⠎ ⠼⠉⠚⠁ ⠞⠕ ⠼⠉⠚⠑ ⠇⠑⠋⠞ ⠞⠕ ⠗⠊⠛⠓⠞ ⠼⠉⠚⠑ ⠼⠉⠚⠙ ⠼⠉⠚⠉ ⠼⠉⠚⠃ ⠼⠉⠚⠁
+⠊  i: Allegheny Overlook  |  ⠁⠇⠇⠑⠛⠓⠑⠝⠽ ⠕⠧⠑⠗⠇⠕⠕⠅
+⠚  j: Hall C, one floor below  |  ⠓⠁⠇⠇ ⠉ ⠕⠝⠑ ⠋⠇⠕⠕⠗ ⠃⠑⠇⠕⠺
+⠅  k: Hall B, one floor below  |  ⠓⠁⠇⠇ ⠃ ⠕⠝⠑ ⠋⠇⠕⠕⠗ ⠃⠑⠇⠕⠺
+⠇  l: Hall A, one floor below  |  ⠓⠁⠇⠇ ⠁ ⠕⠝⠑ ⠋⠇⠕⠕⠗ ⠃⠑⠇⠕⠺
+⠍  m: Regional Gallery  |  ⠗⠑⠛⠊⠕⠝⠁⠇ ⠛⠁⠇⠇⠑⠗⠽
+⠝  n: South Terrace  |  ⠎⠕⠥⠞⠓ ⠞⠑⠗⠗⠁⠉⠑
+⠕  o: West Atrium  |  ⠺⠑⠎⠞ ⠁⠞⠗⠊⠥⠍
+⠏  p: Centre Terrace  |  ⠉⠑⠝⠞⠗⠑ ⠞⠑⠗⠗⠁⠉⠑
+⠟  q: East Atrium  |  ⠑⠁⠎⠞ ⠁⠞⠗⠊⠥⠍
+⠗  r: Ballroom Gallery  |  ⠃⠁⠇⠇⠗⠕⠕⠍ ⠛⠁⠇⠇⠑⠗⠽
+⠎  s: Spirit of Pittsburgh Ballroom A  |  ⠎⠏⠊⠗⠊⠞ ⠕⠋ ⠏⠊⠞⠞⠎⠃⠥⠗⠛⠓ ⠃⠁⠇⠇⠗⠕⠕⠍ ⠁
+⠞  t: Spirit of Pittsburgh Ballroom B  |  ⠎⠏⠊⠗⠊⠞ ⠕⠋ ⠏⠊⠞⠞⠎⠃⠥⠗⠛⠓ ⠃⠁⠇⠇⠗⠕⠕⠍ ⠃
+⠥  u: Spirit of Pittsburgh Ballroom C  |  ⠎⠏⠊⠗⠊⠞ ⠕⠋ ⠏⠊⠞⠞⠎⠃⠥⠗⠛⠓ ⠃⠁⠇⠇⠗⠕⠕⠍ ⠉
+
+Source: venue floor plan booklet 2023, simplified

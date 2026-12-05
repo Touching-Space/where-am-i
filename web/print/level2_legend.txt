@@ -1,0 +1,20 @@
+Where Am I, printed map: Level Two (level 2)
+⠇⠑⠧⠑⠇ ⠼⠃
+
+Plate 235 x 170 mm. Raised triangle = top left corner. Top edge = Allegheny River.
+Tall blocks = meeting rooms. Lower blocks = ballroom or halls. Diagonal ridges = area you cannot enter (open to the floor below, or staff only).
+Small bumps = terrace or park. Horizontal ridges = river. Round posts = restrooms. Square posts = elevators.
+Raised line around the edge = outside wall of the building. Flat floor between shapes = public corridors.
+
+Keys (one braille letter on the map):
+⠁  a: Exhibit Hall C  |  ⠑⠭⠓⠊⠃⠊⠞ ⠓⠁⠇⠇ ⠉
+⠃  b: Exhibit Hall B  |  ⠑⠭⠓⠊⠃⠊⠞ ⠓⠁⠇⠇ ⠃
+⠉  c: Exhibit Hall A  |  ⠑⠭⠓⠊⠃⠊⠞ ⠓⠁⠇⠇ ⠁
+⠙  d: Concourse C  |  ⠉⠕⠝⠉⠕⠥⠗⠎⠑ ⠉
+⠑  e: Concourse B  |  ⠉⠕⠝⠉⠕⠥⠗⠎⠑ ⠃
+⠋  f: Concourse A  |  ⠉⠕⠝⠉⠕⠥⠗⠎⠑ ⠁
+⠛  g: Alcove C  |  ⠁⠇⠉⠕⠧⠑ ⠉
+⠓  h: Alcove A  |  ⠁⠇⠉⠕⠧⠑ ⠁
+⠊  i: Loading Dock and Loading Area  |  ⠇⠕⠁⠙⠊⠝⠛ ⠙⠕⠉⠅ ⠁⠝⠙ ⠇⠕⠁⠙⠊⠝⠛ ⠁⠗⠑⠁
+
+Source: venue floor plan booklet 2023, simplified

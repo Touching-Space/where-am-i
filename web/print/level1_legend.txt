@@ -1,0 +1,19 @@
+Where Am I, printed map: Level One (level 1)
+⠇⠑⠧⠑⠇ ⠼⠁
+
+Plate 235 x 188 mm. Raised triangle = top left corner. Top edge = Allegheny River.
+Tall blocks = meeting rooms. Lower blocks = ballroom or halls. Diagonal ridges = area you cannot enter (open to the floor below, or staff only).
+Small bumps = terrace or park. Horizontal ridges = river. Round posts = restrooms. Square posts = elevators.
+Raised line around the edge = outside wall of the building. Flat floor between shapes = public corridors.
+
+Keys (one braille letter on the map):
+⠁  a: West Lobby  |  ⠺⠑⠎⠞ ⠇⠕⠃⠃⠽
+⠃  b: Exhibit Hall E  |  ⠑⠭⠓⠊⠃⠊⠞ ⠓⠁⠇⠇ ⠑
+⠉  c: Exhibit Hall D  |  ⠑⠭⠓⠊⠃⠊⠞ ⠓⠁⠇⠇ ⠙
+⠙  d: Tenth Street water feature  |  ⠞⠑⠝⠞⠓ ⠎⠞⠗⠑⠑⠞ ⠺⠁⠞⠑⠗ ⠋⠑⠁⠞⠥⠗⠑
+⠑  e: East Lobby  |  ⠑⠁⠎⠞ ⠇⠕⠃⠃⠽
+⠋  f: Administrative Offices  |  ⠁⠙⠍⠊⠝⠊⠎⠞⠗⠁⠞⠊⠧⠑ ⠕⠋⠋⠊⠉⠑⠎
+⠛  g: Convention Center Parking Garage  |  ⠉⠕⠝⠧⠑⠝⠞⠊⠕⠝ ⠉⠑⠝⠞⠑⠗ ⠏⠁⠗⠅⠊⠝⠛ ⠛⠁⠗⠁⠛⠑
+⠓  h: Loading Area  |  ⠇⠕⠁⠙⠊⠝⠛ ⠁⠗⠑⠁
+
+Source: venue floor plan booklet 2023, simplified
