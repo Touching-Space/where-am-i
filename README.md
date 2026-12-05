@@ -1,6 +1,8 @@
 # Where Am I
 
-Where Am I helps attendees find their way at CHI 2027 in the David L. Lawrence Convention Center, Pittsburgh. The attendee tells it where they are in their own words or with a photo, and says where they want to go. It finds both on the floor plans and shows the way on the map, in a 3D walk-through and on a printable braille map.
+You focus on the conference. Where Am I finds the way.
+
+Attendees describe their situation the way they think of it: a photo of what is in front of them, the talk they just left, the talk they want next, the nearest restroom. Reading the floor plan, finding the room number and matching the map to the hallway are the app's work. It shows the way on the map, in 3D and on a printable braille map. The prototype covers CHI 2027 at the David L. Lawrence Convention Center, Pittsburgh.
 
 Live demo: https://touching-space.github.io/where-am-i/
 
