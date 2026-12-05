@@ -1,22 +1,61 @@
 # Where Am I
 
-Where Am I helps attendees at CHI 2027 in Pittsburgh find their way in the David L. Lawrence Convention Center. You tell it where you are, with a photo, a landmark you can see or the session you just left. Then it shows the way to a room, your next talk, a friend or a quiet place, on the map, by voice and by touch.
+Where Am I helps attendees find their way at CHI 2027 in the David L. Lawrence Convention Center, Pittsburgh. The attendee tells it where they are in their own words or with a photo, and says where they want to go. It finds both on the floor plans and shows the way on the map, in a 3D walk-through and on a printable braille map.
 
 Live demo: https://touching-space.github.io/where-am-i/
 
 ![Concept](docs/concept.png)
 
+## Who gets lost, and where
+
+- An attendee stands in a long hallway with no room sign in view.
+- An attendee has just left one talk, and the next one is "somewhere upstairs".
+- A blind attendee wants to learn the layout of the building before the trip.
+
+Signs and floor plans help only once you know your own position. Indoor positioning needs beacons or Wi-Fi maps that most venues do not have. Where Am I takes the starting point from what the person can say or show.
+
+## Why this is possible now
+
+Vision-language models can describe a hallway photo or a spoken description in the same terms a floor plan uses: a window over the river, a ballroom entrance, a terrace one floor below. A venue's published floor plans and its programme supply the rest. With both, a route can start from a description and end at a session name.
+
+## Inputs and outputs
+
+| Step | The attendee gives | The app returns |
+|---|---|---|
+| Where I am | A photo of the scene, even with no sign in it | The matching place, for example "Allegheny Overlook, Level 3" |
+| | What they see: "a long window over the river, and a big hall one floor below me" | The candidate places, then one question to tell them apart: "Is there an outdoor terrace through the window?" |
+| | The session they just left: "Student Design Competition Session 1" | The session's room: room 312, Level 3 |
+| | The room they stand next to: "room 323" | That room on the map |
+| Where to go | A room: "room 405" | Route to room 405, Level 4 |
+| | "Nearest restroom" | Route to the closest restroom |
+| | "My next session" | "Malleable and Adaptive Interface Papers, room 401, Level 4", and the route |
+| | A colleague who shares their location | Their last shared place and the route |
+| | "Somewhere quiet outside" | The South Terrace, which has no session on it |
+| The way there | | A blue route on the floor plan, turn-by-turn steps with elevator rides, a 3D walk at eye level, and a printable braille map |
+
+## Before and after
+
+| Who | Before | After |
+|---|---|---|
+| Attendee | A hallway photo and the question "Where is my next session?" | Their position on the floor plan, the session's room, and a route across two floors |
+| Blind or low-vision attendee | A printed floor plan they cannot read | A touch map that says each place's name under the finger, and a 3D-printed braille map of each floor |
+| Map maker or organiser | A floor plan | Braille labels placed, rewritten and checked for overlaps on the plan or on the 3D model, and an STL file ready to print |
+
 ## Views
 
 | View | Use |
 |---|---|
-| Find your way | A chat assistant finds where you are and draws the route on the floor plans, with turn-by-turn steps and elevator rides between floors. |
-| Learn the building | Move a finger or the mouse over a floor; each place says its name, and resting on it gives its size, seats and session. |
-| Walk through | A 3D model of each floor; the camera walks the current route at eye level, across floors. |
-| Braille map | A 3D-printable tactile map of each floor and the streets around the venue, with braille keys and a legend. |
+| Find your way | The assistant finds where you are and where you want to go, then draws the route with turn-by-turn steps. |
+| Learn the building | Move a finger or the mouse over a floor. Each place says its name. |
+| Walk through | A 3D model of each floor. The camera walks the current route at eye level, across floors. |
+| Braille map | A 3D-printable tactile map of each floor and the streets around the venue, with braille labels and a legend. |
 | Edit map | Drag, rewrite and check braille labels on the plan or the 3D model, then download the edited STL. |
 
-The assistant's replies are scripted examples. Locations, routes, distances and printable maps are computed from the floor plans.
+## Functional and scripted
+
+The replies to photos and descriptions are scripted examples of what a vision-language model would return. Locations, routes, distances, the 3D walk, the printable maps and the braille editor are computed from the floor plans. The next version sends the photo or the description to a vision-language model together with the floor plan and asks which place matches.
+
+The touch interaction comes from an audio-tactile map our team built and studied with blind and low-vision participants planning trips.
 
 ## Run
 
