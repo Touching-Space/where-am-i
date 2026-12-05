@@ -2,7 +2,9 @@
 
 You focus on the conference. Where Am I finds the way.
 
-Attendees describe their situation the way they think of it: a photo of what is in front of them, the talk they just left, the talk they want next, the nearest restroom. Reading the floor plan, finding the room number and matching the map to the hallway are the app's work. It shows the way on the map, in 3D and on a printable braille map. The prototype covers CHI 2027 at the David L. Lawrence Convention Center, Pittsburgh.
+A conference programme, room list and floor plan are a lot to search, compare and keep track of. With Where Am I, the attendee says what they want, from "my next session" to a photo of a hallway with no sign, and the app does the looking up. Attendees describe their situation the way they think of it: a photo of what is in front of them, the talk they just left, the talk they want next, the nearest restroom. Reading the floor plan, finding the room number and matching the map to the hallway are the app's work. It shows the way on the map, in 3D and on a printable braille map. The prototype covers CHI 2027 at the David L. Lawrence Convention Center, Pittsburgh.
+
+The idea on one page, with use cases and the established names for it: [docs/IDEA.md](docs/IDEA.md).
 
 Live demo: https://touching-space.github.io/where-am-i/
 
