@@ -411,23 +411,9 @@ async function main() {
   state.data = await (await fetch("data/venue.json")).json();
     [...state.data.maps].reverse().forEach(addMapButton);
   document.querySelectorAll(".stage").forEach((b) => b.addEventListener("click", () => setStage(+b.dataset.stage)));
-  $("#stopBtn").addEventListener("click", () => stopGuide(false));
-  $("#vibBtn").addEventListener("click", (e) => {
-    Haptics.enabled = !Haptics.enabled; e.target.setAttribute("aria-pressed", Haptics.enabled);
-    e.target.textContent = Haptics.enabled ? "Vibration on" : "Vibration off"; if (Haptics.enabled) Haptics.place("room");
-  });
-  $("#vibNote").textContent = { full: "Vibration: each kind of place has its own pattern, and pulses speed up as the guide brings you closer.",
-    tap: "Vibration: this iPhone gives one light tap when you enter a place.",
-    none: "Vibration: this device or browser cannot vibrate from a web page. Android phones can; on iPhone it needs iOS 18 or later." }[Haptics.kind];
-  if (!Haptics.supported) { $("#vibBtn").hidden = true; }
   $("#srBtn").addEventListener("click", (e) => { state.srOnly = !state.srOnly; e.target.setAttribute("aria-pressed", state.srOnly); if (state.srOnly) stopVoice(); });
   buildClock(); bindSurface();
-  $("#hereBtn").addEventListener("click", () => {
-    if (!state.hot && !state.pos) return say("Put your finger on the place where you are first, then press I am here.");
-    const f = state.hot && !state.hot.lines ? state.hot : null;
-    Route.setHere(f, state.pos);
-    say(`You are at ${f ? f.name : "this point"}. Now ask where to go, for example "nearest restroom".`);
-  });
+
   $("#hereClear").addEventListener("click", () => { Route.clearHere(); say("Starting place cleared."); });
   
   document.querySelectorAll(".stage").forEach((b) => b.setAttribute("aria-pressed", +b.dataset.stage === state.stage));

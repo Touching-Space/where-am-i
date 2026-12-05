@@ -23,7 +23,7 @@ const Haptics = (() => {
     public: [8], terrace: [10, 25, 10], park: [10, 25, 10], below: [6, 30, 6, 30, 6], service: [6, 30, 6, 30, 6],
     street: [12], water: [5, 15, 5, 15, 5, 15, 5], poi: [40], restroom: [40], elevator: [40, 30, 40],
   };
-  let enabled = true, lastAt = 0;
+  let enabled = false, lastAt = 0; // vibration is off in this build
   function fire(pattern) {
     if (!enabled) return;
     const now = performance.now();

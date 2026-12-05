@@ -19,7 +19,8 @@
     <span><span class="h1">Where Am I</span><span class="sub">CHI 2027 in Pittsburgh</span></span>
   </button>
   <div id="views" role="tablist" aria-label="View">
-    <button role="tab" id="tab-touch" data-view="touch" aria-selected="true" aria-controls="v-touch">Find your way</button>
+    <button role="tab" id="tab-touch" data-view="touch" aria-selected="true" aria-controls="v-touch">Find my way</button>
+    <button role="tab" id="tab-learn" data-view="learn" aria-selected="false" aria-controls="v-touch">Learn the building</button>
     <button role="tab" id="tab-walk" data-view="walk" aria-selected="false" aria-controls="v-walk">Walk through</button>
     <button role="tab" id="tab-model" data-view="model" aria-selected="false" aria-controls="v-model">Braille map</button>
     <button role="tab" id="tab-edit" data-view="edit" aria-selected="false" aria-controls="v-edit">Edit map</button>
@@ -29,7 +30,7 @@
 <main>
   <section id="v-home" aria-labelledby="homeTitle">
     <h1 id="homeTitle">Lost? Say what you see.</h1>
-    <p class="lede">Where Am I works out where you are in the convention center from a photo, a landmark or the session you just left. Then it shows the way to a room, your next talk or a friend, on the map, by voice and by touch.</p>
+    <p class="lede">Where Am I works out where you are in the convention center from a photo, a landmark or the session you just left. Then it shows the way to a room, your next talk or a friend, on the map, in 3D and by touch.</p>
     <div class="homegrid">
       <button type="button" class="hcard" data-go="touch">
         <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="15" cy="34" r="5" class="r"/><path d="M15 34c0-10 18-6 18-16V10"/><path d="M27 14l6-6 6 6"/></svg>
@@ -41,11 +42,11 @@
       </button>
       <button type="button" class="hcard" data-go="walk">
         <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 32l16 8 16-8M8 24l16 8 16-8M8 16l16-8 16 8-16 8z"/></svg>
-        <b>Preview in 3D</b><span>Walk through a floor, or along your route, at eye level.</span>
+        <b>Walk through in 3D</b><span>Walk through a floor, or along your route, at eye level.</span>
       </button>
       <button type="button" class="hcard" data-go="model">
         <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="14" r="3" class="f"/><circle cx="17" cy="24" r="3" class="f"/><circle cx="29" cy="14" r="3" class="f"/><circle cx="17" cy="34" r="3"/><circle cx="29" cy="24" r="3"/><circle cx="29" cy="34" r="3" class="f"/></svg>
-        <b>Make a braille map</b><span>Print a tactile map of any floor with braille labels, and add or check the labels.</span>
+        <b>Braille map</b><span>Print a tactile map of any floor with braille labels, and add or check the labels.</span>
       </button>
     </div>
   </section>
@@ -90,22 +91,14 @@
           <div id="now" aria-live="polite" aria-atomic="true"></div>
         </div>
         <p id="surfaceHelp" class="sr">Move your finger, mouse or trackpad over the map. Each place says its name. Rest on a place for detail. Keyboard: arrow keys move, Enter reads detail.</p>
-        <div class="maptools">
-          <span class="grow"></span>
-          <button id="toFind" class="primary">Find my way</button>
-        </div>
         <details id="more">
           <summary>More options</summary>
           <div class="row">
-            <button id="hereBtn" title="Sets your starting place to the place under your finger">I am here</button>
-            <button id="stopBtn">Stop guide</button>
             <button id="srBtn" aria-pressed="false">Screen reader only</button>
-            <button id="vibBtn" aria-pressed="true">Vibration on</button>
             <label for="clock">Programme time</label>
             <select id="clock"></select>
           </div>
           <p class="small" id="progNote"></p>
-          <p class="small" id="vibNote"></p>
           <h3 id="listTitle">Places on this floor</h3>
           <ul id="list" aria-labelledby="listTitle"></ul>
           <p class="small" id="source"></p>

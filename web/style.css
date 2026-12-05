@@ -209,7 +209,7 @@ svg .twin circle { fill: none; stroke: var(--muted); stroke-width: 0.3%; pointer
 
 @media (max-width: 900px) {
   .wayfind { grid-template-columns: 1fr; height: auto; }
-  .mapcard { order: -1; height: 62vh; min-height: 420px; }
+  .mapcard { height: 60vh; min-height: 380px; }
   #assistant { min-height: 560px; }
   .printgrid { grid-template-columns: 1fr; }
 }
@@ -368,3 +368,11 @@ body:not(.explore) .maptools, body:not(.explore) details#more, body:not(.explore
 .back svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .back:hover { border-color: var(--ink); background: #fff; }
 body.home .back { display: none; }
+
+#maps button { position: relative; }
+#maps button.onroute::after { content: ""; position: absolute; right: 3px; top: 3px; width: 9px; height: 9px; border-radius: 50%; background: var(--blue); border: 2px solid #fff; }
+/* Learn the building shows the plain map; the route stays with Find my way */
+body.explore #surface .route, body.explore #surface .here, body.explore #maps button.onroute::after { display: none; }
+/* Learn the building: the map keeps its height; the options open below it */
+body.explore .wayfind { height: auto; }
+body.explore #surfaceWrap { flex: none; height: max(520px, calc(100dvh - 190px)); }

@@ -313,6 +313,9 @@ const Route = (() => {
     }
   }
   function draw() {
+    // floor buttons the route passes through carry a blue dot
+    const on = new Set(route ? route.legs.map((l) => l.map.id) : []);
+    document.querySelectorAll("#maps button").forEach((b) => b.classList.toggle("onroute", on.has(b.dataset.id)));
     if (typeof svg === "undefined" || !svg) return;
     svg.querySelectorAll(".route, .here").forEach((e) => e.remove());
     const fs = Math.max(...state.map.size) / 70;

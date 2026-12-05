@@ -11,16 +11,17 @@
   const tabs = [...document.querySelectorAll('#views [role="tab"]')];
   const home = document.getElementById("v-home");
   // three tabs: Touch, Print this map, Edit map (also opened by #edit)
+  // "learn" is the touch map without the assistant; it shares the map panel with "touch"
   function show(v) {
-    view = v;
+    const learn = v === "learn", panel = learn ? "touch" : v;
+    view = panel;
     const editing = v === "edit";
-    const slot = document.querySelector(`.floorslot[data-for="${v}"]`); if (slot) slot.appendChild(document.getElementById("maps"));
+    document.body.classList.toggle("explore", learn);
+    const slot = document.querySelector(`.floorslot[data-for="${panel}"]`); if (slot) slot.appendChild(document.getElementById("maps"));
     home.hidden = v !== "home"; document.body.classList.toggle("home", v === "home");
-    tabs.forEach((t) => {
-      const on = t.dataset.view === v;
-      t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
-      document.getElementById("v-" + t.dataset.view).hidden = !on;
-    });
+    document.querySelectorAll('main > section[role="tabpanel"]').forEach((p) => { p.hidden = p.id !== "v-" + panel; });
+    tabs.forEach((t) => { const on = t.dataset.view === v; t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1; });
+    if (learn) document.getElementById("now").textContent = "";
     const h = editing ? "#edit" : "";
     if (location.hash !== h) history.replaceState(null, "", location.pathname + location.search + h);
     if (v !== "touch" && typeof setHum === "function") setHum(null);
@@ -33,19 +34,16 @@
   window.showView = show;
   if (location.hash !== "#edit") show("home");
   document.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => {
-    const go = b.dataset.go;
+    const go = b.dataset.go === "explore" ? "learn" : b.dataset.go;
     if (typeof initAudio === "function") initAudio();
     // every card on the home page starts clean: no old route, no old starting place
-    if ((go === "explore" || go === "touch") && window.Assistant) Assistant.reset();
-    if (go === "explore" && window.Route) Route.clearHere();
+    if ((go === "learn" || go === "touch") && window.Assistant) Assistant.reset();
     document.getElementById("now").textContent = "";
-    document.body.classList.toggle("explore", go === "explore");
-    show(go === "explore" ? "touch" : go);
-    if (go === "explore") { document.getElementById("surface").focus();  }
+    show(go);
+    if (go === "learn") document.getElementById("surface").focus();
   }));
   document.getElementById("homeBtn").addEventListener("click", () => show("home"));
   document.getElementById("backBtn").addEventListener("click", () => show("home"));
-  document.getElementById("toFind").addEventListener("click", () => { document.body.classList.remove("explore"); });
   ["stl", "legend"].forEach((id) => document.getElementById(id).addEventListener("click", (e) => {
     if (!state.map._edited && STEM[state.map.id]) return;
     e.preventDefault(); Editor.downloadEdited(state.map, id);
