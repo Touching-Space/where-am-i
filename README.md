@@ -2,7 +2,7 @@
 
 You focus on the conference. Where Am I finds the way.
 
-Big conferences are busy and overwhelming, and attendees easily lose track of where to go and where the rooms are. Finding the way needs linking work: from a session in the program to its room, from the room to its place on the floor plan, and from the hallway in front of them to that plan. Where Am I does this linking for them, so attendees can keep their attention on the talks and people they came for. The attendee says where they are and where they are going, or shows a photo, and the app links it to the program, the rooms and the floor plans. The prototype covers CHI 2027 at the David L. Lawrence Convention Center, Pittsburgh, with sample sessions because the CHI 2027 program is not yet published.
+Big conferences are busy and overwhelming, and attendees easily lose track of where to go and where the rooms are. To reach a talk, an attendee looks it up in the program, finds its room on the floor plan and matches the plan to the hallway around them. Where Am I takes over this work. The attendee says where they are and where they are going, or shows a photo, and the app links it to the program and the floor plans. The prototype covers CHI 2027 at the David L. Lawrence Convention Center, Pittsburgh, with sample sessions because the CHI 2027 program is not yet published.
 
 The idea on one page, with use cases and the established names for it: [docs/IDEA.md](docs/IDEA.md).
 
