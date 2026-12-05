@@ -252,7 +252,7 @@ function bindSurface() {
   s.addEventListener("pointermove", (e) => { if (down || e.pointerType === "mouse" || e.pointerType === "pen") moveTo(toMap(e)); });
   const up = () => { down = false; };
   s.addEventListener("pointerup", up); s.addEventListener("pointercancel", up);
-  s.addEventListener("pointerleave", () => { if (!down) { setHum(null); } });
+  s.addEventListener("pointerleave", () => { if (!down) { setHum(null); clearTimeout(state.dwellTimer); if (state.hot && state.hot._el) state.hot._el.classList.remove("hot"); state.hot = null; $("#now").textContent = ""; } });
   s.addEventListener("keydown", (e) => {
     const [W, H] = state.map.size, step = (e.shiftKey ? 0.08 : 0.025) * Math.max(W, H);
     const p = state.pos ? [...state.pos] : [W / 2, H / 2];

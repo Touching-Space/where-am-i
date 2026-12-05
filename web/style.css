@@ -343,7 +343,7 @@ body.editing header nav button, body.editing #views button { min-height: 32px; p
 body.editing main { padding: 0 12px 12px; }
 
 /* finding the way shows only the conversation and the map; touch tools belong to "Learn the building" */
-body:not(.explore) .maptools, body:not(.explore) details#more, body:not(.explore) #now { display: none; }
+body:not(.explore) .maptools, body:not(.explore) details#more { display: none; }
 #steps:not(.open) li:nth-child(n+4) { display: none; }
 #steps:not(.open) li:nth-child(3)::after { display: none; }
 .msg.sys:has(+ #steps) { margin-bottom: 0; }
@@ -376,3 +376,6 @@ body.explore #surface .route, body.explore #surface .here, body.explore #maps bu
 /* Learn the building: the map keeps its height; the options open below it */
 body.explore .wayfind { height: auto; }
 body.explore #surfaceWrap { flex: none; height: max(520px, calc(100dvh - 190px)); }
+
+/* hovered place name sits at the top of the map in every view */
+#now { top: 10px; bottom: auto; left: 74px; right: 10px; text-align: center; font-weight: 600; }

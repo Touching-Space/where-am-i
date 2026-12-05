@@ -34,4 +34,4 @@ Where Am I combines these ideas for one venue: the program, the floor plan and t
 
 ## In this prototype
 
-Scripted: the replies to photos and descriptions, the colleague's shared place, the quiet place outside and "my next session". Computed: requests by topic, matched against session titles in the sample program. Locations, routes, the 3D walk and the printable maps are computed from the floor plans of the David L. Lawrence Convention Center. The touch map adapts a talking touch map that our team built and tested with blind and low-vision participants.
+The sessions are sample data from the competition's synthetic sandbox program, because the CHI 2027 program is not yet published. Scripted: the replies to photos and descriptions, the colleague's shared place, the quiet place outside and "my next session". Computed: requests by topic, matched against session titles in that sample program. Locations, routes, the 3D walk and the printable maps are computed from the floor plans of the David L. Lawrence Convention Center. The touch map adapts a talking touch map that our team built and tested with blind and low-vision participants.

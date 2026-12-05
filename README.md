@@ -2,7 +2,7 @@
 
 You focus on the conference. Where Am I finds the way.
 
-The convention center is large, the floors look alike, and it is easy to get lost between sessions. The conference program, the room list and the floor plan are a lot to search, compare and keep track of. With Where Am I, the attendee says what they want in their own words or with a photo: the talk they just left, their next session, "a talk on haptics", the nearest restroom. The app finds the rooms in the program, places them on the floor plan and shows the way on the map and in 3D. The prototype covers CHI 2027 at the David L. Lawrence Convention Center, Pittsburgh.
+The convention center is large, the floors look alike, and it is easy to get lost between sessions. The conference program, the room list and the floor plan are a lot to search, compare and keep track of. With Where Am I, the attendee says what they want in their own words or with a photo: the talk they just left, their next session, "a talk on haptics", the nearest restroom. The app finds the rooms in the program, places them on the floor plan and shows the way on the map and in 3D. The prototype covers CHI 2027 at the David L. Lawrence Convention Center, Pittsburgh. Its sessions are sample data from the competition's synthetic sandbox program; the CHI 2027 program is not yet published.
 
 The idea on one page, with use cases and the established names for it: [docs/IDEA.md](docs/IDEA.md).
 
@@ -52,7 +52,7 @@ Current vision-language models can describe a photo of a hallway in plain words:
 
 ## Functional and scripted
 
-Scripted: the replies to photos and descriptions, the colleague's shared place, the quiet place outside and "my next session". These are examples of what a vision-language model and a shared program would return. Computed from the floor plans and the program: matching a topic to sessions, locations, routes, distances, the 3D walk, the printable maps and the braille editor. The planned version sends the photo or the description to a vision-language model together with the floor plan and asks which place matches.
+Sample data: every session title, time and room. Scripted: the replies to photos and descriptions, the colleague's shared place, the quiet place outside and "my next session". These are examples of what a vision-language model and a shared program would return. Computed from the floor plans and the program: matching a topic to sessions, locations, routes, distances, the 3D walk, the printable maps and the braille editor. The planned version sends the photo or the description to a vision-language model together with the floor plan and asks which place matches.
 
 The touch map adapts a talking touch map that our team built and tested with blind and low-vision participants planning trips.
 
