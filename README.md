@@ -16,7 +16,7 @@ The building is large, the floors look alike, and it is easy to get lost between
 
 ## The idea: from words to places
 
-Where Am I turns what the attendee says into two points on the floor plan. The first point comes from clues about where they are: a photo, what they see, the talk they just left, the room they stand next to. The second comes from the name of what they want to reach: a room, a session, a colleague, a kind of place. A route connects the two.
+The attendee speaks in terms of what they are doing: a photo of what is in front of them, the talk they just left, the talk they want next, the nearest restroom. Matching that to rooms, floors and the map is the app's job. Where Am I turns what the attendee says into two points on the floor plan. The first point comes from clues about where they are: a photo, what they see, the talk they just left, the room they stand next to. The second comes from the name of what they want to reach: a room, a session, a colleague, a kind of place. A route connects the two.
 
 ## Why this is possible now
 
