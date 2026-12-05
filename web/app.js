@@ -111,42 +111,14 @@ function guideTone() {
 }
 
 /* ------------------------------------------------------------ speech */
-// One voice at a time: a recorded clip when there is one, the browser voice otherwise.
-// Every new line stops whatever is speaking; a dwell line waits for the current one.
-const VOICE = { map: {}, audio: null, queue: [], token: 0 };
-fetch("voice/index.json").then((r) => (r.ok ? r.json() : {})).then((m) => { VOICE.map = m; }).catch(() => {});
-function stopVoice() {
-  VOICE.token++; VOICE.queue = [];
-  if (VOICE.audio) { VOICE.audio.onended = VOICE.audio.onerror = null; VOICE.audio.pause(); VOICE.audio = null; }
-  if ("speechSynthesis" in window) speechSynthesis.cancel();
-}
-function busy() { return !!VOICE.audio || ("speechSynthesis" in window && (speechSynthesis.speaking || speechSynthesis.pending)); }
-function next() { const t = VOICE.queue.shift(); if (t) speakNow(t); }
-function speakSynth(text, tok) {
-  if (!("speechSynthesis" in window) || tok !== VOICE.token) return;
-  const u = new SpeechSynthesisUtterance(text); u.rate = 1.05; u.lang = "en-US";
-  u.onend = () => { if (tok === VOICE.token) next(); };
-  speechSynthesis.speak(u);
-}
-function speakNow(item) {
-  const [text, synth] = item, tok = VOICE.token, file = VOICE.map[text.trim()];
-  if (!file) return synth ? speakSynth(text, tok) : next();
-  const a = new Audio("voice/" + file); VOICE.audio = a;
-  const end = () => { if (VOICE.audio === a) VOICE.audio = null; if (tok === VOICE.token) next(); };
-  a.onended = end;
-  // a clip that cannot load falls back to the browser voice, never both
-  a.onerror = () => { if (VOICE.audio === a) VOICE.audio = null; if (synth) speakSynth(text, tok); else if (tok === VOICE.token) next(); };
-  a.play().catch((e) => { if (e && e.name === "NotAllowedError" && VOICE.audio === a) { VOICE.audio = null; if (synth) speakSynth(text, tok); } });
-}
-function say(text, { interrupt = true, voice = false } = {}) {
-  // only what the finger touches, or what the person asks to hear, is spoken aloud
+// The only spoken line: the name of the place under the finger, in the browser voice.
+function stopVoice() { if ("speechSynthesis" in window) speechSynthesis.cancel(); }
+function say(text, { voice = false } = {}) {
   $("#now").textContent = text;
-  // voice: "name" = a hovered place name, the only line the browser voice may read;
-  // voice: true = play the recorded clip if there is one, otherwise stay silent
-  if (state.srOnly || !voice) return;
-  const item = [text, voice === "name"];
-  if (interrupt) { stopVoice(); speakNow(item); return; }
-  if (busy()) VOICE.queue.push(item); else speakNow(item);
+  if (state.srOnly || voice !== "name" || !("speechSynthesis" in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text); u.rate = 1.05; u.lang = "en-US";
+  speechSynthesis.speak(u);
 }
 
 /* ------------------------------------------------------------ descriptions */
@@ -457,7 +429,6 @@ async function main() {
     say(`You are at ${f ? f.name : "this point"}. Now ask where to go, for example "nearest restroom".`);
   });
   $("#hereClear").addEventListener("click", () => { Route.clearHere(); say("Starting place cleared."); });
-  $("#stepsRead").addEventListener("click", () => Route.readAll());
   
   document.querySelectorAll(".stage").forEach((b) => b.setAttribute("aria-pressed", +b.dataset.stage === state.stage));
   const first = new URLSearchParams(location.search).get("map") || "L3";

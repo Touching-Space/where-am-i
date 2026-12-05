@@ -31,11 +31,6 @@
   function bubble(who, content) {
     const d = document.createElement("div"); d.className = "msg " + who;
     if (typeof content === "string") d.textContent = content; else d.appendChild(content);
-    if (who === "sys" && typeof content === "string") {
-      const b = document.createElement("button"); b.type = "button"; b.className = "hear"; b.setAttribute("aria-label", "Read this aloud");
-      b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>';
-      b.addEventListener("click", () => say(content, { voice: true })); d.appendChild(b);
-    }
     chat.appendChild(d); scroll(); return d;
   }
   async function think(ms = 750, label) {

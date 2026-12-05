@@ -43,7 +43,6 @@ uv run python build/build_print.py   # web/print: STL files, legends, previews
 | Streets and buildings around the venue | OpenStreetMap contributors (ODbL) |
 | Levels 1 to 4 | Redrawn from the venue's 2023 floor plan booklet ([PDF](https://s3.amazonaws.com/pburgh-dlcc/Uploaded/2023-DLCC-Floorplans.pdf)); room numbers, areas and seats from its tables |
 | Sessions | The competition's synthetic sandbox programme (CC BY-NC-SA 4.0), assigned to rooms by number |
-| Voice | Recorded with OpenAI text-to-speech (`web/voice`) |
 | Photo at Allegheny Overlook | Douglas Muth, CC BY-SA 2.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anthrocon_Art_Show_Location_(53881584509).jpg) |
 | Photo at Concourse A | Douglas Muth, CC BY-SA 2.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Concourse_A_(53880350077).jpg) |
 | Photo at Room 404 | Piotrus, CC BY-SA 3.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Meeting_Room_404.JPG) |

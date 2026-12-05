@@ -353,7 +353,7 @@ const Route = (() => {
       const li2 = document.createElement("li"), b = document.createElement("button");
       b.textContent = s.text; b.className = "steptext";
       if (li === route.leg && dist(s.at, l.way[Math.min(route.next, l.way.length - 1)]) < 1e-6 && !s.end) li2.className = "now";
-      b.addEventListener("click", () => { if (l.map !== state.map) setMap(l.map.id, false); say(s.text, { voice: true }); });
+      b.addEventListener("click", () => { if (l.map !== state.map) setMap(l.map.id, false); say(s.text); });
       li2.appendChild(b); ol.appendChild(li2);
     }));
   }
