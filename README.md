@@ -2,7 +2,7 @@
 
 You focus on the conference. Where Am I finds the way.
 
-Attendees at a conference are busy, and they want to spend their time on talks and people. With Where Am I, the attendee states the result they want, in words or with a photo, and the app links it to a place on the floor plan and a route. Without this, attendees spend much of the day working out where they are, which room the next talk is in and how to get there, in a building where the floors look alike. The prototype covers CHI 2027 at the David L. Lawrence Convention Center, Pittsburgh, with sample sessions because the CHI 2027 program is not yet published.
+Attendees at a conference are busy, yet they spend much of the day working out where they are, which room the next talk is in and how to get there, in a building where the floors look alike. With Where Am I, an attendee says or shows the result directly: the talk they just left, the next session, a photo of the hallway. The app links it to the program and the floor plans, and shows where the attendee is and the route to the room. The prototype covers CHI 2027 at the David L. Lawrence Convention Center, Pittsburgh, with sample sessions because the CHI 2027 program is not yet published.
 
 The idea on one page, with use cases and the established names for it: [docs/IDEA.md](docs/IDEA.md).
 
@@ -12,7 +12,7 @@ Live demo: https://touching-space.github.io/where-am-i/
 
 ## From words to places
 
-Where Am I turns what the attendee says into two points on the floor plan. The first point comes from clues about where they are: a photo, what they see, the talk they just left, the room they stand next to. The second comes from what they want to reach: a room, a session, a topic, a colleague, a kind of place. A route connects the two.
+Where Am I turns what the attendee says into two points on the floor plan. The first point comes from clues about where they are: a photo, what they see, the talk they just left, the room they stand next to. The second comes from the destination they name: a room, a session, a topic, a colleague, a kind of place. A route connects the two.
 
 Current vision-language models can describe a photo of a hallway in plain words: a window over the river, a ballroom entrance, a terrace one floor below. A venue's floor plans and program name the same places, so a route can start from a description and end at a session.
 

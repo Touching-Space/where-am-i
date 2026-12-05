@@ -2,13 +2,13 @@
 
 ## You focus on the conference. Where Am I finds the way.
 
-Attendees at a conference are busy, and they want to spend their time on talks and people. With Where Am I, the attendee states the result they want, in words or with a photo, and the app links it to a place on the floor plan and a route. Without this, attendees spend much of the day working out where they are, which room the next talk is in and how to get there, in a building where the floors look alike.
+Attendees at a conference are busy, yet they spend much of the day working out where they are, which room the next talk is in and how to get there, in a building where the floors look alike. With Where Am I, an attendee says or shows the result directly: the talk they just left, the next session, a photo of the hallway. The app links it to the program and the floor plans, and shows where the attendee is and the route to the room.
 
 ## Use cases
 
 | Situation | The attendee says or sends | The app returns |
 |---|---|---|
-| Between talks | The talk they just left and the one they want next | Both rooms on the map, the route, turn-by-turn steps, the elevator ride, a 3D walk |
+| Between talks | The talk they just left and the next session | Both rooms on the map, the route, turn-by-turn steps, the elevator ride, a 3D walk |
 | In a hallway with no sign | A photo, or "a long window over the river, and a big hall one floor below me" | The matching place; one question when two places fit |
 | A topic, not a title | "A talk on haptics" | The soonest matching session in the program, its room and the route |
 | Everyday needs | The nearest restroom, a colleague who shares their location, a quiet place outside | The place and the route |
