@@ -5,7 +5,7 @@
   const STEM = { OUT: "around_venue", L1: "level1", L2: "level2", L3: "level3", L4: "level4" };
   // must match build/build_print.py
   const PLATE_W = 215, MARGIN = 10, BOTTOM = 16;
-  let view = "touch", three = null, loadedStem = null;
+  let view = "touch", three = null, threeReady = null, loadedStem = null;
 
   /* ---------------- tabs */
   const tabs = [...document.querySelectorAll('#views [role="tab"]')];
@@ -97,9 +97,7 @@
   }
 
   /* ---------------- 3D model */
-  function loadScript(src) {
-    return new Promise((ok, bad) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = bad; document.head.appendChild(s); });
-  }
+  const loadScript = window.loadOnce;
   function parseSTL(buf) {
     const dv = new DataView(buf), n = dv.getUint32(80, true);
     const pos = new Float32Array(n * 9), nor = new Float32Array(n * 9);
@@ -146,7 +144,7 @@
   }
   async function openModel() {
     if (!three) {
-      try { await initThree(); } catch (e) { document.getElementById("model3d").textContent = "The 3D viewer could not load here. The STL download still works."; return; }
+      try { await (threeReady = threeReady || initThree()); } catch (e) { threeReady = null; document.getElementById("model3d").textContent = "The 3D viewer could not load here. The STL download still works."; return; }
     }
     const stem = STEM[state.map.id] || state.map.id;
     const key = stem + (state.map._edited ? ":" + Date.now() : "");

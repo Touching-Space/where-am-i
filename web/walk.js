@@ -8,7 +8,7 @@ const Walk = (() => {
     hall: 0xd5cdec, public: 0xf4f2ec, terrace: 0xbfe0b5, park: 0xbfe0b5, below: 0xdadbd8, water: 0xb5d5ee, building: 0xd5d8dd, venue: 0xe2d3c2, street: 0xc9ccd1, poi: 0xf0b429 };
   const EYE = 5.5;
   let T, renderer, scene, camera, controls, group, box, mapId = null, mode = "floor", walking = null, keys = {};
-  const load = (src) => new Promise((ok, bad) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = bad; document.head.appendChild(s); });
+  const load = window.loadOnce;
 
   async function init() {
     box = document.getElementById("walk3d");
@@ -162,7 +162,12 @@ const Walk = (() => {
   }
   function walkRoute() {
     const l = routeLeg();
-    if (!l) { status('No route on this floor yet. Ask on the Touch tab, for example "I am at room 301", then "room 405".'); return; }
+    if (!l) {
+      // the route is on another floor: start where it starts
+      const legs = window.Route && Route.legs ? Route.legs() : [];
+      if (legs.length) { setMap(legs[0].map.id, false); setTimeout(walkRoute, 600); return; }
+      status("No route yet. Open Find your way, say where you are and where you want to go."); return;
+    }
     mode = "eye"; controls.enabled = false;
     const pts = l.pts.map(P); walking = { pts, i: 0, t: 0, yaw: null }; bigLabels(false);
     status("Walking the route at eye level. Floor view stops it.");
@@ -193,13 +198,20 @@ const Walk = (() => {
   const bigLabels = (on) => group && group.children.forEach((o) => { if (o.userData.big) o.visible = on; });
   const status = (t) => { const s = document.getElementById("walkStatus"); if (s) s.textContent = t; };
 
-  async function open() {
-    if (!renderer) {
-      try { await init(); } catch (e) { document.getElementById("walk3d").textContent = "The 3D view could not load here."; return; }
+  // one renderer only: two opens while three.js is still loading must share the same start
+  let ready = null;
+  function start() {
+    if (!ready) ready = init().then(() => {
       document.getElementById("walkFloor").addEventListener("click", setFloor);
       document.getElementById("walkEye").addEventListener("click", setEye);
       document.getElementById("walkRoute").addEventListener("click", walkRoute);
-    }
+      renderer.domElement.addEventListener("webglcontextlost", (e) => e.preventDefault());
+      renderer.domElement.addEventListener("webglcontextrestored", () => { mapId = null; open(); });
+    });
+    return ready;
+  }
+  async function open() {
+    try { await start(); } catch (e) { ready = null; document.getElementById("walk3d").textContent = "The 3D view could not load here. Reload the page to try again."; return; }
     const key = state.map.id + (state.map._edited ? ":e" : "");
     if (!group || !mapId || !mapId.startsWith(key)) build(); else { drawRoute(); }
     document.getElementById("walkTitle").textContent = `${state.map.name} in 3D`;

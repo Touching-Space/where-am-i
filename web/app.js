@@ -2,6 +2,13 @@
    the name of each place it enters; routes are computed on the floor plans.
    Everything runs in the browser. */
 "use strict";
+// each library loads once, however many views ask for it at the same moment
+const LOADS = {};
+window.loadOnce = (src) => LOADS[src] || (LOADS[src] = new Promise((ok, bad) => {
+  const s = document.createElement("script"); s.src = src; s.onload = ok;
+  s.onerror = () => { delete LOADS[src]; s.remove(); bad(new Error("could not load " + src)); };
+  document.head.appendChild(s);
+}));
 
 const $ = (s) => document.querySelector(s);
 const SVGNS = "http://www.w3.org/2000/svg";
@@ -104,32 +111,42 @@ function guideTone() {
 }
 
 /* ------------------------------------------------------------ speech */
-// recorded voice for every fixed sentence (voice/index.json); the browser voice reads anything else
-const VOICE = { map: {}, audio: null, queue: [] };
+// One voice at a time: a recorded clip when there is one, the browser voice otherwise.
+// Every new line stops whatever is speaking; a dwell line waits for the current one.
+const VOICE = { map: {}, audio: null, queue: [], token: 0 };
 fetch("voice/index.json").then((r) => (r.ok ? r.json() : {})).then((m) => { VOICE.map = m; }).catch(() => {});
-function speakSynth(text) {
-  if (!("speechSynthesis" in window)) return;
-  const u = new SpeechSynthesisUtterance(text); u.rate = 1.05; u.lang = "en-US"; speechSynthesis.speak(u);
+function stopVoice() {
+  VOICE.token++; VOICE.queue = [];
+  if (VOICE.audio) { VOICE.audio.onended = VOICE.audio.onerror = null; VOICE.audio.pause(); VOICE.audio = null; }
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
 }
-// a clip that is missing or blocked falls back to the browser voice
-function playClip(file, text) {
-  const a = new Audio("voice/" + file); VOICE.audio = a; let done = false;
-  const fail = () => { if (done) return; done = true; if (VOICE.audio === a && text) speakSynth(text); };
-  a.onerror = fail;
-  a.onended = () => { done = true; const next = VOICE.queue.shift(); if (next) playClip(next[0], next[1]); };
-  a.play().catch(fail);
+function busy() { return !!VOICE.audio || ("speechSynthesis" in window && (speechSynthesis.speaking || speechSynthesis.pending)); }
+function next() { const t = VOICE.queue.shift(); if (t) speakNow(t); }
+function speakSynth(text, tok) {
+  if (!("speechSynthesis" in window) || tok !== VOICE.token) return;
+  const u = new SpeechSynthesisUtterance(text); u.rate = 1.05; u.lang = "en-US";
+  u.onend = () => { if (tok === VOICE.token) next(); };
+  speechSynthesis.speak(u);
+}
+function speakNow(item) {
+  const [text, synth] = item, tok = VOICE.token, file = VOICE.map[text.trim()];
+  if (!file) return synth ? speakSynth(text, tok) : next();
+  const a = new Audio("voice/" + file); VOICE.audio = a;
+  const end = () => { if (VOICE.audio === a) VOICE.audio = null; if (tok === VOICE.token) next(); };
+  a.onended = end;
+  // a clip that cannot load falls back to the browser voice, never both
+  a.onerror = () => { if (VOICE.audio === a) VOICE.audio = null; if (synth) speakSynth(text, tok); else if (tok === VOICE.token) next(); };
+  a.play().catch((e) => { if (e && e.name === "NotAllowedError" && VOICE.audio === a) { VOICE.audio = null; if (synth) speakSynth(text, tok); } });
 }
 function say(text, { interrupt = true, voice = false } = {}) {
   // only what the finger touches, or what the person asks to hear, is spoken aloud
   $("#now").textContent = text;
+  // voice: "name" = a hovered place name, the only line the browser voice may read;
+  // voice: true = play the recorded clip if there is one, otherwise stay silent
   if (state.srOnly || !voice) return;
-  const file = VOICE.map[text.trim()];
-  if (interrupt) { VOICE.queue = []; if (VOICE.audio) VOICE.audio.pause(); if ("speechSynthesis" in window) speechSynthesis.cancel(); }
-  if (file) {
-    if (!interrupt && VOICE.audio && !VOICE.audio.paused && !VOICE.audio.ended) VOICE.queue.push([file, text]); else playClip(file, text);
-    return;
-  }
-  speakSynth(text);
+  const item = [text, voice === "name"];
+  if (interrupt) { stopVoice(); speakNow(item); return; }
+  if (busy()) VOICE.queue.push(item); else speakNow(item);
 }
 
 /* ------------------------------------------------------------ descriptions */
@@ -216,7 +233,7 @@ function renderList() {
     if (seen.has(f.name) && (f.kind === "restroom" || f.kind === "elevator")) return;
     seen.add(f.name);
     const li = document.createElement("li"), b = document.createElement("button");
-    b.textContent = f.name; b.addEventListener("click", () => { say(detail(f), { voice: true }); startGuide(f); });
+    b.textContent = f.name; b.addEventListener("click", () => { say(f.name, { voice: "name" }); $("#now").textContent = detail(f); startGuide(f); });
     li.appendChild(b); ul.appendChild(li);
   });
 }
@@ -242,8 +259,8 @@ function moveTo(pt) {
   if (f) {
     f._el && f._el.classList.add("hot");
     click(); setHum(f); if (!state.target) Haptics.place(f.kind);
-    if (!state.target) say(f.name, { voice: true });
-    state.dwellTimer = setTimeout(() => { if (state.hot === f && !state.target) say(detail(f), { interrupt: false, voice: true }); }, 1100);
+    if (!state.target) say(f.name, { voice: "name" });
+    state.dwellTimer = setTimeout(() => { if (state.hot === f && !state.target) say(detail(f), { interrupt: false }); }, 1100);
   } else {
     setHum(null); if (!state.target) Haptics.edge();
   }
@@ -269,7 +286,7 @@ function bindSurface() {
     const p = state.pos ? [...state.pos] : [W / 2, H / 2];
     const mv = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] }[e.key];
     if (mv) { e.preventDefault(); p[0] = Math.max(0, Math.min(W, p[0] + mv[0])); p[1] = Math.max(0, Math.min(H, p[1] + mv[1])); moveTo(p); }
-    else if (e.key === "Enter" && state.hot) { e.preventDefault(); say(detail(state.hot), { voice: true }); }
+    else if (e.key === "Enter" && state.hot) { e.preventDefault(); say(detail(state.hot)); }
   });
 }
 function setMap(id, announce = true) {
@@ -431,7 +448,7 @@ async function main() {
     tap: "Vibration: this iPhone gives one light tap when you enter a place.",
     none: "Vibration: this device or browser cannot vibrate from a web page. Android phones can; on iPhone it needs iOS 18 or later." }[Haptics.kind];
   if (!Haptics.supported) { $("#vibBtn").hidden = true; }
-  $("#srBtn").addEventListener("click", (e) => { state.srOnly = !state.srOnly; e.target.setAttribute("aria-pressed", state.srOnly); if (state.srOnly) { speechSynthesis.cancel(); if (VOICE.audio) VOICE.audio.pause(); } });
+  $("#srBtn").addEventListener("click", (e) => { state.srOnly = !state.srOnly; e.target.setAttribute("aria-pressed", state.srOnly); if (state.srOnly) stopVoice(); });
   buildClock(); bindSurface();
   $("#hereBtn").addEventListener("click", () => {
     if (!state.hot && !state.pos) return say("Put your finger on the place where you are first, then press I am here.");

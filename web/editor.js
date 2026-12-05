@@ -650,7 +650,7 @@ const Editor = (() => {
 
   /* ---------------- 3D model (left): click a surface to select it */
   async function ensureLibs() {
-    const load = (src) => new Promise((ok, bad) => { if ([...document.scripts].some((s) => s.src === src)) return ok(); const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = bad; document.head.appendChild(s); });
+    const load = window.loadOnce;
     if (!window.THREE) await load("https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js");
     if (!THREE.OrbitControls) await load("https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js");
     if (!window.ClipperLib) await load("https://cdn.jsdelivr.net/npm/clipper-lib@6.4.2/clipper.js");
