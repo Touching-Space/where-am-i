@@ -32,4 +32,4 @@ Where Am I combines these ideas for one venue: the program, the floor plan and t
 
 ## In this prototype
 
-The sessions are sample data from the competition's synthetic sandbox program, because the CHI 2027 program is not yet published. Scripted: the replies to photos and descriptions, the colleague's shared place, the quiet place outside and "my next session". Computed: requests by topic, matched against session titles in that sample program. Locations, routes, the 3D walk and the printable maps are computed from the floor plans of the David L. Lawrence Convention Center.
+This prototype demonstrates the idea. Most of its AI services are scripted: the replies to photos and descriptions, the next session, the colleague and the quiet place are fixed examples of what a vision-language model would return, and real use may differ from them. The sessions are sample data from the competition's synthetic sandbox program, because the CHI 2027 program is not yet published.
