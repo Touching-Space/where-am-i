@@ -1,0 +1,4986 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T09:22:28Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 11694303,
+  "bounds": {
+    "minlat": 40.4444716,
+    "minlon": -79.9957242,
+    "maxlat": 40.4446780,
+    "maxlon": -79.9956316
+  },
+  "nodes": [
+    683705096,
+    6281265122,
+    104633434
+  ],
+  "geometry": [
+    { "lat": 40.4446780, "lon": -79.9957242 },
+    { "lat": 40.4445258, "lon": -79.9956571 },
+    { "lat": 40.4444716, "lon": -79.9956316 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "name": "10th Street",
+    "tiger:name_base": "10th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222",
+    "turn:lanes:forward": "left|right"
+  }
+},
+{
+  "type": "way",
+  "id": 11714689,
+  "bounds": {
+    "minlat": 40.4454268,
+    "minlon": -79.9986069,
+    "maxlat": 40.4457940,
+    "maxlon": -79.9982680
+  },
+  "nodes": [
+    683704630,
+    683704702,
+    6216631446,
+    683704703,
+    2930613595,
+    2930613594
+  ],
+  "geometry": [
+    { "lat": 40.4457940, "lon": -79.9982680 },
+    { "lat": 40.4456635, "lon": -79.9983487 },
+    { "lat": 40.4455868, "lon": -79.9984149 },
+    { "lat": 40.4455238, "lon": -79.9984843 },
+    { "lat": 40.4454808, "lon": -79.9985369 },
+    { "lat": 40.4454268, "lon": -79.9986069 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Fort Duquesne",
+    "tiger:name_type": "Blvd"
+  }
+},
+{
+  "type": "way",
+  "id": 11715479,
+  "bounds": {
+    "minlat": 40.4452423,
+    "minlon": -79.9991157,
+    "maxlat": 40.4453897,
+    "maxlon": -79.9990528
+  },
+  "nodes": [
+    683704691,
+    3582442107,
+    683704692
+  ],
+  "geometry": [
+    { "lat": 40.4453897, "lon": -79.9991157 },
+    { "lat": 40.4453295, "lon": -79.9990870 },
+    { "lat": 40.4452423, "lon": -79.9990528 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lcn": "yes",
+    "name": "9th Street",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "9th",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222",
+    "turn:lanes:forward": "left|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 11830744,
+  "bounds": {
+    "minlat": 40.4471457,
+    "minlon": -79.9924577,
+    "maxlat": 40.4477861,
+    "maxlon": -79.9917932
+  },
+  "nodes": [
+    105983573,
+    6181681749,
+    6181961587,
+    6181945951,
+    105983593
+  ],
+  "geometry": [
+    { "lat": 40.4477861, "lon": -79.9924577 },
+    { "lat": 40.4477406, "lon": -79.9924094 },
+    { "lat": 40.4476554, "lon": -79.9923206 },
+    { "lat": 40.4472102, "lon": -79.9918568 },
+    { "lat": 40.4471457, "lon": -79.9917932 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "13th Street",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "13th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 11835628,
+  "bounds": {
+    "minlat": 40.4428300,
+    "minlon": -79.9973432,
+    "maxlat": 40.4430927,
+    "maxlon": -79.9968074
+  },
+  "nodes": [
+    105963734,
+    1362263243,
+    1362263242,
+    8484452966,
+    1362263241,
+    1362263240,
+    8815653595,
+    1362263238,
+    1362263236,
+    8484452964,
+    1362263228,
+    106056465
+  ],
+  "geometry": [
+    { "lat": 40.4430927, "lon": -79.9973432 },
+    { "lat": 40.4430538, "lon": -79.9973213 },
+    { "lat": 40.4430321, "lon": -79.9973038 },
+    { "lat": 40.4430236, "lon": -79.9972907 },
+    { "lat": 40.4430142, "lon": -79.9972763 },
+    { "lat": 40.4429938, "lon": -79.9972378 },
+    { "lat": 40.4429784, "lon": -79.9972053 },
+    { "lat": 40.4429728, "lon": -79.9971934 },
+    { "lat": 40.4428730, "lon": -79.9969237 },
+    { "lat": 40.4428651, "lon": -79.9969019 },
+    { "lat": 40.4428566, "lon": -79.9968784 },
+    { "lat": 40.4428300, "lon": -79.9968074 }
+  ],
+  "tags": {
+    "alt_name": "Seventh Avenue",
+    "highway": "secondary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "maxspeed": "20 mph",
+    "name": "7th Avenue",
+    "note": "given from state to Pittsburgh February 1, 1982",
+    "old_ref_legislative": "228",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "7th",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15219",
+    "tiger:zip_right": "15219"
+  }
+},
+{
+  "type": "way",
+  "id": 11836235,
+  "bounds": {
+    "minlat": 40.4463788,
+    "minlon": -79.9943696,
+    "maxlat": 40.4477861,
+    "maxlon": -79.9924577
+  },
+  "nodes": [
+    106066071,
+    1510809901,
+    6181788261,
+    6181788260,
+    3171926736,
+    6181788259,
+    3171926737,
+    3171926738,
+    6181681744,
+    3171926739,
+    6181681743,
+    3828012256,
+    3171926740,
+    6181681751,
+    105983573
+  ],
+  "geometry": [
+    { "lat": 40.4463788, "lon": -79.9943696 },
+    { "lat": 40.4464004, "lon": -79.9942970 },
+    { "lat": 40.4465437, "lon": -79.9940571 },
+    { "lat": 40.4466922, "lon": -79.9938298 },
+    { "lat": 40.4467505, "lon": -79.9937483 },
+    { "lat": 40.4468153, "lon": -79.9936692 },
+    { "lat": 40.4469023, "lon": -79.9935818 },
+    { "lat": 40.4471095, "lon": -79.9933922 },
+    { "lat": 40.4471696, "lon": -79.9933391 },
+    { "lat": 40.4472171, "lon": -79.9932888 },
+    { "lat": 40.4472708, "lon": -79.9932240 },
+    { "lat": 40.4473355, "lon": -79.9931395 },
+    { "lat": 40.4474076, "lon": -79.9930307 },
+    { "lat": 40.4477467, "lon": -79.9925202 },
+    { "lat": 40.4477861, "lon": -79.9924577 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "3",
+    "maxspeed": "25 mph",
+    "name": "Waterfront Drive",
+    "old_name": "Etna Street",
+    "sidewalk:both": "separate",
+    "source:name": "TIGER",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 11851964,
+  "bounds": {
+    "minlat": 40.4456986,
+    "minlon": -79.9941502,
+    "maxlat": 40.4470120,
+    "maxlon": -79.9920098
+  },
+  "nodes": [
+    106316061,
+    1285248301,
+    1285248321,
+    1285248329,
+    6181961870,
+    106316069,
+    6182014608,
+    6114012041,
+    6181961608,
+    6114012040,
+    6181961609
+  ],
+  "geometry": [
+    { "lat": 40.4456986, "lon": -79.9941502 },
+    { "lat": 40.4457435, "lon": -79.9940004 },
+    { "lat": 40.4457657, "lon": -79.9939407 },
+    { "lat": 40.4457949, "lon": -79.9938866 },
+    { "lat": 40.4459779, "lon": -79.9936081 },
+    { "lat": 40.4463645, "lon": -79.9930183 },
+    { "lat": 40.4463879, "lon": -79.9929798 },
+    { "lat": 40.4466581, "lon": -79.9925588 },
+    { "lat": 40.4468017, "lon": -79.9923411 },
+    { "lat": 40.4468894, "lon": -79.9922082 },
+    { "lat": 40.4470120, "lon": -79.9920098 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "Smallman Street",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Smallman",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 11852515,
+  "bounds": {
+    "minlat": 40.4460087,
+    "minlon": -79.9946955,
+    "maxlat": 40.4467241,
+    "maxlon": -79.9942732
+  },
+  "nodes": [
+    689935623,
+    106322621,
+    6216483708,
+    106066071,
+    6216483650,
+    685966898,
+    6216483649,
+    683704639
+  ],
+  "geometry": [
+    { "lat": 40.4460087, "lon": -79.9942747 },
+    { "lat": 40.4461462, "lon": -79.9942732 },
+    { "lat": 40.4462703, "lon": -79.9943236 },
+    { "lat": 40.4463788, "lon": -79.9943696 },
+    { "lat": 40.4464542, "lon": -79.9944264 },
+    { "lat": 40.4465376, "lon": -79.9944965 },
+    { "lat": 40.4466393, "lon": -79.9945954 },
+    { "lat": 40.4467241, "lon": -79.9946955 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lcn": "yes",
+    "name": "11th Street",
+    "old_ref_legislative": "1039 Spur A",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 11957966,
+  "bounds": {
+    "minlat": 40.4457793,
+    "minlon": -79.9930183,
+    "maxlat": 40.4463645,
+    "maxlon": -79.9924079
+  },
+  "nodes": [
+    105965301,
+    5175252870,
+    13575241036,
+    104565406,
+    6182141247,
+    106316069
+  ],
+  "geometry": [
+    { "lat": 40.4457793, "lon": -79.9924079 },
+    { "lat": 40.4458359, "lon": -79.9924476 },
+    { "lat": 40.4459691, "lon": -79.9925943 },
+    { "lat": 40.4460743, "lon": -79.9927102 },
+    { "lat": 40.4463194, "lon": -79.9929704 },
+    { "lat": 40.4463645, "lon": -79.9930183 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "12th Street",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "12th",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 11959751,
+  "bounds": {
+    "minlat": 40.4438986,
+    "minlon": -80.0044784,
+    "maxlat": 40.4455279,
+    "maxlon": -79.9989815
+  },
+  "nodes": [
+    683704668,
+    683704698,
+    683704699,
+    683704700,
+    107650837
+  ],
+  "geometry": [
+    { "lat": 40.4438986, "lon": -80.0044784 },
+    { "lat": 40.4442446, "lon": -80.0031315 },
+    { "lat": 40.4444216, "lon": -80.0024820 },
+    { "lat": 40.4449927, "lon": -80.0006311 },
+    { "lat": 40.4455279, "lon": -79.9989815 }
+  ],
+  "tags": {
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "maxspeed": "35 mph",
+    "name": "10th Street Bypass",
+    "old_ref_legislative": "1039 Spur A",
+    "oneway": "no",
+    "ref:penndot": "SR 2128",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "10th Street",
+    "tiger:name_type": "Byp"
+  }
+},
+{
+  "type": "way",
+  "id": 54215628,
+  "bounds": {
+    "minlat": 40.4457940,
+    "minlon": -79.9982680,
+    "maxlat": 40.4458204,
+    "maxlon": -79.9981913
+  },
+  "nodes": [
+    683704630,
+    3276159575
+  ],
+  "geometry": [
+    { "lat": 40.4457940, "lon": -79.9982680 },
+    { "lat": 40.4458204, "lon": -79.9981913 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "35 mph",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "old_ref_legislative": "1039 Spur A",
+    "ref": "Purple Belt",
+    "ref:penndot": "SR 2128"
+  }
+},
+{
+  "type": "way",
+  "id": 54216346,
+  "bounds": {
+    "minlat": 40.4446780,
+    "minlon": -79.9957289,
+    "maxlat": 40.4450378,
+    "maxlon": -79.9957030
+  },
+  "nodes": [
+    683705096,
+    683705097,
+    6216484000,
+    6216483999,
+    683705098,
+    3295862031,
+    6216528718,
+    3295862030
+  ],
+  "geometry": [
+    { "lat": 40.4446780, "lon": -79.9957242 },
+    { "lat": 40.4447804, "lon": -79.9957273 },
+    { "lat": 40.4448146, "lon": -79.9957289 },
+    { "lat": 40.4448477, "lon": -79.9957265 },
+    { "lat": 40.4449133, "lon": -79.9957113 },
+    { "lat": 40.4449594, "lon": -79.9957041 },
+    { "lat": 40.4449897, "lon": -79.9957032 },
+    { "lat": 40.4450378, "lon": -79.9957030 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "name": "10th Street",
+    "oneway": "yes",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "10th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 54216348,
+  "bounds": {
+    "minlat": 40.4463980,
+    "minlon": -79.9966108,
+    "maxlat": 40.4464734,
+    "maxlon": -79.9964136
+  },
+  "nodes": [
+    683705108,
+    683705109
+  ],
+  "geometry": [
+    { "lat": 40.4463980, "lon": -79.9966108 },
+    { "lat": 40.4464734, "lon": -79.9964136 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "covered": "yes",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "old_ref_legislative": "1039 Spur A",
+    "ref": "Purple Belt",
+    "ref:penndot": "SR 2128"
+  }
+},
+{
+  "type": "way",
+  "id": 54216349,
+  "bounds": {
+    "minlat": 40.4464734,
+    "minlon": -79.9964136,
+    "maxlat": 40.4468474,
+    "maxlon": -79.9954411
+  },
+  "nodes": [
+    683705109,
+    683705100,
+    6216483989,
+    3276159578
+  ],
+  "geometry": [
+    { "lat": 40.4464734, "lon": -79.9964136 },
+    { "lat": 40.4464964, "lon": -79.9963536 },
+    { "lat": 40.4465283, "lon": -79.9962620 },
+    { "lat": 40.4468474, "lon": -79.9954411 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "covered": "yes",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "old_ref_legislative": "1039 Spur A",
+    "ref": "Purple Belt",
+    "ref:penndot": "SR 2128",
+    "sidewalk:both": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 54327136,
+  "bounds": {
+    "minlat": 40.4430246,
+    "minlon": -79.9927519,
+    "maxlat": 40.4441046,
+    "maxlon": -79.9911034
+  },
+  "nodes": [
+    684828130,
+    684828131,
+    684828132,
+    684828133
+  ],
+  "geometry": [
+    { "lat": 40.4441046, "lon": -79.9911034 },
+    { "lat": 40.4439637, "lon": -79.9913487 },
+    { "lat": 40.4434207, "lon": -79.9921695 },
+    { "lat": 40.4430246, "lon": -79.9927519 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "destination": "PPG Arena;6th Avenue",
+    "destination:ref:to": "PA 51 Truck",
+    "expressway": "yes",
+    "foot": "no",
+    "highway": "primary",
+    "horse": "no",
+    "lanes": "1",
+    "layer": "3",
+    "name": "Bigelow Boulevard",
+    "name:etymology:wikidata": "Q5344325",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 54329379,
+  "bounds": {
+    "minlat": 40.4421634,
+    "minlon": -79.9936534,
+    "maxlat": 40.4430246,
+    "maxlon": -79.9927519
+  },
+  "nodes": [
+    684828133,
+    684828134,
+    684828135,
+    684828136,
+    684828137
+  ],
+  "geometry": [
+    { "lat": 40.4430246, "lon": -79.9927519 },
+    { "lat": 40.4429008, "lon": -79.9929345 },
+    { "lat": 40.4427501, "lon": -79.9931079 },
+    { "lat": 40.4425150, "lon": -79.9933344 },
+    { "lat": 40.4421634, "lon": -79.9936534 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "expressway": "yes",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "1",
+    "name": "Bigelow Boulevard",
+    "name:etymology:wikidata": "Q5344325",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 54340593,
+  "bounds": {
+    "minlat": 40.4439452,
+    "minlon": -79.9990032,
+    "maxlat": 40.4451382,
+    "maxlon": -79.9984666
+  },
+  "nodes": [
+    104870792,
+    5312909770,
+    8815861391,
+    104690639,
+    6289135732,
+    6289135735,
+    5171316617
+  ],
+  "geometry": [
+    { "lat": 40.4451382, "lon": -79.9990032 },
+    { "lat": 40.4450814, "lon": -79.9989768 },
+    { "lat": 40.4449698, "lon": -79.9989265 },
+    { "lat": 40.4442690, "lon": -79.9986107 },
+    { "lat": 40.4440728, "lon": -79.9985234 },
+    { "lat": 40.4440239, "lon": -79.9985016 },
+    { "lat": 40.4439452, "lon": -79.9984666 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "maxspeed:type": "sign",
+    "name": "9th Street",
+    "sidewalk:both": "separate",
+    "smoothness": "good",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "9th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 54448147,
+  "bounds": {
+    "minlat": 40.4446276,
+    "minlon": -79.9927816,
+    "maxlat": 40.4447331,
+    "maxlon": -79.9926127
+  },
+  "nodes": [
+    2634770676,
+    5175252866,
+    105963800
+  ],
+  "geometry": [
+    { "lat": 40.4446276, "lon": -79.9927816 },
+    { "lat": 40.4446711, "lon": -79.9927151 },
+    { "lat": 40.4447331, "lon": -79.9926127 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 54448148,
+  "bounds": {
+    "minlat": 40.4438199,
+    "minlon": -79.9937721,
+    "maxlat": 40.4441102,
+    "maxlon": -79.9933951
+  },
+  "nodes": [
+    2634770633,
+    2634770644,
+    2634770659,
+    105963788
+  ],
+  "geometry": [
+    { "lat": 40.4438199, "lon": -79.9937721 },
+    { "lat": 40.4438821, "lon": -79.9937075 },
+    { "lat": 40.4440692, "lon": -79.9934575 },
+    { "lat": 40.4441102, "lon": -79.9933951 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224",
+    "turn:lanes": "left|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 54800526,
+  "bounds": {
+    "minlat": 40.4424605,
+    "minlon": -79.9958006,
+    "maxlat": 40.4436474,
+    "maxlon": -79.9951862
+  },
+  "nodes": [
+    105012363,
+    5317312523,
+    6227359478,
+    6227359477,
+    689934647,
+    6227359476,
+    689934650,
+    6227359475,
+    6227359474,
+    5166276680,
+    104633450
+  ],
+  "geometry": [
+    { "lat": 40.4424605, "lon": -79.9958006 },
+    { "lat": 40.4425399, "lon": -79.9957468 },
+    { "lat": 40.4429588, "lon": -79.9954600 },
+    { "lat": 40.4433488, "lon": -79.9952005 },
+    { "lat": 40.4433696, "lon": -79.9951907 },
+    { "lat": 40.4433907, "lon": -79.9951878 },
+    { "lat": 40.4434193, "lon": -79.9951862 },
+    { "lat": 40.4434523, "lon": -79.9951880 },
+    { "lat": 40.4434876, "lon": -79.9951920 },
+    { "lat": 40.4435606, "lon": -79.9952157 },
+    { "lat": 40.4436474, "lon": -79.9952537 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "highway": "residential",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "name": "William Penn Place",
+    "name:etymology:wikidata": "Q209152",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "William Penn",
+    "tiger:name_type": "Pl",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 54800539,
+  "bounds": {
+    "minlat": 40.4452861,
+    "minlon": -79.9942747,
+    "maxlat": 40.4460087,
+    "maxlon": -79.9939887
+  },
+  "nodes": [
+    689935623,
+    106316061,
+    2634770682,
+    2634770681,
+    104565397
+  ],
+  "geometry": [
+    { "lat": 40.4460087, "lon": -79.9942747 },
+    { "lat": 40.4456986, "lon": -79.9941502 },
+    { "lat": 40.4456146, "lon": -79.9941177 },
+    { "lat": 40.4455262, "lon": -79.9940841 },
+    { "lat": 40.4452861, "lon": -79.9939887 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "4",
+    "lcn": "yes",
+    "name": "11th Street",
+    "ref": "Purple Belt",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "11th",
+    "tiger:name_type": "Street",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 55178637,
+  "bounds": {
+    "minlat": 40.4453897,
+    "minlon": -80.0003869,
+    "maxlat": 40.4479440,
+    "maxlon": -79.9991157
+  },
+  "nodes": [
+    104594513,
+    683704691
+  ],
+  "geometry": [
+    { "lat": 40.4479440, "lon": -80.0003869 },
+    { "lat": 40.4453897, "lon": -79.9991157 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:structure": "suspension",
+    "highway": "tertiary",
+    "lanes": "4",
+    "layer": "1",
+    "lcn": "yes",
+    "name": "Rachel Carson Bridge",
+    "old_name": "9th Street Bridge",
+    "ref:nrhp": "86000019",
+    "sidewalk:both": "separate",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "9th Street",
+    "tiger:name_type": "Brg",
+    "wikidata": "Q7279183",
+    "wikipedia": "en:Rachel Carson Bridge"
+  }
+},
+{
+  "type": "way",
+  "id": 66473844,
+  "bounds": {
+    "minlat": 40.4430927,
+    "minlon": -79.9973432,
+    "maxlat": 40.4432850,
+    "maxlon": -79.9966053
+  },
+  "nodes": [
+    105963734,
+    5312909762,
+    104992009,
+    2430015584,
+    5312909764,
+    105963747
+  ],
+  "geometry": [
+    { "lat": 40.4430927, "lon": -79.9973432 },
+    { "lat": 40.4431299, "lon": -79.9971967 },
+    { "lat": 40.4431710, "lon": -79.9970486 },
+    { "lat": 40.4432313, "lon": -79.9968184 },
+    { "lat": 40.4432474, "lon": -79.9967510 },
+    { "lat": 40.4432850, "lon": -79.9966053 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes:bus:forward": "1",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "sidewalk:both": "separate",
+    "source": "local_knowledge",
+    "source:local_knowledge": "maxspeed",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 109354280,
+  "bounds": {
+    "minlat": 40.4453801,
+    "minlon": -79.9924079,
+    "maxlat": 40.4457793,
+    "maxlon": -79.9920190
+  },
+  "nodes": [
+    5175252843,
+    6219305851,
+    5175252848,
+    1285126734,
+    5175252869,
+    105965301
+  ],
+  "geometry": [
+    { "lat": 40.4453801, "lon": -79.9920190 },
+    { "lat": 40.4454575, "lon": -79.9921008 },
+    { "lat": 40.4455275, "lon": -79.9921713 },
+    { "lat": 40.4456941, "lon": -79.9923360 },
+    { "lat": 40.4457134, "lon": -79.9923581 },
+    { "lat": 40.4457793, "lon": -79.9924079 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "name": "12th Street",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "12th",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 135718687,
+  "bounds": {
+    "minlat": 40.4424040,
+    "minlon": -79.9916120,
+    "maxlat": 40.4451679,
+    "maxlon": -79.9893160
+  },
+  "nodes": [
+    684828449,
+    684828450,
+    684828451,
+    684828452,
+    684828453,
+    684828454,
+    684828455,
+    684828175
+  ],
+  "geometry": [
+    { "lat": 40.4424040, "lon": -79.9916120 },
+    { "lat": 40.4431573, "lon": -79.9910724 },
+    { "lat": 40.4438432, "lon": -79.9905655 },
+    { "lat": 40.4444638, "lon": -79.9900934 },
+    { "lat": 40.4446842, "lon": -79.9899137 },
+    { "lat": 40.4448312, "lon": -79.9897608 },
+    { "lat": 40.4449965, "lon": -79.9895570 },
+    { "lat": 40.4451679, "lon": -79.9893160 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "expressway": "yes",
+    "foot": "no",
+    "highway": "primary",
+    "horse": "no",
+    "lanes": "1",
+    "maxspeed": "35 mph",
+    "name": "Bigelow Boulevard",
+    "name:etymology:wikidata": "Q5344325",
+    "old_ref_legislative": "228",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 153243446,
+  "bounds": {
+    "minlat": 40.4436474,
+    "minlon": -79.9952537,
+    "maxlat": 40.4438757,
+    "maxlon": -79.9944249
+  },
+  "nodes": [
+    104633450,
+    2634770622,
+    684842626
+  ],
+  "geometry": [
+    { "lat": 40.4436474, "lon": -79.9952537 },
+    { "lat": 40.4436740, "lon": -79.9951535 },
+    { "lat": 40.4438757, "lon": -79.9944249 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 153256205,
+  "bounds": {
+    "minlat": 40.4436474,
+    "minlon": -79.9954521,
+    "maxlat": 40.4440683,
+    "maxlon": -79.9952537
+  },
+  "nodes": [
+    104633450,
+    5166276682,
+    6219305259,
+    104633441
+  ],
+  "geometry": [
+    { "lat": 40.4436474, "lon": -79.9952537 },
+    { "lat": 40.4437421, "lon": -79.9952981 },
+    { "lat": 40.4439486, "lon": -79.9953955 },
+    { "lat": 40.4440683, "lon": -79.9954521 }
+  ],
+  "tags": {
+    "check_date": "2020-09-11",
+    "highway": "residential",
+    "lanes": "2",
+    "lcn": "yes",
+    "name": "10th Street",
+    "sidewalk:both": "separate",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "10th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 171870232,
+  "bounds": {
+    "minlat": 40.4450577,
+    "minlon": -79.9961501,
+    "maxlat": 40.4460345,
+    "maxlon": -79.9957097
+  },
+  "nodes": [
+    1828386983,
+    3295862036
+  ],
+  "geometry": [
+    { "lat": 40.4450577, "lon": -79.9957097 },
+    { "lat": 40.4460345, "lon": -79.9961501 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "covered": "yes",
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "10th Street",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "10th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222",
+    "tunnel": "building_passage"
+  }
+},
+{
+  "type": "way",
+  "id": 171870233,
+  "bounds": {
+    "minlat": 40.4450378,
+    "minlon": -79.9957097,
+    "maxlat": 40.4450577,
+    "maxlon": -79.9957030
+  },
+  "nodes": [
+    3295862030,
+    1828386983
+  ],
+  "geometry": [
+    { "lat": 40.4450378, "lon": -79.9957030 },
+    { "lat": 40.4450577, "lon": -79.9957097 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "name": "10th Street",
+    "oneway": "yes",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "10th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 171870235,
+  "bounds": {
+    "minlat": 40.4449486,
+    "minlon": -79.9960394,
+    "maxlat": 40.4449717,
+    "maxlon": -79.9960266
+  },
+  "nodes": [
+    1828386979,
+    683705104
+  ],
+  "geometry": [
+    { "lat": 40.4449717, "lon": -79.9960394 },
+    { "lat": 40.4449486, "lon": -79.9960266 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "10th Street",
+    "oneway": "yes",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "10th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 171870237,
+  "bounds": {
+    "minlat": 40.4446780,
+    "minlon": -79.9960266,
+    "maxlat": 40.4449486,
+    "maxlon": -79.9957242
+  },
+  "nodes": [
+    683705104,
+    6281321466,
+    6216528728,
+    683705105,
+    683705107,
+    683705096
+  ],
+  "geometry": [
+    { "lat": 40.4449486, "lon": -79.9960266 },
+    { "lat": 40.4449165, "lon": -79.9960038 },
+    { "lat": 40.4448846, "lon": -79.9959735 },
+    { "lat": 40.4448643, "lon": -79.9959436 },
+    { "lat": 40.4447623, "lon": -79.9958100 },
+    { "lat": 40.4446780, "lon": -79.9957242 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "10th Street",
+    "oneway": "yes",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "10th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 171870239,
+  "bounds": {
+    "minlat": 40.4467241,
+    "minlon": -79.9954411,
+    "maxlat": 40.4469082,
+    "maxlon": -79.9946955
+  },
+  "nodes": [
+    683704639,
+    6216483648,
+    683704635,
+    6216483647,
+    683704634,
+    6216483646,
+    1828387011,
+    683704633,
+    6216483714,
+    6216483715,
+    6216483716,
+    6216483718,
+    6216483717,
+    3276159578
+  ],
+  "geometry": [
+    { "lat": 40.4467241, "lon": -79.9946955 },
+    { "lat": 40.4468014, "lon": -79.9947951 },
+    { "lat": 40.4468514, "lon": -79.9949024 },
+    { "lat": 40.4468705, "lon": -79.9949653 },
+    { "lat": 40.4468910, "lon": -79.9950451 },
+    { "lat": 40.4469004, "lon": -79.9950987 },
+    { "lat": 40.4469082, "lon": -79.9951678 },
+    { "lat": 40.4469076, "lon": -79.9952436 },
+    { "lat": 40.4469041, "lon": -79.9952848 },
+    { "lat": 40.4468997, "lon": -79.9953111 },
+    { "lat": 40.4468936, "lon": -79.9953419 },
+    { "lat": 40.4468842, "lon": -79.9953718 },
+    { "lat": 40.4468742, "lon": -79.9954044 },
+    { "lat": 40.4468474, "lon": -79.9954411 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "old_ref_legislative": "1039 Spur A",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "ref:penndot": "SR 2128",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 258055031,
+  "bounds": {
+    "minlat": 40.4437929,
+    "minlon": -79.9939418,
+    "maxlat": 40.4438805,
+    "maxlon": -79.9938634
+  },
+  "nodes": [
+    2634770647,
+    4599846701
+  ],
+  "geometry": [
+    { "lat": 40.4438805, "lon": -79.9938634 },
+    { "lat": 40.4437929, "lon": -79.9939418 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Grant",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15219"
+  }
+},
+{
+  "type": "way",
+  "id": 258055036,
+  "bounds": {
+    "minlat": 40.4438757,
+    "minlon": -79.9944249,
+    "maxlat": 40.4439605,
+    "maxlon": -79.9938634
+  },
+  "nodes": [
+    2634770647,
+    2634770648,
+    2634770652,
+    2634770655,
+    2634770657,
+    2634770656,
+    2634770653,
+    684842626
+  ],
+  "geometry": [
+    { "lat": 40.4438805, "lon": -79.9938634 },
+    { "lat": 40.4439173, "lon": -79.9939299 },
+    { "lat": 40.4439452, "lon": -79.9940249 },
+    { "lat": 40.4439567, "lon": -79.9940871 },
+    { "lat": 40.4439605, "lon": -79.9941502 },
+    { "lat": 40.4439599, "lon": -79.9942032 },
+    { "lat": 40.4439484, "lon": -79.9942671 },
+    { "lat": 40.4438757, "lon": -79.9944249 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 258055041,
+  "bounds": {
+    "minlat": 40.4437251,
+    "minlon": -79.9938541,
+    "maxlat": 40.4438199,
+    "maxlon": -79.9937721
+  },
+  "nodes": [
+    105963772,
+    2634770633
+  ],
+  "geometry": [
+    { "lat": 40.4437251, "lon": -79.9938541 },
+    { "lat": 40.4438199, "lon": -79.9937721 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 258055044,
+  "bounds": {
+    "minlat": 40.4438805,
+    "minlon": -79.9938634,
+    "maxlat": 40.4441690,
+    "maxlon": -79.9935224
+  },
+  "nodes": [
+    5409107448,
+    2634770658,
+    2634770654,
+    2634770647
+  ],
+  "geometry": [
+    { "lat": 40.4441690, "lon": -79.9935224 },
+    { "lat": 40.4440023, "lon": -79.9937421 },
+    { "lat": 40.4439447, "lon": -79.9938063 },
+    { "lat": 40.4438805, "lon": -79.9938634 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224",
+    "turn:lanes": "through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 258055048,
+  "bounds": {
+    "minlat": 40.4441102,
+    "minlon": -79.9933951,
+    "maxlat": 40.4446276,
+    "maxlon": -79.9927816
+  },
+  "nodes": [
+    105963788,
+    2634770662,
+    2634770672,
+    2634770676
+  ],
+  "geometry": [
+    { "lat": 40.4441102, "lon": -79.9933951 },
+    { "lat": 40.4442145, "lon": -79.9932776 },
+    { "lat": 40.4445181, "lon": -79.9928742 },
+    { "lat": 40.4446276, "lon": -79.9927816 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 258055053,
+  "bounds": {
+    "minlat": 40.4442144,
+    "minlon": -79.9934625,
+    "maxlat": 40.4446276,
+    "maxlon": -79.9927816
+  },
+  "nodes": [
+    2634770676,
+    2634770673,
+    5175252865,
+    2634770668,
+    2634770667,
+    2634770660
+  ],
+  "geometry": [
+    { "lat": 40.4446276, "lon": -79.9927816 },
+    { "lat": 40.4445640, "lon": -79.9929245 },
+    { "lat": 40.4444838, "lon": -79.9930538 },
+    { "lat": 40.4443073, "lon": -79.9933241 },
+    { "lat": 40.4442814, "lon": -79.9933628 },
+    { "lat": 40.4442144, "lon": -79.9934625 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 258055057,
+  "bounds": {
+    "minlat": 40.4437929,
+    "minlon": -79.9944249,
+    "maxlat": 40.4438780,
+    "maxlon": -79.9939418
+  },
+  "nodes": [
+    684842626,
+    2634770646,
+    684842627,
+    684842628,
+    5409107447,
+    2634770642,
+    4599846701
+  ],
+  "geometry": [
+    { "lat": 40.4438757, "lon": -79.9944249 },
+    { "lat": 40.4438780, "lon": -79.9942419 },
+    { "lat": 40.4438658, "lon": -79.9941368 },
+    { "lat": 40.4438524, "lon": -79.9940678 },
+    { "lat": 40.4438414, "lon": -79.9940318 },
+    { "lat": 40.4438291, "lon": -79.9939915 },
+    { "lat": 40.4437929, "lon": -79.9939418 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 258055079,
+  "bounds": {
+    "minlat": 40.4442144,
+    "minlon": -79.9937489,
+    "maxlat": 40.4448329,
+    "maxlon": -79.9934625
+  },
+  "nodes": [
+    2634770660,
+    2634770665,
+    2634770670,
+    6219305848,
+    5409107455
+  ],
+  "geometry": [
+    { "lat": 40.4442144, "lon": -79.9934625 },
+    { "lat": 40.4442693, "lon": -79.9934918 },
+    { "lat": 40.4444038, "lon": -79.9935628 },
+    { "lat": 40.4446163, "lon": -79.9936550 },
+    { "lat": 40.4448329, "lon": -79.9937489 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lcn": "yes",
+    "name": "11th Street",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "11th",
+    "tiger:name_type": "Street",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 289500853,
+  "bounds": {
+    "minlat": 40.4452423,
+    "minlon": -79.9990528,
+    "maxlat": 40.4454268,
+    "maxlon": -79.9986069
+  },
+  "nodes": [
+    2930613594,
+    2930613593,
+    683704704,
+    8815861393,
+    5312909767,
+    683704692
+  ],
+  "geometry": [
+    { "lat": 40.4454268, "lon": -79.9986069 },
+    { "lat": 40.4453942, "lon": -79.9986589 },
+    { "lat": 40.4453169, "lon": -79.9988384 },
+    { "lat": 40.4453011, "lon": -79.9988834 },
+    { "lat": 40.4452818, "lon": -79.9989383 },
+    { "lat": 40.4452423, "lon": -79.9990528 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Fort Duquesne",
+    "tiger:name_type": "Blvd"
+  }
+},
+{
+  "type": "way",
+  "id": 311525727,
+  "bounds": {
+    "minlat": 40.4458204,
+    "minlon": -79.9981913,
+    "maxlat": 40.4463980,
+    "maxlon": -79.9966108
+  },
+  "nodes": [
+    3276159575,
+    683705102,
+    683705108
+  ],
+  "geometry": [
+    { "lat": 40.4458204, "lon": -79.9981913 },
+    { "lat": 40.4463750, "lon": -79.9966708 },
+    { "lat": 40.4463980, "lon": -79.9966108 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "covered": "yes",
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "35 mph",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "old_ref_legislative": "1039 Spur A",
+    "ref": "Purple Belt",
+    "ref:penndot": "SR 2128"
+  }
+},
+{
+  "type": "way",
+  "id": 315123595,
+  "bounds": {
+    "minlat": 40.4437585,
+    "minlon": -79.9983774,
+    "maxlat": 40.4444716,
+    "maxlon": -79.9956316
+  },
+  "nodes": [
+    104633434,
+    6374584320,
+    5312909796,
+    6281265032,
+    1739835754,
+    6281321448,
+    6281321465,
+    104991994,
+    5312909791,
+    104878602
+  ],
+  "geometry": [
+    { "lat": 40.4444716, "lon": -79.9956316 },
+    { "lat": 40.4444618, "lon": -79.9956716 },
+    { "lat": 40.4444458, "lon": -79.9957355 },
+    { "lat": 40.4443733, "lon": -79.9960083 },
+    { "lat": 40.4443435, "lon": -79.9961211 },
+    { "lat": 40.4441811, "lon": -79.9967450 },
+    { "lat": 40.4440866, "lon": -79.9971081 },
+    { "lat": 40.4439927, "lon": -79.9974569 },
+    { "lat": 40.4437788, "lon": -79.9982863 },
+    { "lat": 40.4437585, "lon": -79.9983774 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "maxspeed": "25 mph",
+    "name": "Penn Avenue",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "source:cycleway": "mapillary",
+    "source:oneway": "mapillary",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Penn",
+    "tiger:name_type": "Ave"
+  }
+},
+{
+  "type": "way",
+  "id": 320911642,
+  "bounds": {
+    "minlat": 40.4451382,
+    "minlon": -79.9990032,
+    "maxlat": 40.4457940,
+    "maxlon": -79.9982477
+  },
+  "nodes": [
+    104870792,
+    5312909766,
+    2930613591,
+    683704724,
+    2930613592,
+    6216631468,
+    7272714522,
+    2930613596,
+    683704679,
+    2930613597,
+    2930613598,
+    683704630
+  ],
+  "geometry": [
+    { "lat": 40.4451382, "lon": -79.9990032 },
+    { "lat": 40.4451702, "lon": -79.9989130 },
+    { "lat": 40.4452427, "lon": -79.9987184 },
+    { "lat": 40.4452744, "lon": -79.9986464 },
+    { "lat": 40.4453360, "lon": -79.9985389 },
+    { "lat": 40.4453711, "lon": -79.9984871 },
+    { "lat": 40.4454434, "lon": -79.9984044 },
+    { "lat": 40.4455152, "lon": -79.9983397 },
+    { "lat": 40.4455874, "lon": -79.9982872 },
+    { "lat": 40.4456549, "lon": -79.9982477 },
+    { "lat": 40.4456888, "lon": -79.9982486 },
+    { "lat": 40.4457940, "lon": -79.9982680 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Fort Duquesne",
+    "tiger:name_type": "Blvd",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 320911644,
+  "bounds": {
+    "minlat": 40.4449717,
+    "minlon": -79.9964802,
+    "maxlat": 40.4459514,
+    "maxlon": -79.9960394
+  },
+  "nodes": [
+    3689978661,
+    1828386979
+  ],
+  "geometry": [
+    { "lat": 40.4459514, "lon": -79.9964802 },
+    { "lat": 40.4449717, "lon": -79.9960394 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "covered": "yes",
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "10th Street",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "sidewalk:right:surface": "concrete",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "10th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222",
+    "tunnel": "building_passage"
+  }
+},
+{
+  "type": "way",
+  "id": 320911647,
+  "bounds": {
+    "minlat": 40.4447331,
+    "minlon": -79.9926127,
+    "maxlat": 40.4447714,
+    "maxlon": -79.9925521
+  },
+  "nodes": [
+    105963800,
+    3353322566
+  ],
+  "geometry": [
+    { "lat": 40.4447331, "lon": -79.9926127 },
+    { "lat": 40.4447714, "lon": -79.9925521 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 328502297,
+  "bounds": {
+    "minlat": 40.4447714,
+    "minlon": -79.9925521,
+    "maxlat": 40.4450509,
+    "maxlon": -79.9921113
+  },
+  "nodes": [
+    3353322566,
+    3353322568
+  ],
+  "geometry": [
+    { "lat": 40.4447714, "lon": -79.9925521 },
+    { "lat": 40.4450509, "lon": -79.9921113 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "covered": "yes",
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "source:covered": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 328502298,
+  "bounds": {
+    "minlat": 40.4452248,
+    "minlon": -79.9918378,
+    "maxlat": 40.4468217,
+    "maxlon": -79.9892492
+  },
+  "nodes": [
+    5175252868,
+    6219403924,
+    6219403925,
+    6219360580,
+    1285248316,
+    105175777
+  ],
+  "geometry": [
+    { "lat": 40.4452248, "lon": -79.9918378 },
+    { "lat": 40.4457213, "lon": -79.9910301 },
+    { "lat": 40.4458505, "lon": -79.9908198 },
+    { "lat": 40.4464124, "lon": -79.9899162 },
+    { "lat": 40.4467779, "lon": -79.9893210 },
+    { "lat": 40.4468217, "lon": -79.9892492 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 328502299,
+  "bounds": {
+    "minlat": 40.4450509,
+    "minlon": -79.9921113,
+    "maxlat": 40.4452248,
+    "maxlon": -79.9918378
+  },
+  "nodes": [
+    3353322568,
+    5175252868
+  ],
+  "geometry": [
+    { "lat": 40.4450509, "lon": -79.9921113 },
+    { "lat": 40.4452248, "lon": -79.9918378 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "covered": "yes",
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "source:covered": "bing",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 431720743,
+  "bounds": {
+    "minlat": 40.4407797,
+    "minlon": -79.9974687,
+    "maxlat": 40.4409696,
+    "maxlon": -79.9971784
+  },
+  "nodes": [
+    4309533251,
+    4309533252,
+    4309533253,
+    4309533254,
+    4309533251
+  ],
+  "geometry": [
+    { "lat": 40.4409696, "lon": -79.9974002 },
+    { "lat": 40.4408893, "lon": -79.9971784 },
+    { "lat": 40.4407797, "lon": -79.9972469 },
+    { "lat": 40.4408599, "lon": -79.9974687 },
+    { "lat": 40.4409696, "lon": -79.9974002 }
+  ],
+  "tags": {
+    "amenity": "fountain",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 431720746,
+  "bounds": {
+    "minlat": 40.4407645,
+    "minlon": -79.9979846,
+    "maxlat": 40.4408916,
+    "maxlon": -79.9976959
+  },
+  "nodes": [
+    4309533267,
+    4309533268,
+    4309533269,
+    4309533270,
+    4309533271,
+    4309533272,
+    4309533267
+  ],
+  "geometry": [
+    { "lat": 40.4407964, "lon": -79.9976959 },
+    { "lat": 40.4408916, "lon": -79.9979543 },
+    { "lat": 40.4408441, "lon": -79.9979846 },
+    { "lat": 40.4408263, "lon": -79.9979390 },
+    { "lat": 40.4408446, "lon": -79.9979279 },
+    { "lat": 40.4407645, "lon": -79.9977151 },
+    { "lat": 40.4407964, "lon": -79.9976959 }
+  ],
+  "tags": {
+    "amenity": "fountain",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 458657931,
+  "bounds": {
+    "minlat": 40.4455279,
+    "minlon": -79.9989815,
+    "maxlat": 40.4457940,
+    "maxlon": -79.9982680
+  },
+  "nodes": [
+    107650837,
+    6216629533,
+    683704630
+  ],
+  "geometry": [
+    { "lat": 40.4455279, "lon": -79.9989815 },
+    { "lat": 40.4457393, "lon": -79.9984272 },
+    { "lat": 40.4457940, "lon": -79.9982680 }
+  ],
+  "tags": {
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "maxspeed": "35 mph",
+    "name": "10th Street Bypass",
+    "old_ref_legislative": "1039 Spur A",
+    "oneway": "no",
+    "ref:penndot": "SR 2128",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "10th Street",
+    "tiger:name_type": "Byp"
+  }
+},
+{
+  "type": "way",
+  "id": 466749736,
+  "bounds": {
+    "minlat": 40.4437251,
+    "minlon": -79.9939418,
+    "maxlat": 40.4437929,
+    "maxlon": -79.9938541
+  },
+  "nodes": [
+    4599846701,
+    105963772
+  ],
+  "geometry": [
+    { "lat": 40.4437929, "lon": -79.9939418 },
+    { "lat": 40.4437251, "lon": -79.9938541 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 488125923,
+  "bounds": {
+    "minlat": 40.4428300,
+    "minlon": -79.9968074,
+    "maxlat": 40.4432850,
+    "maxlon": -79.9965862
+  },
+  "nodes": [
+    106056465,
+    6227445831,
+    1362263247,
+    1362263249,
+    105963747
+  ],
+  "geometry": [
+    { "lat": 40.4428300, "lon": -79.9968074 },
+    { "lat": 40.4428862, "lon": -79.9967719 },
+    { "lat": 40.4431539, "lon": -79.9966023 },
+    { "lat": 40.4432065, "lon": -79.9965862 },
+    { "lat": 40.4432850, "lon": -79.9966053 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "bus:backward": "designated",
+    "cycleway:left": "share_busway",
+    "cycleway:right": "shared_lane",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:bus:backward": "1",
+    "lanes:forward": "2",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "name": "Smithfield Street",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "oneway:bus": "no",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Smithfield",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222",
+    "turn:lanes:forward": "left|right"
+  }
+},
+{
+  "type": "way",
+  "id": 488125924,
+  "bounds": {
+    "minlat": 40.4424605,
+    "minlon": -79.9968074,
+    "maxlat": 40.4428300,
+    "maxlon": -79.9958006
+  },
+  "nodes": [
+    106056465,
+    8484452958,
+    1362263227,
+    1362263223,
+    105990892,
+    5317312524,
+    105012363
+  ],
+  "geometry": [
+    { "lat": 40.4428300, "lon": -79.9968074 },
+    { "lat": 40.4428067, "lon": -79.9967435 },
+    { "lat": 40.4427993, "lon": -79.9967230 },
+    { "lat": 40.4427838, "lon": -79.9966804 },
+    { "lat": 40.4426523, "lon": -79.9963183 },
+    { "lat": 40.4424905, "lon": -79.9958818 },
+    { "lat": 40.4424605, "lon": -79.9958006 }
+  ],
+  "tags": {
+    "alt_name": "Seventh Avenue",
+    "highway": "secondary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "maxspeed": "20 mph",
+    "name": "7th Avenue",
+    "note": "given from state to Pittsburgh February 1, 1982",
+    "old_ref_legislative": "228",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "7th",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15219",
+    "tiger:zip_right": "15219"
+  }
+},
+{
+  "type": "way",
+  "id": 488125926,
+  "bounds": {
+    "minlat": 40.4429263,
+    "minlon": -79.9979917,
+    "maxlat": 40.4430927,
+    "maxlon": -79.9973432
+  },
+  "nodes": [
+    104878620,
+    8484452968,
+    105963734
+  ],
+  "geometry": [
+    { "lat": 40.4429263, "lon": -79.9979917 },
+    { "lat": 40.4430613, "lon": -79.9974624 },
+    { "lat": 40.4430927, "lon": -79.9973432 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "4",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "note": "given from state to Pittsburgh February 1, 1982",
+    "old_ref_legislative": "228",
+    "sidewalk:both": "separate",
+    "source": "local_knowledge",
+    "source:local_knowledge": "maxspeed",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 488513964,
+  "bounds": {
+    "minlat": 40.4426793,
+    "minlon": -79.9989361,
+    "maxlat": 40.4429263,
+    "maxlon": -79.9979917
+  },
+  "nodes": [
+    105735029,
+    5173461708,
+    689935073,
+    5166276676,
+    8487412507,
+    104878620
+  ],
+  "geometry": [
+    { "lat": 40.4426793, "lon": -79.9989361 },
+    { "lat": 40.4427069, "lon": -79.9988363 },
+    { "lat": 40.4427346, "lon": -79.9987359 },
+    { "lat": 40.4428631, "lon": -79.9982288 },
+    { "lat": 40.4429011, "lon": -79.9980861 },
+    { "lat": 40.4429263, "lon": -79.9979917 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "4",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "note": "given from state to Pittsburgh February 1, 1982",
+    "old_ref_legislative": "228",
+    "sidewalk:both": "separate",
+    "source": "local_knowledge",
+    "source:local_knowledge": "maxspeed",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 488513971,
+  "bounds": {
+    "minlat": 40.4426118,
+    "minlon": -79.9991872,
+    "maxlat": 40.4426793,
+    "maxlon": -79.9989361
+  },
+  "nodes": [
+    689934347,
+    8487420437,
+    105735029
+  ],
+  "geometry": [
+    { "lat": 40.4426118, "lon": -79.9991872 },
+    { "lat": 40.4426661, "lon": -79.9989993 },
+    { "lat": 40.4426793, "lon": -79.9989361 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "4",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "note": "given from state to Pittsburgh February 1, 1982",
+    "old_ref_legislative": "228",
+    "sidewalk:both": "separate",
+    "source": "local_knowledge",
+    "source:local_knowledge": "maxspeed",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 524664175,
+  "bounds": {
+    "minlat": 40.4432850,
+    "minlon": -79.9966053,
+    "maxlat": 40.4433457,
+    "maxlon": -79.9963789
+  },
+  "nodes": [
+    105963747,
+    5312909765,
+    5166276675
+  ],
+  "geometry": [
+    { "lat": 40.4432850, "lon": -79.9966053 },
+    { "lat": 40.4433191, "lon": -79.9964750 },
+    { "lat": 40.4433457, "lon": -79.9963789 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes:bus:forward": "1",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 528440883,
+  "bounds": {
+    "minlat": 40.4429263,
+    "minlon": -79.9981829,
+    "maxlat": 40.4433462,
+    "maxlon": -79.9979917
+  },
+  "nodes": [
+    104878612,
+    8487412505,
+    104878620
+  ],
+  "geometry": [
+    { "lat": 40.4433462, "lon": -79.9981829 },
+    { "lat": 40.4430342, "lon": -79.9980392 },
+    { "lat": 40.4429263, "lon": -79.9979917 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "1",
+    "lanes:forward": "2",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "maxspeed:type": "sign",
+    "name": "9th Street",
+    "sidewalk:both": "separate",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "9th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222",
+    "turn:lanes:forward": "left|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 532394626,
+  "bounds": {
+    "minlat": 40.4451382,
+    "minlon": -79.9990528,
+    "maxlat": 40.4452423,
+    "maxlon": -79.9990032
+  },
+  "nodes": [
+    683704692,
+    104870792
+  ],
+  "geometry": [
+    { "lat": 40.4452423, "lon": -79.9990528 },
+    { "lat": 40.4451382, "lon": -79.9990032 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "4",
+    "lcn": "yes",
+    "name": "9th Street",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "9th",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 532394627,
+  "bounds": {
+    "minlat": 40.4446821,
+    "minlon": -80.0008919,
+    "maxlat": 40.4452423,
+    "maxlon": -79.9990528
+  },
+  "nodes": [
+    683704692,
+    5312909768,
+    683704705,
+    8815861395,
+    5312909771,
+    683704687
+  ],
+  "geometry": [
+    { "lat": 40.4452423, "lon": -79.9990528 },
+    { "lat": 40.4452084, "lon": -79.9991596 },
+    { "lat": 40.4449841, "lon": -79.9998805 },
+    { "lat": 40.4447358, "lon": -80.0007121 },
+    { "lat": 40.4447147, "lon": -80.0007828 },
+    { "lat": 40.4446821, "lon": -80.0008919 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Fort Duquesne",
+    "tiger:name_type": "Blvd"
+  }
+},
+{
+  "type": "way",
+  "id": 533444326,
+  "bounds": {
+    "minlat": 40.4441102,
+    "minlon": -79.9934625,
+    "maxlat": 40.4442144,
+    "maxlon": -79.9933951
+  },
+  "nodes": [
+    105963788,
+    2634770660
+  ],
+  "geometry": [
+    { "lat": 40.4441102, "lon": -79.9933951 },
+    { "lat": 40.4442144, "lon": -79.9934625 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "lcn": "yes",
+    "name": "11th Street",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "11th",
+    "tiger:name_type": "Street",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 533444327,
+  "bounds": {
+    "minlat": 40.4449317,
+    "minlon": -79.9938495,
+    "maxlat": 40.4450313,
+    "maxlon": -79.9936178
+  },
+  "nodes": [
+    5175252842,
+    1285248312,
+    105965193
+  ],
+  "geometry": [
+    { "lat": 40.4450313, "lon": -79.9936178 },
+    { "lat": 40.4449854, "lon": -79.9937152 },
+    { "lat": 40.4449317, "lon": -79.9938495 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "maxspeed": "25 mph",
+    "name": "Penn Avenue",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41;A31",
+    "tiger:name_base": "Penn",
+    "tiger:name_type": "Ave"
+  }
+},
+{
+  "type": "way",
+  "id": 533444328,
+  "bounds": {
+    "minlat": 40.4450313,
+    "minlon": -79.9936178,
+    "maxlat": 40.4451369,
+    "maxlon": -79.9934282
+  },
+  "nodes": [
+    5175252841,
+    5175252842
+  ],
+  "geometry": [
+    { "lat": 40.4451369, "lon": -79.9934282 },
+    { "lat": 40.4450313, "lon": -79.9936178 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "covered": "yes",
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "maxspeed": "25 mph",
+    "name": "Penn Avenue",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41;A31",
+    "tiger:name_base": "Penn",
+    "tiger:name_type": "Ave"
+  }
+},
+{
+  "type": "way",
+  "id": 533444338,
+  "bounds": {
+    "minlat": 40.4438199,
+    "minlon": -79.9938634,
+    "maxlat": 40.4438805,
+    "maxlon": -79.9937721
+  },
+  "nodes": [
+    2634770633,
+    2634770647
+  ],
+  "geometry": [
+    { "lat": 40.4438199, "lon": -79.9937721 },
+    { "lat": 40.4438805, "lon": -79.9938634 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 550018008,
+  "bounds": {
+    "minlat": 40.4471457,
+    "minlon": -79.9917932,
+    "maxlat": 40.4474227,
+    "maxlon": -79.9913440
+  },
+  "nodes": [
+    105983593,
+    6181945953,
+    6114012039,
+    6113971764
+  ],
+  "geometry": [
+    { "lat": 40.4471457, "lon": -79.9917932 },
+    { "lat": 40.4471780, "lon": -79.9917342 },
+    { "lat": 40.4472063, "lon": -79.9916846 },
+    { "lat": 40.4474227, "lon": -79.9913440 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "name": "Smallman Street",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Smallman",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 560900859,
+  "bounds": {
+    "minlat": 40.4441102,
+    "minlon": -79.9935224,
+    "maxlat": 40.4441690,
+    "maxlon": -79.9933951
+  },
+  "nodes": [
+    5409107448,
+    105963788
+  ],
+  "geometry": [
+    { "lat": 40.4441690, "lon": -79.9935224 },
+    { "lat": 40.4441102, "lon": -79.9933951 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "lcn": "yes",
+    "name": "11th Street",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "11th",
+    "tiger:name_type": "Street",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222",
+    "turn:lanes": "left"
+  }
+},
+{
+  "type": "way",
+  "id": 560900871,
+  "bounds": {
+    "minlat": 40.4445216,
+    "minlon": -79.9938778,
+    "maxlat": 40.4449317,
+    "maxlon": -79.9937383
+  },
+  "nodes": [
+    105965193,
+    5409107454,
+    6219305847,
+    5409107453
+  ],
+  "geometry": [
+    { "lat": 40.4449317, "lon": -79.9938495 },
+    { "lat": 40.4448375, "lon": -79.9938778 },
+    { "lat": 40.4445884, "lon": -79.9937678 },
+    { "lat": 40.4445216, "lon": -79.9937383 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lcn": "yes",
+    "name": "11th Street",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "11th",
+    "tiger:name_type": "Street",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 560900882,
+  "bounds": {
+    "minlat": 40.4441690,
+    "minlon": -79.9937383,
+    "maxlat": 40.4445216,
+    "maxlon": -79.9935224
+  },
+  "nodes": [
+    5409107453,
+    5409107452,
+    5409107451,
+    5409107448
+  ],
+  "geometry": [
+    { "lat": 40.4445216, "lon": -79.9937383 },
+    { "lat": 40.4442547, "lon": -79.9936163 },
+    { "lat": 40.4442084, "lon": -79.9935804 },
+    { "lat": 40.4441690, "lon": -79.9935224 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lcn": "yes",
+    "name": "11th Street",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "11th",
+    "tiger:name_type": "Street",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222",
+    "turn:lanes": "left|right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 572318150,
+  "bounds": {
+    "minlat": 40.4435037,
+    "minlon": -79.9993462,
+    "maxlat": 40.4437585,
+    "maxlon": -79.9983774
+  },
+  "nodes": [
+    104878602,
+    5312909793,
+    6375142261,
+    6289284385,
+    6289284181,
+    105735023
+  ],
+  "geometry": [
+    { "lat": 40.4437585, "lon": -79.9983774 },
+    { "lat": 40.4437376, "lon": -79.9984595 },
+    { "lat": 40.4436992, "lon": -79.9986023 },
+    { "lat": 40.4436481, "lon": -79.9988012 },
+    { "lat": 40.4435898, "lon": -79.9990169 },
+    { "lat": 40.4435037, "lon": -79.9993462 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Penn Avenue",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "source": "local_knowledge",
+    "source:cycleway": "mapillary",
+    "source:local_knowledge": "maxspeed",
+    "source:oneway": "mapillary",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Penn",
+    "tiger:name_type": "Ave"
+  }
+},
+{
+  "type": "way",
+  "id": 625179904,
+  "bounds": {
+    "minlat": 40.4424190,
+    "minlon": -80.0002694,
+    "maxlat": 40.4432423,
+    "maxlon": -79.9999092
+  },
+  "nodes": [
+    271197764,
+    5312909788,
+    5166276677,
+    8487420431,
+    105963716
+  ],
+  "geometry": [
+    { "lat": 40.4432423, "lon": -80.0002694 },
+    { "lat": 40.4431825, "lon": -80.0002433 },
+    { "lat": 40.4428936, "lon": -80.0001169 },
+    { "lat": 40.4425103, "lon": -79.9999492 },
+    { "lat": 40.4424190, "lon": -79.9999092 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "name": "7th Street",
+    "sidewalk:both": "separate",
+    "source": "local_knowledge",
+    "source:local_knowledge": "maxspeed",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "7th",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 625179905,
+  "bounds": {
+    "minlat": 40.4432423,
+    "minlon": -80.0002694,
+    "maxlat": 40.4435037,
+    "maxlon": -79.9993462
+  },
+  "nodes": [
+    105735023,
+    105750226,
+    5312909787,
+    11576595140,
+    271197764
+  ],
+  "geometry": [
+    { "lat": 40.4435037, "lon": -79.9993462 },
+    { "lat": 40.4433832, "lon": -79.9997956 },
+    { "lat": 40.4432677, "lon": -80.0001880 },
+    { "lat": 40.4432511, "lon": -80.0002472 },
+    { "lat": 40.4432423, "lon": -80.0002694 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "maxspeed": "25 mph",
+    "name": "Penn Avenue",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "source": "local_knowledge",
+    "source:cycleway": "mapillary",
+    "source:local_knowledge": "maxspeed",
+    "source:oneway": "mapillary",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Penn",
+    "tiger:name_type": "Ave"
+  }
+},
+{
+  "type": "way",
+  "id": 625179929,
+  "bounds": {
+    "minlat": 40.4437585,
+    "minlon": -79.9984666,
+    "maxlat": 40.4439452,
+    "maxlon": -79.9983774
+  },
+  "nodes": [
+    5171316617,
+    6289135747,
+    104878602
+  ],
+  "geometry": [
+    { "lat": 40.4439452, "lon": -79.9984666 },
+    { "lat": 40.4438062, "lon": -79.9984008 },
+    { "lat": 40.4437585, "lon": -79.9983774 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "maxspeed:type": "sign",
+    "name": "9th Street",
+    "sidewalk:both": "separate",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "9th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 625362015,
+  "bounds": {
+    "minlat": 40.4445778,
+    "minlon": -79.9952226,
+    "maxlat": 40.4449317,
+    "maxlon": -79.9938495
+  },
+  "nodes": [
+    105965193,
+    5175252840,
+    683704725,
+    6216528767,
+    9821739604
+  ],
+  "geometry": [
+    { "lat": 40.4449317, "lon": -79.9938495 },
+    { "lat": 40.4448799, "lon": -79.9939955 },
+    { "lat": 40.4447996, "lon": -79.9943221 },
+    { "lat": 40.4445817, "lon": -79.9952078 },
+    { "lat": 40.4445778, "lon": -79.9952226 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "maxspeed": "25 mph",
+    "name": "Penn Avenue",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "source:cycleway": "mapillary",
+    "source:oneway": "mapillary",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Penn",
+    "tiger:name_type": "Ave"
+  }
+},
+{
+  "type": "way",
+  "id": 625866833,
+  "bounds": {
+    "minlat": 40.4421687,
+    "minlon": -79.9950104,
+    "maxlat": 40.4437929,
+    "maxlon": -79.9939418
+  },
+  "nodes": [
+    4599846701,
+    4599846702,
+    4599846703,
+    4599846704,
+    5176255537,
+    6227325438,
+    6227325448,
+    8815741725,
+    8484318418,
+    4599846705
+  ],
+  "geometry": [
+    { "lat": 40.4437929, "lon": -79.9939418 },
+    { "lat": 40.4437108, "lon": -79.9939980 },
+    { "lat": 40.4436546, "lon": -79.9940331 },
+    { "lat": 40.4436000, "lon": -79.9940724 },
+    { "lat": 40.4433024, "lon": -79.9942674 },
+    { "lat": 40.4430382, "lon": -79.9944404 },
+    { "lat": 40.4429057, "lon": -79.9945274 },
+    { "lat": 40.4422892, "lon": -79.9949314 },
+    { "lat": 40.4422620, "lon": -79.9949492 },
+    { "lat": 40.4421687, "lon": -79.9950104 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Grant Street",
+    "name:etymology:wikidata": "Q9010699",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 625866852,
+  "bounds": {
+    "minlat": 40.4451369,
+    "minlon": -79.9934282,
+    "maxlat": 40.4457793,
+    "maxlon": -79.9924079
+  },
+  "nodes": [
+    105965301,
+    5175252872,
+    5175252856,
+    5175252860,
+    5175252841
+  ],
+  "geometry": [
+    { "lat": 40.4457793, "lon": -79.9924079 },
+    { "lat": 40.4457380, "lon": -79.9924807 },
+    { "lat": 40.4452576, "lon": -79.9932322 },
+    { "lat": 40.4452001, "lon": -79.9933260 },
+    { "lat": 40.4451369, "lon": -79.9934282 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "maxspeed": "25 mph",
+    "name": "Penn Avenue",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41;A31",
+    "tiger:name_base": "Penn",
+    "tiger:name_type": "Ave"
+  }
+},
+{
+  "type": "way",
+  "id": 626067338,
+  "bounds": {
+    "minlat": 40.4452248,
+    "minlon": -79.9920190,
+    "maxlat": 40.4453801,
+    "maxlon": -79.9918378
+  },
+  "nodes": [
+    5175252868,
+    6219403783,
+    5175252843
+  ],
+  "geometry": [
+    { "lat": 40.4452248, "lon": -79.9918378 },
+    { "lat": 40.4452651, "lon": -79.9918845 },
+    { "lat": 40.4453801, "lon": -79.9920190 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "name": "12th Street",
+    "smoothness": "good",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "12th",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 626067339,
+  "bounds": {
+    "minlat": 40.4448329,
+    "minlon": -79.9938495,
+    "maxlat": 40.4449317,
+    "maxlon": -79.9937489
+  },
+  "nodes": [
+    5409107455,
+    2634770679,
+    105965193
+  ],
+  "geometry": [
+    { "lat": 40.4448329, "lon": -79.9937489 },
+    { "lat": 40.4448700, "lon": -79.9937674 },
+    { "lat": 40.4449317, "lon": -79.9938495 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lcn": "yes",
+    "name": "11th Street",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "11th",
+    "tiger:name_type": "Street",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 661624475,
+  "bounds": {
+    "minlat": 40.4421317,
+    "minlon": -79.9949118,
+    "maxlat": 40.4434310,
+    "maxlon": -79.9940567
+  },
+  "nodes": [
+    106056474,
+    8484318417,
+    5175252824,
+    9625678911
+  ],
+  "geometry": [
+    { "lat": 40.4421317, "lon": -79.9949118 },
+    { "lat": 40.4422284, "lon": -79.9948481 },
+    { "lat": 40.4428041, "lon": -79.9944693 },
+    { "lat": 40.4434310, "lon": -79.9940567 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Grant Street",
+    "name:etymology:wikidata": "Q9010699",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "paving_stones",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Grant",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15219"
+  }
+},
+{
+  "type": "way",
+  "id": 664164214,
+  "bounds": {
+    "minlat": 40.4459514,
+    "minlon": -79.9966708,
+    "maxlat": 40.4463750,
+    "maxlon": -79.9964802
+  },
+  "nodes": [
+    683705102,
+    8313645749,
+    3689978661
+  ],
+  "geometry": [
+    { "lat": 40.4463750, "lon": -79.9966708 },
+    { "lat": 40.4463041, "lon": -79.9966389 },
+    { "lat": 40.4459514, "lon": -79.9964802 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "name": "10th Street",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "tunnel": "building_passage"
+  }
+},
+{
+  "type": "way",
+  "id": 664164215,
+  "bounds": {
+    "minlat": 40.4460345,
+    "minlon": -79.9963536,
+    "maxlat": 40.4464964,
+    "maxlon": -79.9961501
+  },
+  "nodes": [
+    3295862036,
+    8313645750,
+    683705100
+  ],
+  "geometry": [
+    { "lat": 40.4460345, "lon": -79.9961501 },
+    { "lat": 40.4464266, "lon": -79.9963229 },
+    { "lat": 40.4464964, "lon": -79.9963536 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "10th Street",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "tunnel": "building_passage",
+    "turn:lanes": "left|left;right"
+  }
+},
+{
+  "type": "way",
+  "id": 667962915,
+  "bounds": {
+    "minlat": 40.4433457,
+    "minlon": -79.9963789,
+    "maxlat": 40.4436474,
+    "maxlon": -79.9952537
+  },
+  "nodes": [
+    5166276675,
+    5175252838,
+    1839957800,
+    5166276681,
+    104633450
+  ],
+  "geometry": [
+    { "lat": 40.4433457, "lon": -79.9963789 },
+    { "lat": 40.4435294, "lon": -79.9956944 },
+    { "lat": 40.4436015, "lon": -79.9954257 },
+    { "lat": 40.4436202, "lon": -79.9953527 },
+    { "lat": 40.4436474, "lon": -79.9952537 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes:bus:forward": "1",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "sidewalk:both": "separate",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 680770716,
+  "bounds": {
+    "minlat": 40.4457793,
+    "minlon": -79.9924079,
+    "maxlat": 40.4480777,
+    "maxlon": -79.9887214
+  },
+  "nodes": [
+    104682752,
+    6182274231,
+    6080808083,
+    6080808239,
+    1285248315,
+    105175769,
+    1285248325,
+    105048825,
+    6114012061,
+    5716529669,
+    105965312,
+    5716529667,
+    6114012062,
+    6114037992,
+    6114012063,
+    6114038024,
+    5175252871,
+    105965301
+  ],
+  "geometry": [
+    { "lat": 40.4480777, "lon": -79.9887214 },
+    { "lat": 40.4480281, "lon": -79.9887996 },
+    { "lat": 40.4479413, "lon": -79.9889392 },
+    { "lat": 40.4476246, "lon": -79.9894501 },
+    { "lat": 40.4474442, "lon": -79.9897334 },
+    { "lat": 40.4473728, "lon": -79.9898469 },
+    { "lat": 40.4473314, "lon": -79.9899178 },
+    { "lat": 40.4471231, "lon": -79.9902425 },
+    { "lat": 40.4469077, "lon": -79.9905818 },
+    { "lat": 40.4465820, "lon": -79.9911181 },
+    { "lat": 40.4465559, "lon": -79.9911628 },
+    { "lat": 40.4465209, "lon": -79.9912174 },
+    { "lat": 40.4463273, "lon": -79.9915292 },
+    { "lat": 40.4462016, "lon": -79.9917307 },
+    { "lat": 40.4460118, "lon": -79.9920348 },
+    { "lat": 40.4459424, "lon": -79.9921492 },
+    { "lat": 40.4458108, "lon": -79.9923528 },
+    { "lat": 40.4457793, "lon": -79.9924079 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "maxspeed": "25 mph",
+    "name": "Penn Avenue",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41;A31",
+    "tiger:name_base": "Penn",
+    "tiger:name_type": "Ave"
+  }
+},
+{
+  "type": "way",
+  "id": 705172263,
+  "bounds": {
+    "minlat": 40.4460087,
+    "minlon": -79.9947608,
+    "maxlat": 40.4466750,
+    "maxlon": -79.9942747
+  },
+  "nodes": [
+    6623019997,
+    6623019996,
+    6623019995,
+    6623019994,
+    6623019992,
+    6623019993,
+    6623019991,
+    689935623
+  ],
+  "geometry": [
+    { "lat": 40.4466750, "lon": -79.9947608 },
+    { "lat": 40.4465855, "lon": -79.9946640 },
+    { "lat": 40.4464947, "lon": -79.9945735 },
+    { "lat": 40.4464170, "lon": -79.9945131 },
+    { "lat": 40.4463457, "lon": -79.9944643 },
+    { "lat": 40.4462443, "lon": -79.9944159 },
+    { "lat": 40.4461254, "lon": -79.9943714 },
+    { "lat": 40.4460087, "lon": -79.9942747 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "11th Street",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 705172264,
+  "bounds": {
+    "minlat": 40.4466750,
+    "minlon": -79.9954411,
+    "maxlat": 40.4468474,
+    "maxlon": -79.9947608
+  },
+  "nodes": [
+    3276159578,
+    6623020009,
+    6623020008,
+    6623020007,
+    689313742,
+    6623020006,
+    6623020005,
+    6623020004,
+    6623020003,
+    6623020002,
+    6623020001,
+    6623020000,
+    6623019999,
+    6623019998,
+    6623019997
+  ],
+  "geometry": [
+    { "lat": 40.4468474, "lon": -79.9954411 },
+    { "lat": 40.4468243, "lon": -79.9953782 },
+    { "lat": 40.4468282, "lon": -79.9953444 },
+    { "lat": 40.4468310, "lon": -79.9953154 },
+    { "lat": 40.4468336, "lon": -79.9952819 },
+    { "lat": 40.4468336, "lon": -79.9952753 },
+    { "lat": 40.4468341, "lon": -79.9952581 },
+    { "lat": 40.4468345, "lon": -79.9952385 },
+    { "lat": 40.4468360, "lon": -79.9951720 },
+    { "lat": 40.4468300, "lon": -79.9951095 },
+    { "lat": 40.4468194, "lon": -79.9950519 },
+    { "lat": 40.4468028, "lon": -79.9949904 },
+    { "lat": 40.4467846, "lon": -79.9949407 },
+    { "lat": 40.4467446, "lon": -79.9948593 },
+    { "lat": 40.4466750, "lon": -79.9947608 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 846597158,
+  "bounds": {
+    "minlat": 40.4440683,
+    "minlon": -79.9956316,
+    "maxlat": 40.4444716,
+    "maxlon": -79.9954521
+  },
+  "nodes": [
+    104633441,
+    6219305283,
+    5312909797,
+    104633434
+  ],
+  "geometry": [
+    { "lat": 40.4440683, "lon": -79.9954521 },
+    { "lat": 40.4441937, "lon": -79.9955072 },
+    { "lat": 40.4443950, "lon": -79.9956001 },
+    { "lat": 40.4444716, "lon": -79.9956316 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lcn": "yes",
+    "name": "10th Street",
+    "sidewalk:both": "separate",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 850377757,
+  "bounds": {
+    "minlat": 40.4449317,
+    "minlon": -79.9939887,
+    "maxlat": 40.4452861,
+    "maxlon": -79.9938495
+  },
+  "nodes": [
+    104565397,
+    2634770680,
+    105965193
+  ],
+  "geometry": [
+    { "lat": 40.4452861, "lon": -79.9939887 },
+    { "lat": 40.4450087, "lon": -79.9938785 },
+    { "lat": 40.4449317, "lon": -79.9938495 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "4",
+    "lcn": "yes",
+    "name": "11th Street",
+    "ref": "Purple Belt",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "11th",
+    "tiger:name_type": "Street",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 943958064,
+  "bounds": {
+    "minlat": 40.4441690,
+    "minlon": -79.9935224,
+    "maxlat": 40.4442144,
+    "maxlon": -79.9934625
+  },
+  "nodes": [
+    2634770660,
+    5409107448
+  ],
+  "geometry": [
+    { "lat": 40.4442144, "lon": -79.9934625 },
+    { "lat": 40.4441690, "lon": -79.9935224 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Liberty Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Liberty",
+    "tiger:name_type": "Ave",
+    "tiger:zip_left": "15224",
+    "tiger:zip_right": "15224"
+  }
+},
+{
+  "type": "way",
+  "id": 1037461936,
+  "bounds": {
+    "minlat": 40.4474690,
+    "minlon": -80.0030070,
+    "maxlat": 40.4475716,
+    "maxlon": -80.0028728
+  },
+  "nodes": [
+    9557064175,
+    9557064176,
+    9557064155,
+    9557064156,
+    9557064157,
+    9557064158,
+    9557064159,
+    9557064160,
+    9557064161,
+    9557064162,
+    9557064174,
+    9557064163,
+    9557064164,
+    9557064165,
+    9557064166,
+    9557064167,
+    9557064168,
+    9557064169,
+    9557064170,
+    9557064175
+  ],
+  "geometry": [
+    { "lat": 40.4475173, "lon": -80.0030070 },
+    { "lat": 40.4475335, "lon": -80.0030048 },
+    { "lat": 40.4475483, "lon": -80.0029961 },
+    { "lat": 40.4475612, "lon": -80.0029803 },
+    { "lat": 40.4475693, "lon": -80.0029597 },
+    { "lat": 40.4475716, "lon": -80.0029367 },
+    { "lat": 40.4475678, "lon": -80.0029141 },
+    { "lat": 40.4475584, "lon": -80.0028944 },
+    { "lat": 40.4475445, "lon": -80.0028801 },
+    { "lat": 40.4475278, "lon": -80.0028728 },
+    { "lat": 40.4475102, "lon": -80.0028734 },
+    { "lat": 40.4474937, "lon": -80.0028818 },
+    { "lat": 40.4474813, "lon": -80.0028956 },
+    { "lat": 40.4474728, "lon": -80.0029138 },
+    { "lat": 40.4474690, "lon": -80.0029346 },
+    { "lat": 40.4474704, "lon": -80.0029558 },
+    { "lat": 40.4474768, "lon": -80.0029755 },
+    { "lat": 40.4474875, "lon": -80.0029916 },
+    { "lat": 40.4475015, "lon": -80.0030024 },
+    { "lat": 40.4475173, "lon": -80.0030070 }
+  ],
+  "tags": {
+    "amenity": "fountain",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1042541458,
+  "bounds": {
+    "minlat": 40.4422378,
+    "minlon": -79.9972091,
+    "maxlat": 40.4428300,
+    "maxlon": -79.9968074
+  },
+  "nodes": [
+    9596645320,
+    8484452965,
+    106056465
+  ],
+  "geometry": [
+    { "lat": 40.4422378, "lon": -79.9972091 },
+    { "lat": 40.4427707, "lon": -79.9968476 },
+    { "lat": 40.4428300, "lon": -79.9968074 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "bus:backward": "designated",
+    "cycleway:left": "share_busway",
+    "cycleway:right": "shared_lane",
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:bus:backward": "1",
+    "lanes:forward": "2",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "name": "Smithfield Street",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "oneway:bus": "no",
+    "sidewalk:both": "separate",
+    "source": "local_knowledge",
+    "source:local_knowledge": "maxspeed",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Smithfield",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 1046752967,
+  "bounds": {
+    "minlat": 40.4434310,
+    "minlon": -79.9940567,
+    "maxlat": 40.4437251,
+    "maxlon": -79.9938541
+  },
+  "nodes": [
+    9625678911,
+    3724219390,
+    6221328037,
+    4493613472,
+    2802959969,
+    105963772
+  ],
+  "geometry": [
+    { "lat": 40.4434310, "lon": -79.9940567 },
+    { "lat": 40.4435619, "lon": -79.9939706 },
+    { "lat": 40.4436047, "lon": -79.9939440 },
+    { "lat": 40.4436252, "lon": -79.9939311 },
+    { "lat": 40.4436529, "lon": -79.9939094 },
+    { "lat": 40.4437251, "lon": -79.9938541 }
+  ],
+  "tags": {
+    "NHS": "MAP-21",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "25 mph",
+    "name": "Grant Street",
+    "name:etymology:wikidata": "Q9010699",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "paving_stones",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Grant",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15219",
+    "turn:lanes": "|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1055007384,
+  "bounds": {
+    "minlat": 40.4448670,
+    "minlon": -79.9998783,
+    "maxlat": 40.4451382,
+    "maxlon": -79.9990032
+  },
+  "nodes": [
+    9694476997,
+    6291666023,
+    8815861392,
+    5312909769,
+    104870792
+  ],
+  "geometry": [
+    { "lat": 40.4448670, "lon": -79.9998783 },
+    { "lat": 40.4448991, "lon": -79.9997747 },
+    { "lat": 40.4450865, "lon": -79.9991699 },
+    { "lat": 40.4451084, "lon": -79.9991015 },
+    { "lat": 40.4451382, "lon": -79.9990032 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "25 mph",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Fort Duquesne",
+    "tiger:name_type": "Blvd",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 1070142322,
+  "bounds": {
+    "minlat": 40.4444716,
+    "minlon": -79.9956316,
+    "maxlat": 40.4445778,
+    "maxlon": -79.9952226
+  },
+  "nodes": [
+    9821739604,
+    6219305257,
+    11521800712,
+    104633434
+  ],
+  "geometry": [
+    { "lat": 40.4445778, "lon": -79.9952226 },
+    { "lat": 40.4444998, "lon": -79.9955203 },
+    { "lat": 40.4444938, "lon": -79.9955440 },
+    { "lat": 40.4444716, "lon": -79.9956316 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "track",
+    "cycleway:left:oneway": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Penn Avenue",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
+    "source:cycleway": "mapillary",
+    "source:oneway": "mapillary",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Penn",
+    "tiger:name_type": "Ave",
+    "turn:lanes": "|right"
+  }
+},
+{
+  "type": "way",
+  "id": 1171587837,
+  "bounds": {
+    "minlat": 40.4433462,
+    "minlon": -79.9983774,
+    "maxlat": 40.4437585,
+    "maxlon": -79.9981829
+  },
+  "nodes": [
+    104878602,
+    5312909792,
+    6375142263,
+    104878612
+  ],
+  "geometry": [
+    { "lat": 40.4437585, "lon": -79.9983774 },
+    { "lat": 40.4436767, "lon": -79.9983401 },
+    { "lat": 40.4434904, "lon": -79.9982492 },
+    { "lat": 40.4433462, "lon": -79.9981829 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "maxspeed:type": "sign",
+    "name": "9th Street",
+    "sidewalk:both": "separate",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "9th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 1194662509,
+  "bounds": {
+    "minlat": 40.4447105,
+    "minlon": -80.0003855,
+    "maxlat": 40.4448670,
+    "maxlon": -79.9998783
+  },
+  "nodes": [
+    104870773,
+    6291667089,
+    104870783,
+    9694476997
+  ],
+  "geometry": [
+    { "lat": 40.4447105, "lon": -80.0003855 },
+    { "lat": 40.4447700, "lon": -80.0001923 },
+    { "lat": 40.4448446, "lon": -79.9999503 },
+    { "lat": 40.4448670, "lon": -79.9998783 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "25 mph",
+    "name": "Fort Duquesne Boulevard",
+    "name:etymology:wikidata": "Q209679",
+    "oneway": "yes",
+    "ref": "Purple Belt",
+    "smoothness": "excellent",
+    "surface": "concrete",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Fort Duquesne",
+    "tiger:name_type": "Blvd",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 1529751882,
+  "bounds": {
+    "minlat": 40.4468379,
+    "minlon": -79.9917932,
+    "maxlat": 40.4471457,
+    "maxlon": -79.9914703
+  },
+  "nodes": [
+    105983593,
+    6181945954,
+    104565413
+  ],
+  "geometry": [
+    { "lat": 40.4471457, "lon": -79.9917932 },
+    { "lat": 40.4470968, "lon": -79.9917441 },
+    { "lat": 40.4468379, "lon": -79.9914703 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "13th Street",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "13th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 1529751883,
+  "bounds": {
+    "minlat": 40.4474227,
+    "minlon": -79.9913440,
+    "maxlat": 40.4486717,
+    "maxlon": -79.9893604
+  },
+  "nodes": [
+    6113971764,
+    6113971769,
+    105175758,
+    6113971766,
+    6181444145,
+    104682746
+  ],
+  "geometry": [
+    { "lat": 40.4474227, "lon": -79.9913440 },
+    { "lat": 40.4479148, "lon": -79.9905558 },
+    { "lat": 40.4479485, "lon": -79.9905019 },
+    { "lat": 40.4479931, "lon": -79.9904315 },
+    { "lat": 40.4486132, "lon": -79.9894512 },
+    { "lat": 40.4486717, "lon": -79.9893604 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "25 mph",
+    "name": "Smallman Street",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Smallman",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 1529751884,
+  "bounds": {
+    "minlat": 40.4470120,
+    "minlon": -79.9920098,
+    "maxlat": 40.4471457,
+    "maxlon": -79.9917932
+  },
+  "nodes": [
+    6181961609,
+    6181945952,
+    105983593
+  ],
+  "geometry": [
+    { "lat": 40.4470120, "lon": -79.9920098 },
+    { "lat": 40.4471031, "lon": -79.9918623 },
+    { "lat": 40.4471457, "lon": -79.9917932 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lcn": "yes",
+    "lit": "yes",
+    "maxspeed": "25 mph",
+    "name": "Smallman Street",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "Smallman",
+    "tiger:name_type": "St",
+    "tiger:zip_left": "15222"
+  }
+},
+{
+  "type": "way",
+  "id": 1529751885,
+  "bounds": {
+    "minlat": 40.4465559,
+    "minlon": -79.9914703,
+    "maxlat": 40.4468379,
+    "maxlon": -79.9911628
+  },
+  "nodes": [
+    104565413,
+    5716529668,
+    105965312
+  ],
+  "geometry": [
+    { "lat": 40.4468379, "lon": -79.9914703 },
+    { "lat": 40.4466071, "lon": -79.9912194 },
+    { "lat": 40.4465559, "lon": -79.9911628 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "13th Street",
+    "sidewalk:both": "separate",
+    "tiger:cfcc": "A41",
+    "tiger:name_base": "13th",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "15222",
+    "tiger:zip_right": "15222"
+  }
+},
+{
+  "type": "relation",
+  "id": 2097217,
+  "bounds": {
+    "minlat": 40.4418953,
+    "minlon": -80.0140853,
+    "maxlat": 40.4931765,
+    "maxlon": -79.9111585
+  },
+  "members": [
+    {
+      "type": "way",
+      "ref": 415161271,
+      "role": "outer",
+      "geometry": [
+         { "lat": 40.4522975, "lon": -79.9917901 },
+         { "lat": 40.4525972, "lon": -79.9914549 },
+         { "lat": 40.4535443, "lon": -79.9902747 },
+         { "lat": 40.4541157, "lon": -79.9896096 },
+         { "lat": 40.4547199, "lon": -79.9889229 },
+         { "lat": 40.4554546, "lon": -79.9879359 },
+         { "lat": 40.4563689, "lon": -79.9866699 },
+         { "lat": 40.4570383, "lon": -79.9857257 },
+         { "lat": 40.4582902, "lon": -79.9840234 },
+         { "lat": 40.4590457, "lon": -79.9831990 },
+         { "lat": 40.4593922, "lon": -79.9827320 },
+         { "lat": 40.4599523, "lon": -79.9823515 },
+         { "lat": 40.4604337, "lon": -79.9818665 },
+         { "lat": 40.4610399, "lon": -79.9814116 },
+         { "lat": 40.4618674, "lon": -79.9807997 },
+         { "lat": 40.4628970, "lon": -79.9801484 },
+         { "lat": 40.4637895, "lon": -79.9795734 },
+         { "lat": 40.4643957, "lon": -79.9792340 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 386448654,
+      "role": "outer",
+      "geometry": [
+         { "lat": 40.4643957, "lon": -79.9792340 },
+         { "lat": 40.4649702, "lon": -79.9789015 },
+         { "lat": 40.4655622, "lon": -79.9784927 },
+         { "lat": 40.4664635, "lon": -79.9777676 },
+         { "lat": 40.4673841, "lon": -79.9769871 },
+         { "lat": 40.4681724, "lon": -79.9763058 },
+         { "lat": 40.4686621, "lon": -79.9756835 },
+         { "lat": 40.4692059, "lon": -79.9749296 },
+         { "lat": 40.4698647, "lon": -79.9741444 },
+         { "lat": 40.4703565, "lon": -79.9734332 },
+         { "lat": 40.4708818, "lon": -79.9727509 },
+         { "lat": 40.4715984, "lon": -79.9720175 },
+         { "lat": 40.4723582, "lon": -79.9713326 },
+         { "lat": 40.4730973, "lon": -79.9706773 },
+         { "lat": 40.4736038, "lon": -79.9701905 },
+         { "lat": 40.4737575, "lon": -79.9700171 },
+         { "lat": 40.4738411, "lon": -79.9699228 },
+         { "lat": 40.4739228, "lon": -79.9698259 },
+         { "lat": 40.4739421, "lon": -79.9697837 },
+         { "lat": 40.4739533, "lon": -79.9697100 },
+         { "lat": 40.4739693, "lon": -79.9696552 },
+         { "lat": 40.4739999, "lon": -79.9695896 },
+         { "lat": 40.4764646, "lon": -79.9674223 },
+         { "lat": 40.4774208, "lon": -79.9667778 },
+         { "lat": 40.4776300, "lon": -79.9666367 },
+         { "lat": 40.4795168, "lon": -79.9650620 },
+         { "lat": 40.4802023, "lon": -79.9641393 },
+         { "lat": 40.4812632, "lon": -79.9629377 },
+         { "lat": 40.4828627, "lon": -79.9614142 },
+         { "lat": 40.4848864, "lon": -79.9591397 },
+         { "lat": 40.4868121, "lon": -79.9563716 },
+         { "lat": 40.4869101, "lon": -79.9553417 },
+         { "lat": 40.4873833, "lon": -79.9545692 },
+         { "lat": 40.4879382, "lon": -79.9539040 },
+         { "lat": 40.4880851, "lon": -79.9529169 },
+         { "lat": 40.4883430, "lon": -79.9524382 },
+         { "lat": 40.4878240, "lon": -79.9524756 },
+         { "lat": 40.4877970, "lon": -79.9523468 },
+         { "lat": 40.4879341, "lon": -79.9518978 },
+         { "lat": 40.4883785, "lon": -79.9518482 },
+         { "lat": 40.4886399, "lon": -79.9518870 },
+         { "lat": 40.4891619, "lon": -79.9515652 },
+         { "lat": 40.4893110, "lon": -79.9514643 },
+         { "lat": 40.4893332, "lon": -79.9513528 },
+         { "lat": 40.4893641, "lon": -79.9512288 },
+         { "lat": 40.4891888, "lon": -79.9511536 },
+         { "lat": 40.4891667, "lon": -79.9510433 },
+         { "lat": 40.4897986, "lon": -79.9486254 },
+         { "lat": 40.4899177, "lon": -79.9482362 },
+         { "lat": 40.4903698, "lon": -79.9467586 },
+         { "lat": 40.4906961, "lon": -79.9452566 },
+         { "lat": 40.4915284, "lon": -79.9421023 },
+         { "lat": 40.4920669, "lon": -79.9398707 },
+         { "lat": 40.4923933, "lon": -79.9380682 },
+         { "lat": 40.4924813, "lon": -79.9375885 },
+         { "lat": 40.4926217, "lon": -79.9368237 },
+         { "lat": 40.4928665, "lon": -79.9351714 },
+         { "lat": 40.4929644, "lon": -79.9337338 },
+         { "lat": 40.4931439, "lon": -79.9320386 },
+         { "lat": 40.4931765, "lon": -79.9294637 },
+         { "lat": 40.4931750, "lon": -79.9294384 },
+         { "lat": 40.4931723, "lon": -79.9293943 },
+         { "lat": 40.4931442, "lon": -79.9291928 },
+         { "lat": 40.4931273, "lon": -79.9290714 },
+         { "lat": 40.4930312, "lon": -79.9278693 },
+         { "lat": 40.4929721, "lon": -79.9278228 },
+         { "lat": 40.4929626, "lon": -79.9277261 },
+         { "lat": 40.4930276, "lon": -79.9276989 },
+         { "lat": 40.4930641, "lon": -79.9276234 },
+         { "lat": 40.4930689, "lon": -79.9273248 },
+         { "lat": 40.4930244, "lon": -79.9269389 },
+         { "lat": 40.4929692, "lon": -79.9265568 },
+         { "lat": 40.4928510, "lon": -79.9263245 },
+         { "lat": 40.4927432, "lon": -79.9259958 },
+         { "lat": 40.4926595, "lon": -79.9257408 },
+         { "lat": 40.4925422, "lon": -79.9258728 },
+         { "lat": 40.4923878, "lon": -79.9255580 },
+         { "lat": 40.4925147, "lon": -79.9253665 },
+         { "lat": 40.4925813, "lon": -79.9252151 },
+         { "lat": 40.4927987, "lon": -79.9249226 },
+         { "lat": 40.4927780, "lon": -79.9244337 },
+         { "lat": 40.4927550, "lon": -79.9239648 },
+         { "lat": 40.4926664, "lon": -79.9232783 },
+         { "lat": 40.4927323, "lon": -79.9230925 },
+         { "lat": 40.4926454, "lon": -79.9219914 },
+         { "lat": 40.4924810, "lon": -79.9208518 },
+         { "lat": 40.4924288, "lon": -79.9205935 },
+         { "lat": 40.4924077, "lon": -79.9199160 },
+         { "lat": 40.4923114, "lon": -79.9192366 },
+         { "lat": 40.4922809, "lon": -79.9187420 },
+         { "lat": 40.4921651, "lon": -79.9184430 },
+         { "lat": 40.4921391, "lon": -79.9180961 },
+         { "lat": 40.4920615, "lon": -79.9179857 },
+         { "lat": 40.4920751, "lon": -79.9177890 },
+         { "lat": 40.4921121, "lon": -79.9173449 },
+         { "lat": 40.4920130, "lon": -79.9168481 },
+         { "lat": 40.4916929, "lon": -79.9161718 },
+         { "lat": 40.4916309, "lon": -79.9159407 },
+         { "lat": 40.4915370, "lon": -79.9156765 },
+         { "lat": 40.4915164, "lon": -79.9154323 },
+         { "lat": 40.4914296, "lon": -79.9152484 },
+         { "lat": 40.4914422, "lon": -79.9149469 },
+         { "lat": 40.4914299, "lon": -79.9148557 },
+         { "lat": 40.4913996, "lon": -79.9146220 },
+         { "lat": 40.4914032, "lon": -79.9144701 },
+         { "lat": 40.4914673, "lon": -79.9144147 },
+         { "lat": 40.4914571, "lon": -79.9143619 },
+         { "lat": 40.4914391, "lon": -79.9142269 },
+         { "lat": 40.4915624, "lon": -79.9141038 },
+         { "lat": 40.4916129, "lon": -79.9140135 },
+         { "lat": 40.4916034, "lon": -79.9138466 },
+         { "lat": 40.4914410, "lon": -79.9133345 },
+         { "lat": 40.4914089, "lon": -79.9132295 },
+         { "lat": 40.4912893, "lon": -79.9130454 },
+         { "lat": 40.4912609, "lon": -79.9130096 },
+         { "lat": 40.4912441, "lon": -79.9129388 },
+         { "lat": 40.4912791, "lon": -79.9128222 },
+         { "lat": 40.4912560, "lon": -79.9127169 },
+         { "lat": 40.4911595, "lon": -79.9123567 },
+         { "lat": 40.4909809, "lon": -79.9116715 },
+         { "lat": 40.4908239, "lon": -79.9111585 },
+         { "lat": 40.4871373, "lon": -79.9129023 },
+         { "lat": 40.4868352, "lon": -79.9130949 },
+         { "lat": 40.4869578, "lon": -79.9135943 },
+         { "lat": 40.4869988, "lon": -79.9137444 },
+         { "lat": 40.4870705, "lon": -79.9138200 },
+         { "lat": 40.4871085, "lon": -79.9138037 },
+         { "lat": 40.4871520, "lon": -79.9137826 },
+         { "lat": 40.4871754, "lon": -79.9137736 },
+         { "lat": 40.4873605, "lon": -79.9144507 },
+         { "lat": 40.4875167, "lon": -79.9150124 },
+         { "lat": 40.4875760, "lon": -79.9149450 },
+         { "lat": 40.4876626, "lon": -79.9149443 },
+         { "lat": 40.4875711, "lon": -79.9146188 },
+         { "lat": 40.4875797, "lon": -79.9145557 },
+         { "lat": 40.4875887, "lon": -79.9145525 },
+         { "lat": 40.4876000, "lon": -79.9145485 },
+         { "lat": 40.4876342, "lon": -79.9145877 },
+         { "lat": 40.4876741, "lon": -79.9147362 },
+         { "lat": 40.4877561, "lon": -79.9150280 },
+         { "lat": 40.4881908, "lon": -79.9165747 },
+         { "lat": 40.4881290, "lon": -79.9166036 },
+         { "lat": 40.4880434, "lon": -79.9162991 },
+         { "lat": 40.4879560, "lon": -79.9162944 },
+         { "lat": 40.4878972, "lon": -79.9163767 },
+         { "lat": 40.4879101, "lon": -79.9164230 },
+         { "lat": 40.4878731, "lon": -79.9164408 },
+         { "lat": 40.4878664, "lon": -79.9164441 },
+         { "lat": 40.4878087, "lon": -79.9164719 },
+         { "lat": 40.4878011, "lon": -79.9164758 },
+         { "lat": 40.4877903, "lon": -79.9164809 },
+         { "lat": 40.4879052, "lon": -79.9168881 },
+         { "lat": 40.4880624, "lon": -79.9174450 },
+         { "lat": 40.4881369, "lon": -79.9177714 },
+         { "lat": 40.4882139, "lon": -79.9181650 },
+         { "lat": 40.4882304, "lon": -79.9182770 },
+         { "lat": 40.4881098, "lon": -79.9183150 },
+         { "lat": 40.4881223, "lon": -79.9184532 },
+         { "lat": 40.4882729, "lon": -79.9184656 },
+         { "lat": 40.4883398, "lon": -79.9186742 },
+         { "lat": 40.4884620, "lon": -79.9192122 },
+         { "lat": 40.4886304, "lon": -79.9198185 },
+         { "lat": 40.4888394, "lon": -79.9209554 },
+         { "lat": 40.4889101, "lon": -79.9213843 },
+         { "lat": 40.4891539, "lon": -79.9224993 },
+         { "lat": 40.4894279, "lon": -79.9237529 },
+         { "lat": 40.4895470, "lon": -79.9243565 },
+         { "lat": 40.4897607, "lon": -79.9253309 },
+         { "lat": 40.4898984, "lon": -79.9259096 },
+         { "lat": 40.4900458, "lon": -79.9266118 },
+         { "lat": 40.4901872, "lon": -79.9275964 },
+         { "lat": 40.4902267, "lon": -79.9282741 },
+         { "lat": 40.4902600, "lon": -79.9287581 },
+         { "lat": 40.4902772, "lon": -79.9293445 },
+         { "lat": 40.4903510, "lon": -79.9294596 },
+         { "lat": 40.4903239, "lon": -79.9303357 },
+         { "lat": 40.4903530, "lon": -79.9314485 },
+         { "lat": 40.4904346, "lon": -79.9325643 },
+         { "lat": 40.4904591, "lon": -79.9333046 },
+         { "lat": 40.4903612, "lon": -79.9345814 },
+         { "lat": 40.4902225, "lon": -79.9357508 },
+         { "lat": 40.4900952, "lon": -79.9368635 },
+         { "lat": 40.4899865, "lon": -79.9376678 },
+         { "lat": 40.4898127, "lon": -79.9384863 },
+         { "lat": 40.4896002, "lon": -79.9392458 },
+         { "lat": 40.4893593, "lon": -79.9402797 },
+         { "lat": 40.4891046, "lon": -79.9411367 },
+         { "lat": 40.4889158, "lon": -79.9419643 },
+         { "lat": 40.4887490, "lon": -79.9426380 },
+         { "lat": 40.4885836, "lon": -79.9433339 },
+         { "lat": 40.4882001, "lon": -79.9439348 },
+         { "lat": 40.4880696, "lon": -79.9446643 },
+         { "lat": 40.4879472, "lon": -79.9454797 },
+         { "lat": 40.4877338, "lon": -79.9461792 },
+         { "lat": 40.4875706, "lon": -79.9469195 },
+         { "lat": 40.4873666, "lon": -79.9476813 },
+         { "lat": 40.4870251, "lon": -79.9483980 },
+         { "lat": 40.4866975, "lon": -79.9492155 },
+         { "lat": 40.4865425, "lon": -79.9498270 },
+         { "lat": 40.4863338, "lon": -79.9506172 },
+         { "lat": 40.4861450, "lon": -79.9512825 },
+         { "lat": 40.4858570, "lon": -79.9520264 },
+         { "lat": 40.4855645, "lon": -79.9527002 },
+         { "lat": 40.4852217, "lon": -79.9535032 },
+         { "lat": 40.4848370, "lon": -79.9542473 },
+         { "lat": 40.4844780, "lon": -79.9549661 },
+         { "lat": 40.4838590, "lon": -79.9558330 },
+         { "lat": 40.4832703, "lon": -79.9568759 },
+         { "lat": 40.4828949, "lon": -79.9577127 },
+         { "lat": 40.4825953, "lon": -79.9583150 },
+         { "lat": 40.4821429, "lon": -79.9589817 },
+         { "lat": 40.4816567, "lon": -79.9595671 },
+         { "lat": 40.4813311, "lon": -79.9598289 },
+         { "lat": 40.4806834, "lon": -79.9606846 },
+         { "lat": 40.4804235, "lon": -79.9611760 },
+         { "lat": 40.4799665, "lon": -79.9615408 },
+         { "lat": 40.4797612, "lon": -79.9618970 },
+         { "lat": 40.4793532, "lon": -79.9621759 },
+         { "lat": 40.4790280, "lon": -79.9623454 },
+         { "lat": 40.4786432, "lon": -79.9626909 },
+         { "lat": 40.4782596, "lon": -79.9628411 },
+         { "lat": 40.4779997, "lon": -79.9630214 },
+         { "lat": 40.4775170, "lon": -79.9633883 },
+         { "lat": 40.4770857, "lon": -79.9635685 },
+         { "lat": 40.4767580, "lon": -79.9638604 },
+         { "lat": 40.4762684, "lon": -79.9641822 },
+         { "lat": 40.4759186, "lon": -79.9643303 },
+         { "lat": 40.4757379, "lon": -79.9646114 },
+         { "lat": 40.4754686, "lon": -79.9649118 },
+         { "lat": 40.4750536, "lon": -79.9650384 },
+         { "lat": 40.4744904, "lon": -79.9654246 },
+         { "lat": 40.4743749, "lon": -79.9656628 },
+         { "lat": 40.4741966, "lon": -79.9656499 },
+         { "lat": 40.4738526, "lon": -79.9659203 },
+         { "lat": 40.4733070, "lon": -79.9661220 },
+         { "lat": 40.4727753, "lon": -79.9664889 },
+         { "lat": 40.4723509, "lon": -79.9668966 },
+         { "lat": 40.4720828, "lon": -79.9669696 },
+         { "lat": 40.4718766, "lon": -79.9671051 },
+         { "lat": 40.4717237, "lon": -79.9672056 },
+         { "lat": 40.4713156, "lon": -79.9675060 },
+         { "lat": 40.4708165, "lon": -79.9678729 },
+         { "lat": 40.4702615, "lon": -79.9683987 },
+         { "lat": 40.4697730, "lon": -79.9686433 },
+         { "lat": 40.4692996, "lon": -79.9692012 },
+         { "lat": 40.4688005, "lon": -79.9695788 },
+         { "lat": 40.4683365, "lon": -79.9700380 },
+         { "lat": 40.4679435, "lon": -79.9701582 },
+         { "lat": 40.4672835, "lon": -79.9707998 },
+         { "lat": 40.4668007, "lon": -79.9711023 },
+         { "lat": 40.4658633, "lon": -79.9719370 },
+         { "lat": 40.4652719, "lon": -79.9725021 },
+         { "lat": 40.4651285, "lon": -79.9725714 },
+         { "lat": 40.4650542, "lon": -79.9726051 },
+         { "lat": 40.4649845, "lon": -79.9726271 },
+         { "lat": 40.4649255, "lon": -79.9726962 },
+         { "lat": 40.4648851, "lon": -79.9727562 },
+         { "lat": 40.4648238, "lon": -79.9727127 },
+         { "lat": 40.4648116, "lon": -79.9727041 },
+         { "lat": 40.4647427, "lon": -79.9727147 },
+         { "lat": 40.4646790, "lon": -79.9727393 },
+         { "lat": 40.4644227, "lon": -79.9729479 },
+         { "lat": 40.4643086, "lon": -79.9730436 },
+         { "lat": 40.4641447, "lon": -79.9731811 },
+         { "lat": 40.4640309, "lon": -79.9733056 },
+         { "lat": 40.4638159, "lon": -79.9735409 },
+         { "lat": 40.4636619, "lon": -79.9737061 },
+         { "lat": 40.4635482, "lon": -79.9738281 },
+         { "lat": 40.4634252, "lon": -79.9739344 },
+         { "lat": 40.4633441, "lon": -79.9740135 },
+         { "lat": 40.4630913, "lon": -79.9742901 },
+         { "lat": 40.4629972, "lon": -79.9743811 },
+         { "lat": 40.4627725, "lon": -79.9745985 },
+         { "lat": 40.4626379, "lon": -79.9747315 },
+         { "lat": 40.4623727, "lon": -79.9749935 },
+         { "lat": 40.4621661, "lon": -79.9752057 },
+         { "lat": 40.4618906, "lon": -79.9754887 },
+         { "lat": 40.4618084, "lon": -79.9755721 },
+         { "lat": 40.4614460, "lon": -79.9759397 },
+         { "lat": 40.4612491, "lon": -79.9761395 },
+         { "lat": 40.4610028, "lon": -79.9764068 },
+         { "lat": 40.4607000, "lon": -79.9767355 },
+         { "lat": 40.4603970, "lon": -79.9770812 },
+         { "lat": 40.4601683, "lon": -79.9773761 },
+         { "lat": 40.4599129, "lon": -79.9776742 },
+         { "lat": 40.4595944, "lon": -79.9780461 },
+         { "lat": 40.4592858, "lon": -79.9784981 },
+         { "lat": 40.4590228, "lon": -79.9789054 },
+         { "lat": 40.4584399, "lon": -79.9795271 },
+         { "lat": 40.4580829, "lon": -79.9800233 },
+         { "lat": 40.4576460, "lon": -79.9806306 },
+         { "lat": 40.4573721, "lon": -79.9811020 },
+         { "lat": 40.4572217, "lon": -79.9812160 },
+         { "lat": 40.4570037, "lon": -79.9814150 },
+         { "lat": 40.4568190, "lon": -79.9815937 },
+         { "lat": 40.4565829, "lon": -79.9819673 },
+         { "lat": 40.4563884, "lon": -79.9823184 },
+         { "lat": 40.4559907, "lon": -79.9829034 },
+         { "lat": 40.4558350, "lon": -79.9830766 },
+         { "lat": 40.4556901, "lon": -79.9832556 },
+         { "lat": 40.4555864, "lon": -79.9833726 },
+         { "lat": 40.4554914, "lon": -79.9835033 },
+         { "lat": 40.4554409, "lon": -79.9835729 },
+         { "lat": 40.4553253, "lon": -79.9837320 },
+         { "lat": 40.4553167, "lon": -79.9837611 },
+         { "lat": 40.4553040, "lon": -79.9837971 },
+         { "lat": 40.4552982, "lon": -79.9838090 },
+         { "lat": 40.4552916, "lon": -79.9838195 },
+         { "lat": 40.4552829, "lon": -79.9838313 },
+         { "lat": 40.4552718, "lon": -79.9838439 },
+         { "lat": 40.4552582, "lon": -79.9838549 },
+         { "lat": 40.4552184, "lon": -79.9838824 },
+         { "lat": 40.4551998, "lon": -79.9839002 },
+         { "lat": 40.4551138, "lon": -79.9840235 },
+         { "lat": 40.4550535, "lon": -79.9841206 },
+         { "lat": 40.4550232, "lon": -79.9841694 },
+         { "lat": 40.4548270, "lon": -79.9844765 },
+         { "lat": 40.4547506, "lon": -79.9846347 },
+         { "lat": 40.4547816, "lon": -79.9846774 },
+         { "lat": 40.4548514, "lon": -79.9847650 },
+         { "lat": 40.4547620, "lon": -79.9848922 },
+         { "lat": 40.4546672, "lon": -79.9850270 },
+         { "lat": 40.4546582, "lon": -79.9850398 },
+         { "lat": 40.4545717, "lon": -79.9851645 },
+         { "lat": 40.4544829, "lon": -79.9852875 },
+         { "lat": 40.4543907, "lon": -79.9854195 },
+         { "lat": 40.4542285, "lon": -79.9856460 },
+         { "lat": 40.4542203, "lon": -79.9856574 },
+         { "lat": 40.4541004, "lon": -79.9858219 },
+         { "lat": 40.4540702, "lon": -79.9857870 },
+         { "lat": 40.4541932, "lon": -79.9856138 },
+         { "lat": 40.4541825, "lon": -79.9855848 },
+         { "lat": 40.4541068, "lon": -79.9854945 },
+         { "lat": 40.4539953, "lon": -79.9856454 },
+         { "lat": 40.4538684, "lon": -79.9857385 },
+         { "lat": 40.4537938, "lon": -79.9858352 },
+         { "lat": 40.4535920, "lon": -79.9860986 },
+         { "lat": 40.4534239, "lon": -79.9863070 },
+         { "lat": 40.4532410, "lon": -79.9865699 },
+         { "lat": 40.4531478, "lon": -79.9866895 },
+         { "lat": 40.4529718, "lon": -79.9869325 },
+         { "lat": 40.4529104, "lon": -79.9870612 },
+         { "lat": 40.4528618, "lon": -79.9871299 },
+         { "lat": 40.4527904, "lon": -79.9871898 },
+         { "lat": 40.4527216, "lon": -79.9872499 },
+         { "lat": 40.4526142, "lon": -79.9873565 },
+         { "lat": 40.4524046, "lon": -79.9876342 },
+         { "lat": 40.4521390, "lon": -79.9879446 },
+         { "lat": 40.4520172, "lon": -79.9880912 },
+         { "lat": 40.4518319, "lon": -79.9883465 },
+         { "lat": 40.4517032, "lon": -79.9885527 },
+         { "lat": 40.4516182, "lon": -79.9887215 },
+         { "lat": 40.4515370, "lon": -79.9889284 },
+         { "lat": 40.4514747, "lon": -79.9891393 },
+         { "lat": 40.4514277, "lon": -79.9892415 },
+         { "lat": 40.4513576, "lon": -79.9893660 },
+         { "lat": 40.4512910, "lon": -79.9894500 },
+         { "lat": 40.4512117, "lon": -79.9895350 },
+         { "lat": 40.4511085, "lon": -79.9896418 },
+         { "lat": 40.4510673, "lon": -79.9896607 },
+         { "lat": 40.4510289, "lon": -79.9896678 },
+         { "lat": 40.4509772, "lon": -79.9896772 },
+         { "lat": 40.4509490, "lon": -79.9896869 },
+         { "lat": 40.4509066, "lon": -79.9897148 },
+         { "lat": 40.4507446, "lon": -79.9900041 },
+         { "lat": 40.4506206, "lon": -79.9902142 },
+         { "lat": 40.4504265, "lon": -79.9904629 },
+         { "lat": 40.4504069, "lon": -79.9904770 },
+         { "lat": 40.4503721, "lon": -79.9904921 },
+         { "lat": 40.4503360, "lon": -79.9905222 },
+         { "lat": 40.4502566, "lon": -79.9906333 },
+         { "lat": 40.4502326, "lon": -79.9906669 },
+         { "lat": 40.4501959, "lon": -79.9907305 },
+         { "lat": 40.4501935, "lon": -79.9907346 },
+         { "lat": 40.4501005, "lon": -79.9908695 },
+         { "lat": 40.4499139, "lon": -79.9911713 },
+         { "lat": 40.4498234, "lon": -79.9913360 },
+         { "lat": 40.4496725, "lon": -79.9915564 },
+         { "lat": 40.4495811, "lon": -79.9916807 },
+         { "lat": 40.4494376, "lon": -79.9919154 },
+         { "lat": 40.4493119, "lon": -79.9921348 },
+         { "lat": 40.4492525, "lon": -79.9922188 },
+         { "lat": 40.4492100, "lon": -79.9922828 },
+         { "lat": 40.4492007, "lon": -79.9922967 },
+         { "lat": 40.4489464, "lon": -79.9927380 },
+         { "lat": 40.4489119, "lon": -79.9927978 },
+         { "lat": 40.4487655, "lon": -79.9930364 },
+         { "lat": 40.4486295, "lon": -79.9932445 },
+         { "lat": 40.4485254, "lon": -79.9934330 },
+         { "lat": 40.4484293, "lon": -79.9936186 },
+         { "lat": 40.4483892, "lon": -79.9936752 },
+         { "lat": 40.4483485, "lon": -79.9937062 },
+         { "lat": 40.4483082, "lon": -79.9937231 },
+         { "lat": 40.4482796, "lon": -79.9937464 },
+         { "lat": 40.4482181, "lon": -79.9938343 },
+         { "lat": 40.4481237, "lon": -79.9939967 },
+         { "lat": 40.4481210, "lon": -79.9940012 },
+         { "lat": 40.4480182, "lon": -79.9941755 },
+         { "lat": 40.4479592, "lon": -79.9942947 },
+         { "lat": 40.4479025, "lon": -79.9944163 },
+         { "lat": 40.4478698, "lon": -79.9944613 },
+         { "lat": 40.4478434, "lon": -79.9944895 },
+         { "lat": 40.4478109, "lon": -79.9945059 },
+         { "lat": 40.4477734, "lon": -79.9945317 },
+         { "lat": 40.4477427, "lon": -79.9945806 },
+         { "lat": 40.4477222, "lon": -79.9946364 },
+         { "lat": 40.4477044, "lon": -79.9946823 },
+         { "lat": 40.4476851, "lon": -79.9947250 },
+         { "lat": 40.4476553, "lon": -79.9947759 },
+         { "lat": 40.4476209, "lon": -79.9948093 },
+         { "lat": 40.4475810, "lon": -79.9948401 },
+         { "lat": 40.4475438, "lon": -79.9948823 },
+         { "lat": 40.4474902, "lon": -79.9949559 },
+         { "lat": 40.4474321, "lon": -79.9950313 },
+         { "lat": 40.4473913, "lon": -79.9950784 },
+         { "lat": 40.4473398, "lon": -79.9951364 },
+         { "lat": 40.4472890, "lon": -79.9952116 },
+         { "lat": 40.4472637, "lon": -79.9952641 },
+         { "lat": 40.4472418, "lon": -79.9953078 },
+         { "lat": 40.4472198, "lon": -79.9953351 },
+         { "lat": 40.4471783, "lon": -79.9953757 },
+         { "lat": 40.4471537, "lon": -79.9954027 },
+         { "lat": 40.4471327, "lon": -79.9954277 },
+         { "lat": 40.4471050, "lon": -79.9954604 },
+         { "lat": 40.4470379, "lon": -79.9955471 },
+         { "lat": 40.4469979, "lon": -79.9956388 },
+         { "lat": 40.4469867, "lon": -79.9956645 },
+         { "lat": 40.4468361, "lon": -79.9960655 },
+         { "lat": 40.4467121, "lon": -79.9963845 },
+         { "lat": 40.4467636, "lon": -79.9964209 },
+         { "lat": 40.4463602, "lon": -79.9974334 },
+         { "lat": 40.4463097, "lon": -79.9973947 },
+         { "lat": 40.4461962, "lon": -79.9976874 },
+         { "lat": 40.4460246, "lon": -79.9981184 },
+         { "lat": 40.4459674, "lon": -79.9982579 },
+         { "lat": 40.4458799, "lon": -79.9984829 },
+         { "lat": 40.4458246, "lon": -79.9986212 },
+         { "lat": 40.4457764, "lon": -79.9987453 },
+         { "lat": 40.4457062, "lon": -79.9989258 },
+         { "lat": 40.4456464, "lon": -79.9990897 },
+         { "lat": 40.4455469, "lon": -79.9994138 },
+         { "lat": 40.4455839, "lon": -79.9994333 },
+         { "lat": 40.4455497, "lon": -79.9995365 },
+         { "lat": 40.4455093, "lon": -79.9995302 },
+         { "lat": 40.4454632, "lon": -79.9996788 },
+         { "lat": 40.4454204, "lon": -79.9998176 },
+         { "lat": 40.4454000, "lon": -79.9998835 },
+         { "lat": 40.4453435, "lon": -80.0000659 },
+         { "lat": 40.4453031, "lon": -80.0002297 },
+         { "lat": 40.4452330, "lon": -80.0005094 },
+         { "lat": 40.4451465, "lon": -80.0008451 },
+         { "lat": 40.4450353, "lon": -80.0011950 },
+         { "lat": 40.4449486, "lon": -80.0014248 },
+         { "lat": 40.4448420, "lon": -80.0016985 },
+         { "lat": 40.4447347, "lon": -80.0019790 },
+         { "lat": 40.4446881, "lon": -80.0021055 },
+         { "lat": 40.4446334, "lon": -80.0022789 },
+         { "lat": 40.4445476, "lon": -80.0025463 },
+         { "lat": 40.4444979, "lon": -80.0026956 },
+         { "lat": 40.4444794, "lon": -80.0027699 },
+         { "lat": 40.4444763, "lon": -80.0027856 },
+         { "lat": 40.4443851, "lon": -80.0032474 },
+         { "lat": 40.4443723, "lon": -80.0033014 },
+         { "lat": 40.4440452, "lon": -80.0046860 },
+         { "lat": 40.4438237, "lon": -80.0056063 },
+         { "lat": 40.4433058, "lon": -80.0078585 },
+         { "lat": 40.4429923, "lon": -80.0092036 },
+         { "lat": 40.4422178, "lon": -80.0129002 },
+         { "lat": 40.4422005, "lon": -80.0129768 },
+         { "lat": 40.4421754, "lon": -80.0130425 },
+         { "lat": 40.4421391, "lon": -80.0131121 },
+         { "lat": 40.4420985, "lon": -80.0131664 },
+         { "lat": 40.4420519, "lon": -80.0132149 },
+         { "lat": 40.4420018, "lon": -80.0132501 },
+         { "lat": 40.4419501, "lon": -80.0132767 },
+         { "lat": 40.4418953, "lon": -80.0132931 },
+         { "lat": 40.4433547, "lon": -80.0137183 },
+         { "lat": 40.4446142, "lon": -80.0140853 },
+         { "lat": 40.4446997, "lon": -80.0138742 },
+         { "lat": 40.4447474, "lon": -80.0137126 },
+         { "lat": 40.4447802, "lon": -80.0135271 },
+         { "lat": 40.4448028, "lon": -80.0132936 },
+         { "lat": 40.4448083, "lon": -80.0131719 },
+         { "lat": 40.4448110, "lon": -80.0131119 },
+         { "lat": 40.4448140, "lon": -80.0130456 },
+         { "lat": 40.4448188, "lon": -80.0127971 },
+         { "lat": 40.4448839, "lon": -80.0121199 },
+         { "lat": 40.4449377, "lon": -80.0115598 },
+         { "lat": 40.4448505, "lon": -80.0115339 },
+         { "lat": 40.4448672, "lon": -80.0114018 },
+         { "lat": 40.4448899, "lon": -80.0113068 },
+         { "lat": 40.4449176, "lon": -80.0112256 },
+         { "lat": 40.4449658, "lon": -80.0111215 },
+         { "lat": 40.4449976, "lon": -80.0110629 },
+         { "lat": 40.4450211, "lon": -80.0109958 },
+         { "lat": 40.4450453, "lon": -80.0109233 },
+         { "lat": 40.4450760, "lon": -80.0107543 },
+         { "lat": 40.4451228, "lon": -80.0104971 },
+         { "lat": 40.4451292, "lon": -80.0104639 },
+         { "lat": 40.4451961, "lon": -80.0101205 },
+         { "lat": 40.4452113, "lon": -80.0099942 },
+         { "lat": 40.4452108, "lon": -80.0098817 },
+         { "lat": 40.4452094, "lon": -80.0097500 },
+         { "lat": 40.4452200, "lon": -80.0096462 },
+         { "lat": 40.4452531, "lon": -80.0094405 },
+         { "lat": 40.4452750, "lon": -80.0093722 },
+         { "lat": 40.4453113, "lon": -80.0092717 },
+         { "lat": 40.4453203, "lon": -80.0092397 },
+         { "lat": 40.4453484, "lon": -80.0091432 },
+         { "lat": 40.4453699, "lon": -80.0090132 },
+         { "lat": 40.4453763, "lon": -80.0088944 },
+         { "lat": 40.4453818, "lon": -80.0087596 },
+         { "lat": 40.4453932, "lon": -80.0086484 },
+         { "lat": 40.4454142, "lon": -80.0085243 },
+         { "lat": 40.4454597, "lon": -80.0082546 },
+         { "lat": 40.4454628, "lon": -80.0082366 },
+         { "lat": 40.4453655, "lon": -80.0082009 },
+         { "lat": 40.4454260, "lon": -80.0079339 },
+         { "lat": 40.4454796, "lon": -80.0076978 },
+         { "lat": 40.4454966, "lon": -80.0076004 },
+         { "lat": 40.4455121, "lon": -80.0074934 },
+         { "lat": 40.4455190, "lon": -80.0074159 },
+         { "lat": 40.4455679, "lon": -80.0073429 },
+         { "lat": 40.4455756, "lon": -80.0072188 },
+         { "lat": 40.4455860, "lon": -80.0071217 },
+         { "lat": 40.4456051, "lon": -80.0070118 },
+         { "lat": 40.4456385, "lon": -80.0068915 },
+         { "lat": 40.4457059, "lon": -80.0066932 },
+         { "lat": 40.4457364, "lon": -80.0065521 },
+         { "lat": 40.4457696, "lon": -80.0063895 },
+         { "lat": 40.4458501, "lon": -80.0059321 },
+         { "lat": 40.4458947, "lon": -80.0056785 },
+         { "lat": 40.4459339, "lon": -80.0054552 },
+         { "lat": 40.4459984, "lon": -80.0050887 },
+         { "lat": 40.4460321, "lon": -80.0049436 },
+         { "lat": 40.4460650, "lon": -80.0048171 },
+         { "lat": 40.4461024, "lon": -80.0046937 },
+         { "lat": 40.4461337, "lon": -80.0046025 },
+         { "lat": 40.4462519, "lon": -80.0042857 },
+         { "lat": 40.4462966, "lon": -80.0041823 },
+         { "lat": 40.4463176, "lon": -80.0041376 },
+         { "lat": 40.4464541, "lon": -80.0038475 },
+         { "lat": 40.4464657, "lon": -80.0038228 },
+         { "lat": 40.4465789, "lon": -80.0038320 },
+         { "lat": 40.4465910, "lon": -80.0038278 },
+         { "lat": 40.4466007, "lon": -80.0038159 },
+         { "lat": 40.4466816, "lon": -80.0036077 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 450150553,
+      "role": "outer",
+      "geometry": [
+         { "lat": 40.4466816, "lon": -80.0036077 },
+         { "lat": 40.4466957, "lon": -80.0035855 },
+         { "lat": 40.4466929, "lon": -80.0034019 },
+         { "lat": 40.4468947, "lon": -80.0027542 },
+         { "lat": 40.4468800, "lon": -80.0027252 },
+         { "lat": 40.4468776, "lon": -80.0026518 },
+         { "lat": 40.4469027, "lon": -80.0025882 },
+         { "lat": 40.4469292, "lon": -80.0025706 },
+         { "lat": 40.4469546, "lon": -80.0025565 },
+         { "lat": 40.4469831, "lon": -80.0024727 },
+         { "lat": 40.4470226, "lon": -80.0024337 },
+         { "lat": 40.4470246, "lon": -80.0023932 },
+         { "lat": 40.4470346, "lon": -80.0023386 },
+         { "lat": 40.4470493, "lon": -80.0022707 },
+         { "lat": 40.4470838, "lon": -80.0021762 },
+         { "lat": 40.4471229, "lon": -80.0020744 },
+         { "lat": 40.4471552, "lon": -80.0020020 },
+         { "lat": 40.4471758, "lon": -80.0019155 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 450150554,
+      "role": "outer",
+      "geometry": [
+         { "lat": 40.4471758, "lon": -80.0019155 },
+         { "lat": 40.4471769, "lon": -80.0019050 },
+         { "lat": 40.4472285, "lon": -80.0016808 },
+         { "lat": 40.4472619, "lon": -80.0015333 },
+         { "lat": 40.4472921, "lon": -80.0014143 },
+         { "lat": 40.4473340, "lon": -80.0012771 },
+         { "lat": 40.4473830, "lon": -80.0011047 },
+         { "lat": 40.4474272, "lon": -80.0009532 },
+         { "lat": 40.4474528, "lon": -80.0008579 },
+         { "lat": 40.4474682, "lon": -80.0007891 },
+         { "lat": 40.4474876, "lon": -80.0007043 },
+         { "lat": 40.4474955, "lon": -80.0006614 },
+         { "lat": 40.4474976, "lon": -80.0006424 },
+         { "lat": 40.4474959, "lon": -80.0006179 },
+         { "lat": 40.4474926, "lon": -80.0005780 },
+         { "lat": 40.4474940, "lon": -80.0005627 },
+         { "lat": 40.4474977, "lon": -80.0005517 },
+         { "lat": 40.4475020, "lon": -80.0005443 },
+         { "lat": 40.4475343, "lon": -80.0005267 },
+         { "lat": 40.4475734, "lon": -80.0005071 },
+         { "lat": 40.4475831, "lon": -80.0005007 },
+         { "lat": 40.4475889, "lon": -80.0004864 },
+         { "lat": 40.4475908, "lon": -80.0004730 },
+         { "lat": 40.4475902, "lon": -80.0004611 },
+         { "lat": 40.4475879, "lon": -80.0004449 },
+         { "lat": 40.4475909, "lon": -80.0004215 },
+         { "lat": 40.4476046, "lon": -80.0003485 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 450150555,
+      "role": "outer",
+      "geometry": [
+         { "lat": 40.4476046, "lon": -80.0003485 },
+         { "lat": 40.4477026, "lon": -80.0001098 },
+         { "lat": 40.4477055, "lon": -80.0000875 },
+         { "lat": 40.4477158, "lon": -80.0000535 },
+         { "lat": 40.4477325, "lon": -80.0000160 },
+         { "lat": 40.4477476, "lon": -80.0000003 },
+         { "lat": 40.4477655, "lon": -79.9999831 },
+         { "lat": 40.4477893, "lon": -79.9999327 },
+         { "lat": 40.4478057, "lon": -79.9999000 },
+         { "lat": 40.4478190, "lon": -79.9998414 },
+         { "lat": 40.4478318, "lon": -79.9998105 },
+         { "lat": 40.4478446, "lon": -79.9997795 },
+         { "lat": 40.4478673, "lon": -79.9997220 },
+         { "lat": 40.4478816, "lon": -79.9996667 },
+         { "lat": 40.4479073, "lon": -79.9996202 },
+         { "lat": 40.4479700, "lon": -79.9994555 },
+         { "lat": 40.4480205, "lon": -79.9993039 },
+         { "lat": 40.4480609, "lon": -79.9991911 },
+         { "lat": 40.4480857, "lon": -79.9991126 },
+         { "lat": 40.4481218, "lon": -79.9989679 },
+         { "lat": 40.4481459, "lon": -79.9988638 },
+         { "lat": 40.4481602, "lon": -79.9987875 },
+         { "lat": 40.4482044, "lon": -79.9986614 },
+         { "lat": 40.4482587, "lon": -79.9985276 },
+         { "lat": 40.4483281, "lon": -79.9983584 },
+         { "lat": 40.4483917, "lon": -79.9982113 },
+         { "lat": 40.4484708, "lon": -79.9980565 },
+         { "lat": 40.4486219, "lon": -79.9977490 },
+         { "lat": 40.4486986, "lon": -79.9975928 },
+         { "lat": 40.4487588, "lon": -79.9974838 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 415161278,
+      "role": "outer",
+      "geometry": [
+         { "lat": 40.4487588, "lon": -79.9974838 },
+         { "lat": 40.4494011, "lon": -79.9960657 },
+         { "lat": 40.4501317, "lon": -79.9947594 },
+         { "lat": 40.4506729, "lon": -79.9938264 },
+         { "lat": 40.4510474, "lon": -79.9931904 },
+         { "lat": 40.4513236, "lon": -79.9929570 },
+         { "lat": 40.4518298, "lon": -79.9923132 },
+         { "lat": 40.4522975, "lon": -79.9917901 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 156594762,
+      "role": "inner",
+      "geometry": [
+         { "lat": 40.4908389, "lon": -79.9194130 },
+         { "lat": 40.4908379, "lon": -79.9192539 },
+         { "lat": 40.4908409, "lon": -79.9191698 },
+         { "lat": 40.4908556, "lon": -79.9190883 },
+         { "lat": 40.4908684, "lon": -79.9190650 },
+         { "lat": 40.4908881, "lon": -79.9190456 },
+         { "lat": 40.4909078, "lon": -79.9190146 },
+         { "lat": 40.4909166, "lon": -79.9189809 },
+         { "lat": 40.4909088, "lon": -79.9189460 },
+         { "lat": 40.4908999, "lon": -79.9189150 },
+         { "lat": 40.4909038, "lon": -79.9188891 },
+         { "lat": 40.4909206, "lon": -79.9188671 },
+         { "lat": 40.4909452, "lon": -79.9188296 },
+         { "lat": 40.4909639, "lon": -79.9187752 },
+         { "lat": 40.4909698, "lon": -79.9187338 },
+         { "lat": 40.4909629, "lon": -79.9186976 },
+         { "lat": 40.4909570, "lon": -79.9186394 },
+         { "lat": 40.4909629, "lon": -79.9186006 },
+         { "lat": 40.4909757, "lon": -79.9185628 },
+         { "lat": 40.4910091, "lon": -79.9185139 },
+         { "lat": 40.4910416, "lon": -79.9184829 },
+         { "lat": 40.4910760, "lon": -79.9184661 },
+         { "lat": 40.4911070, "lon": -79.9184647 },
+         { "lat": 40.4911478, "lon": -79.9184984 },
+         { "lat": 40.4911764, "lon": -79.9185372 },
+         { "lat": 40.4912231, "lon": -79.9186137 },
+         { "lat": 40.4912327, "lon": -79.9186754 },
+         { "lat": 40.4912314, "lon": -79.9187390 },
+         { "lat": 40.4912258, "lon": -79.9188480 },
+         { "lat": 40.4912452, "lon": -79.9190025 },
+         { "lat": 40.4912963, "lon": -79.9192023 },
+         { "lat": 40.4913999, "lon": -79.9193440 },
+         { "lat": 40.4914773, "lon": -79.9194349 },
+         { "lat": 40.4915945, "lon": -79.9194894 },
+         { "lat": 40.4916482, "lon": -79.9195290 },
+         { "lat": 40.4916783, "lon": -79.9195480 },
+         { "lat": 40.4917006, "lon": -79.9195480 },
+         { "lat": 40.4917268, "lon": -79.9195394 },
+         { "lat": 40.4917376, "lon": -79.9195442 },
+         { "lat": 40.4917459, "lon": -79.9195563 },
+         { "lat": 40.4917482, "lon": -79.9195690 },
+         { "lat": 40.4917441, "lon": -79.9195865 },
+         { "lat": 40.4917271, "lon": -79.9196149 },
+         { "lat": 40.4916811, "lon": -79.9197152 },
+         { "lat": 40.4916733, "lon": -79.9197648 },
+         { "lat": 40.4916731, "lon": -79.9198130 },
+         { "lat": 40.4916958, "lon": -79.9198623 },
+         { "lat": 40.4917621, "lon": -79.9199524 },
+         { "lat": 40.4917870, "lon": -79.9200110 },
+         { "lat": 40.4917877, "lon": -79.9200399 },
+         { "lat": 40.4917844, "lon": -79.9200643 },
+         { "lat": 40.4917542, "lon": -79.9201194 },
+         { "lat": 40.4917320, "lon": -79.9202296 },
+         { "lat": 40.4917529, "lon": -79.9204292 },
+         { "lat": 40.4917569, "lon": -79.9206099 },
+         { "lat": 40.4917320, "lon": -79.9207373 },
+         { "lat": 40.4917241, "lon": -79.9208526 },
+         { "lat": 40.4917359, "lon": -79.9210024 },
+         { "lat": 40.4917254, "lon": -79.9211401 },
+         { "lat": 40.4917019, "lon": -79.9212967 },
+         { "lat": 40.4916783, "lon": -79.9214258 },
+         { "lat": 40.4916665, "lon": -79.9215532 },
+         { "lat": 40.4916679, "lon": -79.9216943 },
+         { "lat": 40.4916927, "lon": -79.9218165 },
+         { "lat": 40.4917071, "lon": -79.9219043 },
+         { "lat": 40.4917110, "lon": -79.9219835 },
+         { "lat": 40.4917058, "lon": -79.9220403 },
+         { "lat": 40.4916888, "lon": -79.9220936 },
+         { "lat": 40.4916548, "lon": -79.9221298 },
+         { "lat": 40.4916247, "lon": -79.9221349 },
+         { "lat": 40.4915435, "lon": -79.9220919 },
+         { "lat": 40.4914951, "lon": -79.9220231 },
+         { "lat": 40.4914532, "lon": -79.9218991 },
+         { "lat": 40.4913184, "lon": -79.9215601 },
+         { "lat": 40.4913053, "lon": -79.9214774 },
+         { "lat": 40.4913026, "lon": -79.9214413 },
+         { "lat": 40.4913066, "lon": -79.9213845 },
+         { "lat": 40.4913053, "lon": -79.9213449 },
+         { "lat": 40.4912896, "lon": -79.9213001 },
+         { "lat": 40.4912149, "lon": -79.9211005 },
+         { "lat": 40.4911508, "lon": -79.9208285 },
+         { "lat": 40.4911246, "lon": -79.9206495 },
+         { "lat": 40.4910396, "lon": -79.9203313 },
+         { "lat": 40.4909520, "lon": -79.9200275 },
+         { "lat": 40.4908753, "lon": -79.9197442 },
+         { "lat": 40.4908517, "lon": -79.9195786 },
+         { "lat": 40.4908389, "lon": -79.9194130 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1301322306,
+      "role": "inner",
+      "geometry": [
+         { "lat": 40.4890748, "lon": -79.9515820 },
+         { "lat": 40.4887775, "lon": -79.9517615 },
+         { "lat": 40.4886455, "lon": -79.9518190 },
+         { "lat": 40.4886069, "lon": -79.9518590 },
+         { "lat": 40.4884920, "lon": -79.9518483 },
+         { "lat": 40.4884316, "lon": -79.9517734 },
+         { "lat": 40.4881964, "lon": -79.9517192 },
+         { "lat": 40.4881663, "lon": -79.9516930 },
+         { "lat": 40.4881381, "lon": -79.9516995 },
+         { "lat": 40.4880320, "lon": -79.9516597 },
+         { "lat": 40.4879883, "lon": -79.9516715 },
+         { "lat": 40.4879389, "lon": -79.9516523 },
+         { "lat": 40.4879256, "lon": -79.9515994 },
+         { "lat": 40.4879760, "lon": -79.9516109 },
+         { "lat": 40.4880519, "lon": -79.9515878 },
+         { "lat": 40.4881231, "lon": -79.9515719 },
+         { "lat": 40.4880975, "lon": -79.9515502 },
+         { "lat": 40.4879991, "lon": -79.9515439 },
+         { "lat": 40.4879333, "lon": -79.9515490 },
+         { "lat": 40.4879157, "lon": -79.9515533 },
+         { "lat": 40.4879305, "lon": -79.9514472 },
+         { "lat": 40.4880017, "lon": -79.9513334 },
+         { "lat": 40.4881193, "lon": -79.9512646 },
+         { "lat": 40.4881725, "lon": -79.9513439 },
+         { "lat": 40.4882254, "lon": -79.9513776 },
+         { "lat": 40.4882509, "lon": -79.9513573 },
+         { "lat": 40.4882189, "lon": -79.9513460 },
+         { "lat": 40.4881434, "lon": -79.9512340 },
+         { "lat": 40.4881649, "lon": -79.9512339 },
+         { "lat": 40.4882416, "lon": -79.9513030 },
+         { "lat": 40.4883546, "lon": -79.9512052 },
+         { "lat": 40.4883821, "lon": -79.9510861 },
+         { "lat": 40.4885383, "lon": -79.9512090 },
+         { "lat": 40.4886598, "lon": -79.9513671 },
+         { "lat": 40.4885683, "lon": -79.9511570 },
+         { "lat": 40.4886321, "lon": -79.9511926 },
+         { "lat": 40.4887586, "lon": -79.9512916 },
+         { "lat": 40.4887824, "lon": -79.9514454 },
+         { "lat": 40.4885902, "lon": -79.9515566 },
+         { "lat": 40.4889052, "lon": -79.9516075 },
+         { "lat": 40.4889321, "lon": -79.9515922 },
+         { "lat": 40.4890748, "lon": -79.9515820 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1301322308,
+      "role": "inner",
+      "geometry": [
+         { "lat": 40.4888359, "lon": -79.9511718 },
+         { "lat": 40.4886151, "lon": -79.9510796 },
+         { "lat": 40.4883712, "lon": -79.9509099 },
+         { "lat": 40.4883191, "lon": -79.9508820 },
+         { "lat": 40.4883775, "lon": -79.9508203 },
+         { "lat": 40.4884463, "lon": -79.9507805 },
+         { "lat": 40.4885275, "lon": -79.9508004 },
+         { "lat": 40.4885764, "lon": -79.9508051 },
+         { "lat": 40.4886061, "lon": -79.9507793 },
+         { "lat": 40.4886599, "lon": -79.9508627 },
+         { "lat": 40.4887424, "lon": -79.9510110 },
+         { "lat": 40.4887780, "lon": -79.9510536 },
+         { "lat": 40.4888359, "lon": -79.9511718 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1301322309,
+      "role": "inner",
+      "geometry": [
+         { "lat": 40.4889608, "lon": -79.9505240 },
+         { "lat": 40.4888883, "lon": -79.9505539 },
+         { "lat": 40.4888372, "lon": -79.9505157 },
+         { "lat": 40.4888074, "lon": -79.9505083 },
+         { "lat": 40.4887912, "lon": -79.9505274 },
+         { "lat": 40.4888039, "lon": -79.9505599 },
+         { "lat": 40.4887838, "lon": -79.9505714 },
+         { "lat": 40.4887541, "lon": -79.9505309 },
+         { "lat": 40.4887500, "lon": -79.9504991 },
+         { "lat": 40.4887955, "lon": -79.9504701 },
+         { "lat": 40.4888786, "lon": -79.9504970 },
+         { "lat": 40.4889224, "lon": -79.9505040 },
+         { "lat": 40.4889691, "lon": -79.9505002 },
+         { "lat": 40.4889608, "lon": -79.9505240 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1301322310,
+      "role": "inner",
+      "geometry": [
+         { "lat": 40.4889254, "lon": -79.9510051 },
+         { "lat": 40.4888674, "lon": -79.9509351 },
+         { "lat": 40.4887580, "lon": -79.9506854 },
+         { "lat": 40.4887787, "lon": -79.9506815 },
+         { "lat": 40.4888564, "lon": -79.9508299 },
+         { "lat": 40.4888356, "lon": -79.9507299 },
+         { "lat": 40.4888897, "lon": -79.9508406 },
+         { "lat": 40.4889254, "lon": -79.9510051 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1526495764,
+      "role": "inner",
+      "geometry": [
+         { "lat": 40.4673848, "lon": -79.9739083 },
+         { "lat": 40.4675152, "lon": -79.9738110 },
+         { "lat": 40.4677896, "lon": -79.9736429 },
+         { "lat": 40.4680387, "lon": -79.9734644 },
+         { "lat": 40.4681814, "lon": -79.9733359 },
+         { "lat": 40.4682663, "lon": -79.9732734 },
+         { "lat": 40.4683640, "lon": -79.9732244 },
+         { "lat": 40.4685487, "lon": -79.9731494 },
+         { "lat": 40.4687769, "lon": -79.9730300 },
+         { "lat": 40.4688540, "lon": -79.9729370 },
+         { "lat": 40.4688785, "lon": -79.9728880 },
+         { "lat": 40.4689157, "lon": -79.9728542 },
+         { "lat": 40.4689569, "lon": -79.9728440 },
+         { "lat": 40.4690058, "lon": -79.9728490 },
+         { "lat": 40.4691292, "lon": -79.9728068 },
+         { "lat": 40.4692669, "lon": -79.9727202 },
+         { "lat": 40.4693247, "lon": -79.9726614 },
+         { "lat": 40.4693800, "lon": -79.9725600 },
+         { "lat": 40.4694675, "lon": -79.9724839 },
+         { "lat": 40.4695266, "lon": -79.9724620 },
+         { "lat": 40.4695896, "lon": -79.9724586 },
+         { "lat": 40.4696616, "lon": -79.9724772 },
+         { "lat": 40.4697146, "lon": -79.9724716 },
+         { "lat": 40.4697539, "lon": -79.9724484 },
+         { "lat": 40.4697779, "lon": -79.9724084 },
+         { "lat": 40.4698034, "lon": -79.9723910 },
+         { "lat": 40.4698309, "lon": -79.9723903 },
+         { "lat": 40.4698731, "lon": -79.9723936 },
+         { "lat": 40.4699148, "lon": -79.9724007 },
+         { "lat": 40.4699551, "lon": -79.9724213 },
+         { "lat": 40.4699958, "lon": -79.9724290 },
+         { "lat": 40.4700194, "lon": -79.9724271 },
+         { "lat": 40.4700319, "lon": -79.9724269 },
+         { "lat": 40.4700439, "lon": -79.9724297 },
+         { "lat": 40.4700583, "lon": -79.9724359 },
+         { "lat": 40.4700709, "lon": -79.9724478 },
+         { "lat": 40.4700830, "lon": -79.9724605 },
+         { "lat": 40.4700920, "lon": -79.9724768 },
+         { "lat": 40.4700992, "lon": -79.9724981 },
+         { "lat": 40.4701018, "lon": -79.9725181 },
+         { "lat": 40.4701022, "lon": -79.9725445 },
+         { "lat": 40.4700977, "lon": -79.9725687 },
+         { "lat": 40.4700885, "lon": -79.9726103 },
+         { "lat": 40.4700789, "lon": -79.9726539 },
+         { "lat": 40.4700743, "lon": -79.9729178 },
+         { "lat": 40.4700354, "lon": -79.9731192 },
+         { "lat": 40.4699552, "lon": -79.9732834 },
+         { "lat": 40.4697443, "lon": -79.9736258 },
+         { "lat": 40.4695934, "lon": -79.9738581 },
+         { "lat": 40.4694438, "lon": -79.9740084 },
+         { "lat": 40.4692458, "lon": -79.9741556 },
+         { "lat": 40.4690655, "lon": -79.9743089 },
+         { "lat": 40.4689323, "lon": -79.9744251 },
+         { "lat": 40.4687449, "lon": -79.9746621 },
+         { "lat": 40.4686303, "lon": -79.9748445 },
+         { "lat": 40.4685335, "lon": -79.9750417 },
+         { "lat": 40.4684671, "lon": -79.9751771 },
+         { "lat": 40.4682793, "lon": -79.9753702 },
+         { "lat": 40.4681017, "lon": -79.9755454 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 156594761,
+      "role": "inner",
+      "geometry": [
+         { "lat": 40.4681017, "lon": -79.9755454 },
+         { "lat": 40.4678060, "lon": -79.9758990 },
+         { "lat": 40.4674663, "lon": -79.9762871 },
+         { "lat": 40.4673182, "lon": -79.9764249 },
+         { "lat": 40.4672431, "lon": -79.9764840 },
+         { "lat": 40.4671702, "lon": -79.9765414 },
+         { "lat": 40.4671506, "lon": -79.9765568 },
+         { "lat": 40.4668394, "lon": -79.9768310 },
+         { "lat": 40.4667437, "lon": -79.9769332 },
+         { "lat": 40.4666757, "lon": -79.9770059 },
+         { "lat": 40.4664187, "lon": -79.9772805 },
+         { "lat": 40.4663424, "lon": -79.9773525 },
+         { "lat": 40.4662728, "lon": -79.9774019 },
+         { "lat": 40.4661041, "lon": -79.9774888 },
+         { "lat": 40.4660608, "lon": -79.9775398 },
+         { "lat": 40.4660277, "lon": -79.9776042 },
+         { "lat": 40.4659422, "lon": -79.9776956 },
+         { "lat": 40.4657404, "lon": -79.9778170 },
+         { "lat": 40.4656458, "lon": -79.9778514 },
+         { "lat": 40.4655041, "lon": -79.9779130 },
+         { "lat": 40.4653449, "lon": -79.9780582 },
+         { "lat": 40.4651613, "lon": -79.9782027 },
+         { "lat": 40.4650052, "lon": -79.9782800 },
+         { "lat": 40.4647940, "lon": -79.9784172 },
+         { "lat": 40.4644728, "lon": -79.9785886 },
+         { "lat": 40.4643405, "lon": -79.9786291 },
+         { "lat": 40.4641844, "lon": -79.9786591 },
+         { "lat": 40.4641103, "lon": -79.9786875 },
+         { "lat": 40.4639451, "lon": -79.9788142 },
+         { "lat": 40.4637158, "lon": -79.9789917 },
+         { "lat": 40.4633898, "lon": -79.9791850 },
+         { "lat": 40.4632349, "lon": -79.9792863 },
+         { "lat": 40.4631196, "lon": -79.9793648 },
+         { "lat": 40.4630124, "lon": -79.9794577 },
+         { "lat": 40.4629440, "lon": -79.9795266 },
+         { "lat": 40.4628688, "lon": -79.9795776 },
+         { "lat": 40.4628152, "lon": -79.9796030 },
+         { "lat": 40.4624846, "lon": -79.9798203 },
+         { "lat": 40.4623090, "lon": -79.9799580 },
+         { "lat": 40.4619781, "lon": -79.9801668 },
+         { "lat": 40.4617174, "lon": -79.9803612 },
+         { "lat": 40.4614544, "lon": -79.9805342 },
+         { "lat": 40.4612517, "lon": -79.9806672 },
+         { "lat": 40.4610596, "lon": -79.9808212 },
+         { "lat": 40.4609766, "lon": -79.9808851 },
+         { "lat": 40.4608136, "lon": -79.9810302 },
+         { "lat": 40.4606538, "lon": -79.9811276 },
+         { "lat": 40.4605364, "lon": -79.9811854 },
+         { "lat": 40.4604819, "lon": -79.9812025 },
+         { "lat": 40.4604308, "lon": -79.9812040 },
+         { "lat": 40.4603910, "lon": -79.9811962 },
+         { "lat": 40.4603366, "lon": -79.9811881 },
+         { "lat": 40.4602881, "lon": -79.9811863 },
+         { "lat": 40.4602834, "lon": -79.9811871 },
+         { "lat": 40.4602204, "lon": -79.9811986 },
+         { "lat": 40.4602029, "lon": -79.9811928 },
+         { "lat": 40.4601798, "lon": -79.9811852 },
+         { "lat": 40.4601678, "lon": -79.9811895 },
+         { "lat": 40.4601584, "lon": -79.9812001 },
+         { "lat": 40.4601495, "lon": -79.9812081 },
+         { "lat": 40.4601408, "lon": -79.9812143 },
+         { "lat": 40.4601315, "lon": -79.9812164 },
+         { "lat": 40.4601200, "lon": -79.9812139 },
+         { "lat": 40.4601093, "lon": -79.9812090 },
+         { "lat": 40.4601007, "lon": -79.9812022 },
+         { "lat": 40.4600932, "lon": -79.9811910 },
+         { "lat": 40.4600883, "lon": -79.9811795 },
+         { "lat": 40.4600849, "lon": -79.9811641 },
+         { "lat": 40.4600848, "lon": -79.9811412 },
+         { "lat": 40.4600896, "lon": -79.9811197 },
+         { "lat": 40.4600917, "lon": -79.9810931 },
+         { "lat": 40.4600947, "lon": -79.9810515 },
+         { "lat": 40.4601201, "lon": -79.9809381 },
+         { "lat": 40.4601575, "lon": -79.9808312 },
+         { "lat": 40.4602434, "lon": -79.9806472 },
+         { "lat": 40.4603077, "lon": -79.9805205 },
+         { "lat": 40.4603386, "lon": -79.9804596 },
+         { "lat": 40.4605457, "lon": -79.9801603 },
+         { "lat": 40.4608647, "lon": -79.9797165 },
+         { "lat": 40.4609665, "lon": -79.9795859 },
+         { "lat": 40.4609979, "lon": -79.9795437 },
+         { "lat": 40.4610914, "lon": -79.9794182 },
+         { "lat": 40.4612256, "lon": -79.9792789 },
+         { "lat": 40.4613324, "lon": -79.9791295 },
+         { "lat": 40.4613983, "lon": -79.9790629 },
+         { "lat": 40.4615549, "lon": -79.9788418 },
+         { "lat": 40.4618503, "lon": -79.9784577 },
+         { "lat": 40.4621794, "lon": -79.9780950 },
+         { "lat": 40.4624670, "lon": -79.9777636 },
+         { "lat": 40.4628397, "lon": -79.9773788 },
+         { "lat": 40.4629761, "lon": -79.9772512 },
+         { "lat": 40.4631573, "lon": -79.9770817 },
+         { "lat": 40.4634003, "lon": -79.9768485 },
+         { "lat": 40.4638073, "lon": -79.9764445 },
+         { "lat": 40.4641002, "lon": -79.9761937 },
+         { "lat": 40.4645157, "lon": -79.9758312 },
+         { "lat": 40.4648657, "lon": -79.9755357 },
+         { "lat": 40.4651180, "lon": -79.9753391 },
+         { "lat": 40.4654392, "lon": -79.9751077 },
+         { "lat": 40.4656640, "lon": -79.9749305 },
+         { "lat": 40.4658511, "lon": -79.9747995 },
+         { "lat": 40.4660324, "lon": -79.9746815 },
+         { "lat": 40.4661456, "lon": -79.9746241 },
+         { "lat": 40.4662600, "lon": -79.9745734 },
+         { "lat": 40.4663526, "lon": -79.9745581 },
+         { "lat": 40.4664118, "lon": -79.9745311 },
+         { "lat": 40.4665327, "lon": -79.9744212 },
+         { "lat": 40.4666574, "lon": -79.9743232 },
+         { "lat": 40.4667552, "lon": -79.9742285 },
+         { "lat": 40.4668439, "lon": -79.9741626 },
+         { "lat": 40.4669185, "lon": -79.9741507 },
+         { "lat": 40.4669802, "lon": -79.9741558 },
+         { "lat": 40.4670497, "lon": -79.9741372 },
+         { "lat": 40.4671166, "lon": -79.9741034 },
+         { "lat": 40.4673848, "lon": -79.9739083 }
+      ]
+    }
+  ],
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "note": "Do not name! This causes the name to render in the geographic center of the nodes, often times outside the actual riverbanks. Naming belongs to the separate river way.",
+    "tidal": "no",
+    "type": "multipolygon",
+    "water": "river",
+    "waterway:name": "Allegheny River"
+  }
+}
+
+  ]
+}

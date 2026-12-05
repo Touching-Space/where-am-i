@@ -1,0 +1,50 @@
+[
+ {
+  "id": "overlook",
+  "file": "photos/overlook.jpg",
+  "map": "L3",
+  "place": "Allegheny Overlook",
+  "reading": "A long carpeted concourse, a slanted glass wall over the river on the right and a row of meeting rooms on the left. On Level 3 only the River Concourse looks like that, and the narrow end in the photo is the Allegheny Overlook.",
+  "author": "Douglas Muth from Philadelphia, PA, USA",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Anthrocon_Art_Show_Location_(53881584509).jpg",
+  "title": "Anthrocon Art Show Location (53881584509).jpg",
+  "scene": true
+ },
+ {
+  "id": "concourse-a",
+  "file": "photos/concourse-a.jpg",
+  "map": "L2",
+  "place": "Concourse A",
+  "reading": "A wide open hall with white slanted beams overhead and a tall glass wall toward the river. That matches Concourse A on Level 2, beside Exhibit Hall A.",
+  "author": "Douglas Muth from Philadelphia, PA, USA",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Concourse_A_(53880350077).jpg",
+  "title": "Concourse A (53880350077).jpg",
+  "scene": true
+ },
+ {
+  "id": "room-404",
+  "file": "photos/room-404.jpg",
+  "map": "L4",
+  "place": "Room 404",
+  "reading": "The sign reads Meeting Room 404. You are at room 404 on Level 4.",
+  "author": "Piotrus (User:Piotrus)",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Meeting_Room_404.JPG",
+  "title": "Meeting Room 404.JPG",
+  "scene": false
+ },
+ {
+  "id": "water",
+  "file": "photos/water.jpg",
+  "map": "L1",
+  "place": "Tenth Street water feature",
+  "reading": "A narrow walkway between two walls of falling water lit in blue, under the building. That matches the Tenth Street water feature on Level 1.",
+  "author": "daveynin from United States",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tenth_Street_Water_Feature_(14421141833).jpg",
+  "title": "Tenth Street Water Feature (14421141833).jpg",
+  "scene": true
+ }
+]

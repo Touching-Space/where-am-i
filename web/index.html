@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Am I</title>
+<meta name="description" content="Find your way at CHI 2027 in Pittsburgh. Say where you are in your own words or with a photo, say where you want to go, and follow the route on the map, by sound and touch, or in 3D.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="brand" id="homeBtn" type="button" aria-label="Where Am I, home">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#14171c"/><circle cx="16" cy="16" r="8.5" fill="none" stroke="#fff" stroke-width="2.4" opacity=".35"/><circle cx="16" cy="16" r="4.6" fill="#ff5a36" stroke="#fff" stroke-width="2"/></svg>
+    <span><span class="h1">Where Am I</span><span class="sub">CHI 2027 in Pittsburgh</span></span>
+  </button>
+  <div id="views" role="tablist" aria-label="View">
+    <button role="tab" id="tab-touch" data-view="touch" aria-selected="true" aria-controls="v-touch">Find your way</button>
+    <button role="tab" id="tab-walk" data-view="walk" aria-selected="false" aria-controls="v-walk">Walk through</button>
+    <button role="tab" id="tab-model" data-view="model" aria-selected="false" aria-controls="v-model">Braille map</button>
+    <button role="tab" id="tab-edit" data-view="edit" aria-selected="false" aria-controls="v-edit">Edit map</button>
+  </div>
+</header>
+
+<main>
+  <section id="v-home" aria-labelledby="homeTitle">
+    <h1 id="homeTitle">Lost? Say what you see.</h1>
+    <p class="lede">Where Am I works out where you are in the convention center from a photo, a landmark or the session you just left. Then it shows the way to a room, your next talk or a friend, on the map, by voice and by touch.</p>
+    <div class="homegrid">
+      <button type="button" class="hcard" data-go="touch">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="15" cy="34" r="5" class="r"/><path d="M15 34c0-10 18-6 18-16V10"/><path d="M27 14l6-6 6 6"/></svg>
+        <b>Find my way</b><span>I am at the venue. Tell it where I am, in words or with a photo, and where I want to go.</span>
+      </button>
+      <button type="button" class="hcard" data-go="explore">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 30V12a3 3 0 0 1 6 0v12M24 22a3 3 0 0 1 6 0v4M30 24a3 3 0 0 1 6 0v8c0 7-5 11-11 11h-2c-5 0-8-3-10-7l-4-8a3 3 0 0 1 5-3l2 3"/></svg>
+        <b>Learn the building</b><span>Move a finger over each floor before the trip. Every place says its name.</span>
+      </button>
+      <button type="button" class="hcard" data-go="walk">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 32l16 8 16-8M8 24l16 8 16-8M8 16l16-8 16 8-16 8z"/></svg>
+        <b>Preview in 3D</b><span>Walk through a floor, or along your route, at eye level.</span>
+      </button>
+      <button type="button" class="hcard" data-go="model">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="14" r="3" class="f"/><circle cx="17" cy="24" r="3" class="f"/><circle cx="29" cy="14" r="3" class="f"/><circle cx="17" cy="34" r="3"/><circle cx="29" cy="24" r="3"/><circle cx="29" cy="34" r="3" class="f"/></svg>
+        <b>Make a braille map</b><span>Print a tactile map of any floor with braille labels, and add or check the labels.</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="v-touch" role="tabpanel" aria-labelledby="tab-touch">
+    <div class="wayfind">
+      <aside id="assistant" aria-label="Find your way">
+        <div class="a-head">
+          <h2 id="aTitle">Where are you?</h2>
+          <button id="aReset" type="button" class="ghost" hidden>Start over</button>
+        </div>
+        <div class="bar here" id="hereBar" hidden>
+          <span class="dot" aria-hidden="true"></span>
+          <span>You are at <b id="hereName"></b></span>
+          <button id="hereClear" type="button" class="ghost">Change</button>
+        </div>
+        <div id="chat" aria-live="polite"></div>
+        <section id="steps" hidden aria-labelledby="stepsTitle">
+          <div class="stepshead">
+            <h3 id="stepsTitle"></h3>
+            <p id="stepsMeta" class="small"></p>
+          </div>
+          <ol></ol>
+          <div class="row">
+            <button id="stepsMore" type="button" class="ghost">Show all steps</button>
+            <button id="stepsRead" type="button" class="ghost">Read aloud</button>
+          </div>
+        </section>
+        <div id="choices"></div>
+        <form id="ask" autocomplete="off">
+          <label for="q" class="sr">Describe where you are, or ask where to go</label>
+          <input id="q" placeholder="Describe what you see, or type a room">
+          <button id="mic" type="button" class="icon" aria-label="Speak"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/></svg></button>
+          <button type="submit" class="icon send" aria-label="Send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+        </form>
+        <p class="note">Sample replies. Routes and distances are computed from the floor plans.</p>
+      </aside>
+
+      <div class="mapcard">
+        <div class="floorslot" data-for="touch"><nav aria-label="Floor" id="maps" class="floors"></nav></div>
+        <div id="surfaceWrap">
+          <div id="surface" role="application" tabindex="0" aria-roledescription="touch map" aria-describedby="surfaceHelp"></div>
+          <div id="now" aria-live="polite" aria-atomic="true"></div>
+        </div>
+        <p id="surfaceHelp" class="sr">Move your finger, mouse or trackpad over the map. Each place says its name. Rest on a place for detail. Keyboard: arrow keys move, Enter reads detail.</p>
+        <div class="maptools">
+          <span class="grow"></span>
+          <button id="toFind" class="primary">Find my way</button>
+        </div>
+        <details id="more">
+          <summary>More options</summary>
+          <div class="row">
+            <button id="hereBtn" title="Sets your starting place to the place under your finger">I am here</button>
+            <button id="stopBtn">Stop guide</button>
+            <button id="srBtn" aria-pressed="false">Screen reader only</button>
+            <button id="vibBtn" aria-pressed="true">Vibration on</button>
+            <label for="clock">Programme time</label>
+            <select id="clock"></select>
+          </div>
+          <p class="small" id="progNote"></p>
+          <p class="small" id="vibNote"></p>
+          <h3 id="listTitle">Places on this floor</h3>
+          <ul id="list" aria-labelledby="listTitle"></ul>
+          <p class="small" id="source"></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="v-walk" role="tabpanel" aria-labelledby="tab-walk" hidden>
+    <div class="viewhead"><h2 id="walkTitle">Walk through</h2><div class="floorslot" data-for="walk"></div></div>
+    <div id="walk3d" class="walk3d" aria-label="3D model of the floor. Rooms are blue blocks, open areas are at floor level, the route is a blue line."></div>
+    <div class="row">
+      <button id="walkFloor" type="button">Floor view</button>
+      <button id="walkEye" type="button">Eye level</button>
+      <button id="walkRoute" type="button" class="primary">Walk the route</button>
+      <span id="walkStatus" class="small"></span>
+    </div>
+  </section>
+  <section id="v-model" role="tabpanel" aria-labelledby="tab-model" hidden>
+    <div class="viewhead"><h2>Braille map</h2><div class="floorslot" data-for="model"></div></div>
+    <div class="printgrid">
+      <div>
+        <div id="model3d" aria-label="3D model of the printable map. Tap a place to hear its name." role="img"></div>
+        <div class="bar">
+          <button id="viewTop">Top view</button>
+          <button id="viewTilt">Tilted view</button>
+          <a id="stl" class="btn primary" download>Download STL for 3D printing</a>
+          <button id="toEdit" type="button">Edit braille labels</button>
+        </div>
+        <p class="small" id="editedNote" hidden>This floor has your edits. The download and the legend include them.</p>
+        <p class="small" id="modelNote">Drag to turn, pinch or scroll to zoom.</p>
+      </div>
+      <div id="v-braille">
+        <h2 id="brTitle"></h2>
+        <p class="brl" id="brTitleB" aria-hidden="true"></p>
+        <p class="small" id="brPlate"></p>
+        <h3>Keys on the map</h3>
+        <ol id="brKeys" class="keys"></ol>
+        <h3>Shapes you feel</h3>
+        <table class="symbols"><tbody id="brSymbols"></tbody></table>
+        <div class="bar"><a id="legend" class="btn" download>Download legend for an embosser (text)</a></div>
+        <img id="printPreview" alt="" hidden>
+      </div>
+    </div>
+  </section>
+  <section id="v-edit" role="tabpanel" aria-labelledby="tab-edit" hidden>
+    <div class="viewhead slim"><div class="floorslot" data-for="edit"></div></div>
+    <div class="edapp" id="edapp">
+      <div class="ed-top" role="toolbar" aria-label="Braille editor">
+        <h2>Braille Editor 3D</h2>
+        <div class="seg" role="group" aria-label="What to edit">
+          <button id="edModeLabel" aria-pressed="true">Braille labels</button>
+          <button id="edModeShape" aria-pressed="false">Map shapes</button>
+        </div>
+        <button class="btn-g" id="edTop">Top View</button>
+        <button class="btn-a" id="edFree">+ Free Label</button>
+        <button class="btn-s" id="edReview" aria-pressed="false" title="Base turns translucent, braille dots glow gold, problems turn red">Review</button>
+        <button class="btn-r" id="edClearAll" title="Remove every braille label from this map">Clear All</button>
+        <button class="btn-s" id="edUndo" title="Ctrl+Z">Undo</button>
+        <button class="btn-s" id="edRedo" title="Ctrl+Shift+Z">Redo</button>
+        <span class="spacer"></span>
+        <label class="btn-s" for="edImport">Import Labels</label><input id="edImport" type="file" accept=".json" class="sr">
+        <button class="btn-p" id="edExport" title="Download annotations JSON, legend and map content together">Export</button>
+        <button class="btn-p green" id="edStl">Download Merged STL</button>
+      </div>
+      <div class="ed-mid">
+        <div id="ed3d" aria-label="3D model of the printable map. Click a surface to select it." role="img">
+          <div class="overlay">Drag braille dots to move a label. Drag elsewhere to rotate, scroll to zoom, right-drag to pan</div>
+        </div>
+        <div class="v-resizer" id="edResizer" aria-hidden="true"></div>
+        <div id="edPlan">
+          <div class="plan-hint" id="edHint" aria-live="polite"></div>
+          <div class="plan-ctl" id="edPlanTools" role="group" aria-label="Plan tools">
+            <button id="edZoomIn" title="Zoom in" aria-label="Zoom in">+</button>
+            <button id="edZoomOut" title="Zoom out" aria-label="Zoom out">&minus;</button>
+            <button id="edFit" title="Fit the plan">Fit</button>
+            <span class="gap"></span>
+            <span class="draw" role="group" aria-label="Drawing tools">
+            <button data-tool="select" title="V">Select</button>
+            <button data-tool="rect" title="R">Rectangle</button>
+            <button data-tool="poly" title="P">Polygon</button>
+            <button data-tool="line" title="L">Line</button>
+            <button data-tool="point" title="O">Post</button>
+            </span>
+          </div>
+        </div>
+      </div>
+      <aside class="ed-side" aria-label="Selected region and labels">
+        <div id="edDetail"></div>
+        <div id="edLegend" class="ed-legend"></div>
+        <div class="ed-more">
+          <button class="btn-s" id="edAuto">Auto A to Z keys</button>
+          <button class="btn-s" id="edRevert">Revert map</button>
+          <button class="btn-s" id="edNew">New blank map</button>
+        </div>
+        <div class="status" id="edStatus"></div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<script src="haptics.js"></script>
+<script src="app.js"></script>
+<script src="route.js"></script>
+<script src="twin.js"></script>
+<script src="scripted.js"></script>
+<script src="walk.js"></script>
+<script src="views.js"></script>
+<script src="editor.js"></script>
+</body>
+</html>
